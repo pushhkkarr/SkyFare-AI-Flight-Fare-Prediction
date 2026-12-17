@@ -1,0 +1,2672 @@
+Airline,Source,Destination,Additional_Info,Total_Stops_Num,Journey_Day,Journey_Month,Journey_Weekday,Is_Weekend,Dep_Hour,Dep_Min,Arrival_Hour,Arrival_Min,Arrival_Next_Day,Duration_Mins
+Jet Airways,Delhi,Cochin,No info,1,6,6,3,0,17,30,4,25,1,655
+IndiGo,Kolkata,Banglore,No info,1,12,5,6,1,6,20,10,20,0,240
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,21,5,1,0,19,15,19,0,1,1425
+Multiple carriers,Delhi,Cochin,No info,1,21,5,1,0,8,0,21,0,0,780
+Air Asia,Banglore,Delhi,No info,0,24,6,0,0,23,55,2,45,1,170
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,12,6,2,0,18,15,12,35,1,1100
+Air India,Banglore,Delhi,No info,1,12,3,1,0,7,30,22,35,0,905
+IndiGo,Kolkata,Banglore,No info,1,1,5,2,0,15,15,20,30,0,315
+IndiGo,Kolkata,Banglore,No info,0,15,3,4,0,10,10,12,55,0,165
+Jet Airways,Kolkata,Banglore,No info,1,18,5,5,1,16,30,22,35,0,365
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,21,3,3,0,13,55,18,50,1,1735
+IndiGo,Delhi,Cochin,No info,1,15,6,5,1,6,50,16,10,0,560
+Multiple carriers,Delhi,Cochin,No info,1,15,5,2,0,9,0,19,15,0,615
+Jet Airways,Banglore,Delhi,No info,1,12,3,1,0,5,45,10,25,0,280
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,3,6,0,0,19,15,12,35,1,1040
+Jet Airways,Banglore,Delhi,No info,1,6,3,2,0,21,25,8,15,1,650
+Multiple carriers,Delhi,Cochin,No info,1,6,6,3,0,13,15,22,30,0,555
+Vistara,Kolkata,Banglore,No info,1,24,3,6,1,9,55,22,10,0,735
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,12,6,2,0,19,15,4,25,1,550
+Jet Airways,Banglore,Delhi,No info,1,12,3,1,0,22,55,8,15,1,560
+IndiGo,Delhi,Cochin,No info,1,6,3,2,0,10,45,1,35,1,890
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,9,5,3,0,20,0,10,5,1,845
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,18,3,0,0,21,25,9,0,1,695
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,9,5,3,0,5,30,19,0,0,810
+Air India,Banglore,Delhi,No info,0,6,4,5,1,21,5,23,55,0,170
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,21,3,3,0,16,0,4,25,1,745
+IndiGo,Kolkata,Banglore,No info,0,15,5,2,0,15,15,17,45,0,150
+Jet Airways,Delhi,Cochin,No info,1,21,5,1,0,17,30,19,0,1,1530
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,6,6,3,0,9,0,4,25,1,1165
+Multiple carriers,Delhi,Cochin,No info,1,1,6,5,1,14,0,21,0,0,420
+Air Asia,Kolkata,Banglore,No info,0,3,3,6,1,22,50,1,20,1,150
+Multiple carriers,Delhi,Cochin,No info,1,27,3,2,0,13,55,1,35,1,700
+Jet Airways,Delhi,Cochin,No info,2,15,6,5,1,5,30,12,35,0,425
+Jet Airways,Banglore,Delhi,No info,0,12,6,2,0,19,50,22,50,0,180
+Jet Airways,Mumbai,Hyderabad,In-flight meal not included,0,15,3,4,0,7,10,8,35,0,85
+SpiceJet,Banglore,Delhi,No check-in baggage included,0,15,6,5,1,5,55,8,35,0,160
+Jet Airways,Mumbai,Hyderabad,No info,0,18,3,0,0,7,10,8,35,0,85
+Jet Airways,Banglore,Delhi,No info,1,6,3,2,0,16,55,23,0,0,365
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,9,5,3,0,18,55,12,0,1,1025
+Multiple carriers,Delhi,Cochin,No info,1,15,5,2,0,10,20,21,0,0,640
+SpiceJet,Kolkata,Banglore,No info,0,12,5,6,1,17,10,19,40,0,150
+Multiple carriers,Delhi,Cochin,No info,1,15,5,2,0,13,0,1,30,1,750
+SpiceJet,Mumbai,Hyderabad,No info,0,9,6,6,1,22,45,0,15,1,90
+Air India,Delhi,Cochin,No info,1,15,6,5,1,8,0,7,40,1,1420
+IndiGo,Kolkata,Banglore,No info,1,1,5,2,0,21,0,2,15,1,315
+SpiceJet,Chennai,Kolkata,No check-in baggage included,0,24,3,6,1,17,45,20,5,0,140
+Jet Airways,Delhi,Cochin,No info,1,3,3,6,1,19,15,18,50,1,1415
+Air India,Mumbai,Hyderabad,No info,0,3,5,4,0,13,55,15,25,0,90
+Jet Airways,Kolkata,Banglore,No info,1,1,4,0,0,18,55,22,35,1,1660
+Multiple carriers,Delhi,Cochin,No info,1,3,6,0,0,7,30,21,0,0,810
+Air India,Kolkata,Banglore,No info,2,12,5,6,1,9,25,13,45,1,1700
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,1,4,0,0,14,5,19,50,0,345
+Jet Airways,Kolkata,Banglore,No info,1,24,3,6,1,13,55,16,20,1,1585
+Jet Airways,Banglore,Delhi,No info,1,18,3,0,0,5,45,11,25,0,340
+SpiceJet,Chennai,Kolkata,No info,0,18,6,1,0,9,45,12,0,0,135
+Jet Airways,Banglore,Delhi,No info,0,15,4,0,0,15,15,18,10,0,175
+IndiGo,Delhi,Cochin,No info,1,18,5,5,1,2,0,7,45,0,345
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,21,3,3,0,11,40,19,10,0,450
+IndiGo,Delhi,Cochin,No info,1,9,6,6,1,6,50,12,10,0,320
+Vistara,Kolkata,Banglore,No info,1,6,5,0,0,17,0,18,50,1,1550
+Multiple carriers,Delhi,Cochin,No info,1,12,6,2,0,6,0,19,15,0,795
+Air India,Delhi,Cochin,No info,2,9,3,5,1,7,5,9,25,1,1580
+IndiGo,Delhi,Cochin,No info,1,3,4,2,0,2,0,7,45,0,345
+Air Asia,Delhi,Cochin,No info,1,27,6,3,0,16,45,22,25,0,340
+Vistara Premium economy,Banglore,Delhi,No info,0,24,3,6,1,19,40,22,20,0,160
+IndiGo,Banglore,Delhi,No info,0,9,5,3,0,13,0,15,50,0,170
+IndiGo,Delhi,Cochin,No info,1,6,6,3,0,2,0,7,25,0,325
+Multiple carriers,Delhi,Cochin,No info,1,15,6,5,1,3,50,12,35,0,525
+IndiGo,Banglore,Delhi,No info,0,12,6,2,0,21,15,0,15,1,180
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,21,3,3,0,11,30,18,50,0,440
+IndiGo,Mumbai,Hyderabad,No info,0,18,6,1,0,12,0,13,30,0,90
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,18,5,5,1,21,50,19,0,1,1270
+Air India,Kolkata,Banglore,No info,3,1,4,0,0,5,50,21,50,0,960
+Air Asia,Delhi,Cochin,No info,1,15,5,2,0,7,55,15,45,0,470
+IndiGo,Mumbai,Hyderabad,No info,0,18,5,5,1,9,10,10,40,0,90
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,21,5,1,0,8,20,11,20,0,180
+SpiceJet,Banglore,Delhi,No check-in baggage included,0,21,6,4,0,9,30,12,20,0,170
+Air India,Kolkata,Banglore,No info,2,1,5,2,0,10,0,5,25,1,1165
+Vistara,Delhi,Cochin,No info,0,3,3,6,1,14,55,17,50,0,175
+Jet Airways,Kolkata,Banglore,No info,1,18,5,5,1,20,0,10,5,1,845
+IndiGo,Banglore,Delhi,No info,0,24,6,0,0,22,10,1,0,1,170
+Vistara,Kolkata,Banglore,No info,1,9,6,6,1,17,0,9,5,1,965
+GoAir,Delhi,Cochin,No info,1,18,5,5,1,7,0,12,55,0,355
+Air Asia,Kolkata,Banglore,No info,0,21,4,6,1,19,55,22,25,0,150
+Multiple carriers,Delhi,Cochin,No info,1,9,5,3,0,15,15,1,30,1,615
+Multiple carriers,Delhi,Cochin,No info,1,15,5,2,0,11,40,1,30,1,830
+SpiceJet,Chennai,Kolkata,No info,0,21,3,3,0,8,20,10,35,0,135
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,15,6,5,1,7,5,19,0,0,715
+SpiceJet,Kolkata,Banglore,No check-in baggage included,0,18,4,3,0,17,10,19,40,0,150
+Jet Airways,Kolkata,Banglore,No info,1,9,5,3,0,18,55,8,15,1,800
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,18,5,5,1,14,5,8,15,1,1090
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,18,5,5,1,14,5,18,15,1,1690
+IndiGo,Delhi,Cochin,No info,1,24,6,0,0,16,0,21,0,0,300
+Air India,Delhi,Cochin,No info,1,1,6,5,1,20,0,19,15,1,1395
+Air India,Mumbai,Hyderabad,No info,0,27,6,3,0,19,30,20,45,0,75
+Air India,Mumbai,Hyderabad,No info,0,15,5,2,0,6,20,7,40,0,80
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,15,6,5,1,15,0,4,25,1,805
+Multiple carriers,Delhi,Cochin,No info,1,24,6,0,0,13,0,19,15,0,375
+SpiceJet,Mumbai,Hyderabad,No info,0,24,3,6,1,5,45,7,5,0,80
+Air India,Kolkata,Banglore,No info,2,9,5,3,0,8,20,18,30,0,610
+IndiGo,Delhi,Cochin,No info,1,6,3,2,0,5,35,10,10,0,275
+Multiple carriers,Delhi,Cochin,No info,1,21,5,1,0,10,0,21,0,0,660
+Multiple carriers,Delhi,Cochin,No info,1,9,3,5,1,17,45,1,35,1,470
+Multiple carriers,Delhi,Cochin,No info,1,9,5,3,0,6,40,19,0,0,740
+SpiceJet,Kolkata,Banglore,No info,0,15,3,4,0,17,15,19,45,0,150
+Jet Airways,Kolkata,Banglore,No info,1,12,6,2,0,18,55,10,5,1,910
+IndiGo,Mumbai,Hyderabad,No info,0,9,5,3,0,21,20,22,50,0,90
+Jet Airways,Banglore,Delhi,No info,1,6,3,2,0,5,45,0,45,1,1140
+IndiGo,Delhi,Cochin,No info,2,9,3,5,1,7,35,21,20,0,825
+Multiple carriers,Delhi,Cochin,No info,1,18,5,5,1,6,40,19,0,0,740
+Multiple carriers,Delhi,Cochin,No info,1,6,3,2,0,9,0,18,50,0,590
+Multiple carriers,Delhi,Cochin,In-flight meal not included,1,6,3,2,0,11,30,1,35,1,845
+SpiceJet,Kolkata,Banglore,No info,0,9,6,6,1,6,55,9,30,0,155
+IndiGo,Kolkata,Banglore,No info,1,6,6,3,0,17,35,22,15,0,280
+SpiceJet,Kolkata,Banglore,No info,1,9,5,3,0,11,15,18,30,0,435
+Air India,Delhi,Cochin,No info,2,15,5,2,0,20,15,19,15,1,1380
+Jet Airways,Banglore,Delhi,No info,1,18,3,0,0,8,0,18,25,0,625
+IndiGo,Delhi,Cochin,No info,1,15,4,0,0,20,25,1,30,1,305
+Jet Airways,Delhi,Cochin,No info,2,6,3,2,0,5,40,4,25,1,1365
+Multiple carriers,Delhi,Cochin,No info,1,9,4,1,0,10,20,19,0,0,520
+Air India,Kolkata,Banglore,No info,2,18,5,5,1,16,45,20,25,1,1660
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,12,3,1,0,22,55,10,25,1,690
+IndiGo,Kolkata,Banglore,No info,0,15,5,2,0,11,30,14,5,0,155
+Jet Airways,Banglore,Delhi,No info,0,9,5,3,0,6,0,8,45,0,165
+SpiceJet,Kolkata,Banglore,No info,1,9,6,6,1,15,5,20,20,0,315
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,9,5,3,0,20,55,12,35,1,940
+IndiGo,Kolkata,Banglore,No info,0,9,5,3,0,14,25,16,55,0,150
+Vistara,Banglore,Delhi,No info,0,1,4,0,0,17,0,19,35,0,155
+IndiGo,Delhi,Cochin,No info,1,18,5,5,1,6,50,16,10,0,560
+IndiGo,Banglore,Delhi,No info,0,3,5,4,0,13,0,15,50,0,170
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,6,3,2,0,19,45,4,25,1,520
+IndiGo,Delhi,Cochin,No info,1,27,6,3,0,6,50,12,10,0,320
+IndiGo,Delhi,Cochin,No info,1,6,5,0,0,21,50,3,35,1,345
+IndiGo,Kolkata,Banglore,No info,0,24,5,4,0,15,15,17,45,0,150
+Air India,Banglore,Delhi,No info,0,1,4,0,0,10,0,12,45,0,165
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,12,5,6,1,8,25,16,20,0,475
+Air India,Kolkata,Banglore,No info,2,1,4,0,0,10,0,5,25,1,1165
+SpiceJet,Banglore,Delhi,No info,0,18,6,1,0,9,30,12,20,0,170
+Vistara,Banglore,Delhi,No info,0,21,4,6,1,19,30,22,15,0,165
+Air India,Banglore,Delhi,No info,1,15,3,4,0,22,0,10,50,1,770
+IndiGo,Banglore,Delhi,No info,0,1,3,4,0,6,0,8,45,0,165
+Jet Airways,Kolkata,Banglore,No info,1,24,3,6,1,21,10,22,35,1,1525
+Jet Airways,Delhi,Cochin,No info,1,15,5,2,0,2,15,12,35,0,620
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,12,5,6,1,14,5,22,35,0,510
+IndiGo,Banglore,Delhi,No info,0,9,3,5,1,8,30,11,30,0,180
+Air India,Delhi,Cochin,No info,1,27,5,0,0,20,40,9,25,1,765
+IndiGo,Banglore,Delhi,No info,0,18,5,5,1,21,15,0,15,1,180
+Air India,Kolkata,Banglore,No info,0,12,5,6,1,14,15,16,45,0,150
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,9,6,6,1,16,30,4,40,1,730
+Air India,Delhi,Cochin,No info,1,15,5,2,0,9,45,8,15,1,1350
+Jet Airways,Kolkata,Banglore,No info,1,15,5,2,0,8,25,16,20,0,475
+Multiple carriers,Delhi,Cochin,No info,1,3,3,6,1,14,35,22,20,0,465
+Multiple carriers,Delhi,Cochin,No info,1,27,5,0,0,14,0,21,0,0,420
+Jet Airways,Banglore,Delhi,No info,0,24,5,4,0,11,10,14,5,0,175
+SpiceJet,Kolkata,Banglore,No check-in baggage included,0,1,6,5,1,17,10,19,40,0,150
+SpiceJet,Banglore,Delhi,No info,0,21,6,4,0,21,10,0,5,1,175
+IndiGo,Kolkata,Banglore,No info,0,15,3,4,0,17,15,19,55,0,160
+IndiGo,Banglore,Delhi,No info,0,15,6,5,1,20,0,22,50,0,170
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,12,5,6,1,14,5,12,0,1,1315
+Jet Airways,Mumbai,Hyderabad,In-flight meal not included,0,12,5,6,1,19,35,21,5,0,90
+Jet Airways,Banglore,Delhi,No info,0,18,5,5,1,19,50,22,50,0,180
+Multiple carriers,Delhi,Cochin,No info,1,27,3,2,0,9,0,15,30,0,390
+IndiGo,Banglore,Delhi,No info,0,21,5,1,0,16,55,19,55,0,180
+GoAir,Kolkata,Banglore,No info,0,18,6,1,0,15,20,17,55,0,155
+SpiceJet,Banglore,Delhi,No check-in baggage included,0,6,5,0,0,9,30,12,20,0,170
+Air India,Banglore,Delhi,No info,0,27,5,0,0,6,10,8,55,0,165
+Air India,Delhi,Cochin,No info,2,27,5,0,0,7,5,9,25,1,1580
+SpiceJet,Kolkata,Banglore,No check-in baggage included,0,18,3,0,0,22,20,0,40,1,140
+SpiceJet,Kolkata,Banglore,No info,1,1,5,2,0,8,35,17,15,0,520
+IndiGo,Chennai,Kolkata,No info,0,9,3,5,1,14,40,17,5,0,145
+Air India,Delhi,Cochin,No info,2,1,6,5,1,20,15,19,15,1,1380
+Jet Airways,Delhi,Cochin,No info,2,24,6,0,0,9,40,19,0,0,560
+IndiGo,Banglore,Delhi,No info,0,3,3,6,1,21,20,0,15,1,175
+IndiGo,Banglore,Delhi,No info,0,6,4,5,1,1,30,4,15,0,165
+Air India,Banglore,Delhi,No info,2,18,3,0,0,8,50,10,35,1,1545
+SpiceJet,Kolkata,Banglore,No info,0,3,5,4,0,17,10,19,40,0,150
+SpiceJet,Kolkata,Banglore,No info,1,6,5,0,0,15,5,20,20,0,315
+Air India,Kolkata,Banglore,No info,2,24,3,6,1,9,10,18,30,1,2000
+Multiple carriers,Delhi,Cochin,No info,1,27,3,2,0,9,55,1,35,1,940
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,18,5,5,1,20,0,10,5,1,845
+Air India,Kolkata,Banglore,No info,1,6,5,0,0,9,25,21,50,0,745
+IndiGo,Mumbai,Hyderabad,No info,0,3,5,4,0,19,5,20,35,0,90
+SpiceJet,Kolkata,Banglore,No info,0,24,6,0,0,22,20,0,40,1,140
+Jet Airways,Banglore,Delhi,No info,1,6,3,2,0,8,55,20,20,0,685
+Multiple carriers,Delhi,Cochin,No info,1,6,5,0,0,9,0,19,15,0,615
+Vistara,Banglore,Delhi,No info,1,3,3,6,1,6,40,21,55,0,915
+Jet Airways,Kolkata,Banglore,No info,1,9,6,6,1,20,25,10,55,1,870
+Multiple carriers,Delhi,Cochin,No info,1,3,6,0,0,17,30,1,30,1,480
+Air Asia,Delhi,Cochin,No info,1,21,4,6,1,7,55,15,45,0,470
+SpiceJet,Kolkata,Banglore,No check-in baggage included,0,27,6,3,0,22,20,0,40,1,140
+Multiple carriers,Delhi,Cochin,No info,1,15,5,2,0,8,0,21,0,0,780
+Vistara,Mumbai,Hyderabad,No info,1,6,3,2,0,20,55,9,25,1,750
+SpiceJet,Mumbai,Hyderabad,No info,0,27,5,0,0,13,15,14,45,0,90
+Multiple carriers,Delhi,Cochin,No info,1,12,6,2,0,10,20,21,0,0,640
+Air India,Delhi,Cochin,No info,2,6,6,3,0,22,0,19,15,1,1275
+IndiGo,Chennai,Kolkata,No info,0,21,5,1,0,11,35,14,0,0,145
+Air India,Kolkata,Banglore,No info,2,6,6,3,0,8,20,11,10,1,1610
+Air India,Delhi,Cochin,No info,1,21,5,1,0,6,10,23,0,0,1010
+Jet Airways,Banglore,Delhi,No info,0,27,4,5,1,6,0,8,45,0,165
+Air India,Kolkata,Banglore,No info,1,1,4,0,0,9,25,18,30,0,545
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,21,5,1,0,18,15,4,25,1,610
+Jet Airways,Delhi,Cochin,No info,1,1,6,5,1,2,15,19,0,0,1005
+Air India,Kolkata,Banglore,No info,1,24,3,6,1,9,25,7,55,1,1350
+SpiceJet,Chennai,Kolkata,No info,0,21,5,1,0,9,45,12,0,0,135
+IndiGo,Delhi,Cochin,No info,1,21,3,3,0,4,55,16,10,0,675
+SpiceJet,Banglore,Delhi,No check-in baggage included,0,9,6,6,1,5,55,8,35,0,160
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,21,3,3,0,9,0,4,25,1,1165
+Jet Airways,Delhi,Cochin,No info,2,12,6,2,0,5,30,4,25,1,1375
+Multiple carriers,Delhi,Cochin,No info,2,3,3,6,1,9,45,21,20,0,695
+Vistara,Kolkata,Banglore,No info,1,24,5,4,0,17,0,10,45,1,1065
+Air India,Delhi,Cochin,No info,0,15,6,5,1,14,10,17,10,0,180
+Air India,Kolkata,Banglore,No info,2,15,5,2,0,12,0,11,10,1,1390
+Jet Airways,Kolkata,Banglore,No info,1,6,6,3,0,9,35,10,55,1,1520
+IndiGo,Delhi,Cochin,No info,1,27,4,5,1,6,50,12,10,0,320
+Multiple carriers,Delhi,Cochin,No info,2,6,3,2,0,17,50,1,35,1,465
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,1,5,2,0,8,25,8,15,1,1430
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,9,5,3,0,16,30,22,35,0,365
+Air India,Delhi,Cochin,No info,2,6,6,3,0,17,15,7,40,1,865
+Jet Airways,Delhi,Cochin,No info,2,3,6,0,0,19,30,12,35,1,1025
+Jet Airways,Mumbai,Hyderabad,No info,1,6,3,2,0,16,0,16,50,1,1490
+Air Asia,Banglore,Delhi,No info,0,6,4,5,1,4,55,7,45,0,170
+IndiGo,Delhi,Cochin,No info,1,27,6,3,0,15,0,1,30,1,630
+Multiple carriers,Delhi,Cochin,No info,1,6,6,3,0,18,15,1,30,1,435
+IndiGo,Chennai,Kolkata,No info,0,18,5,5,1,13,15,15,35,0,140
+SpiceJet,Kolkata,Banglore,No info,0,24,3,6,1,9,0,11,30,0,150
+Air India,Delhi,Cochin,No info,2,15,6,5,1,12,0,7,40,1,1180
+IndiGo,Kolkata,Banglore,No info,0,12,3,1,0,15,20,17,55,0,155
+IndiGo,Mumbai,Hyderabad,No info,0,1,4,0,0,12,0,13,30,0,90
+SpiceJet,Delhi,Cochin,No info,1,27,4,5,1,15,45,22,5,0,380
+Jet Airways,Kolkata,Banglore,No info,1,24,5,4,0,17,0,9,45,1,1005
+Air India,Kolkata,Banglore,No info,2,1,4,0,0,7,0,1,20,1,1100
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,15,5,2,0,16,30,19,50,1,1640
+Jet Airways,Mumbai,Hyderabad,No info,0,21,6,4,0,2,55,4,20,0,85
+Jet Airways,Banglore,Delhi,No info,1,1,3,4,0,22,50,8,15,1,565
+IndiGo,Banglore,Delhi,No info,0,18,5,5,1,0,30,3,25,0,175
+IndiGo,Banglore,Delhi,No info,1,9,3,5,1,15,15,20,25,0,310
+Multiple carriers,Delhi,Cochin,No info,2,9,5,3,0,17,50,1,30,1,460
+IndiGo,Kolkata,Banglore,No info,0,12,3,1,0,22,10,0,55,1,165
+Multiple carriers,Delhi,Cochin,No info,1,15,6,5,1,6,0,12,35,0,395
+Air India,Kolkata,Banglore,No info,1,24,5,4,0,19,0,11,5,1,965
+Jet Airways,Kolkata,Banglore,No info,1,9,5,3,0,9,35,14,25,1,1730
+Multiple carriers,Delhi,Cochin,No info,1,3,6,0,0,8,0,21,0,0,780
+Air India,Banglore,Delhi,No info,2,6,3,2,0,8,50,23,25,0,875
+IndiGo,Banglore,Delhi,No info,0,6,6,3,0,16,55,19,55,0,180
+Multiple carriers,Delhi,Cochin,No info,2,9,6,6,1,15,5,1,30,1,625
+Jet Airways,Delhi,Cochin,No info,2,21,5,1,0,23,5,19,0,1,1195
+Air India,Kolkata,Banglore,No info,2,9,5,3,0,8,20,21,50,0,810
+Vistara,Banglore,Delhi,No info,0,15,4,0,0,7,0,9,40,0,160
+Multiple carriers,Delhi,Cochin,No info,1,6,6,3,0,10,0,21,0,0,660
+IndiGo,Delhi,Cochin,No info,1,24,5,4,0,11,25,1,30,1,845
+Jet Airways,Delhi,Cochin,No info,2,3,3,6,1,5,25,4,25,1,1380
+Air India,Delhi,Cochin,No info,3,27,5,0,0,5,15,19,15,1,2280
+Air India,Delhi,Cochin,No info,1,6,3,2,0,13,0,19,15,0,375
+IndiGo,Delhi,Cochin,No info,1,6,3,2,0,10,45,15,30,0,285
+Multiple carriers,Delhi,Cochin,No info,1,18,5,5,1,12,50,19,15,0,385
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,6,6,3,0,6,45,4,25,1,1300
+Multiple carriers,Delhi,Cochin,No info,1,27,5,0,0,7,5,16,10,0,545
+Air India,Delhi,Cochin,No info,0,15,6,5,1,18,5,21,10,0,185
+Jet Airways,Delhi,Cochin,No info,2,27,6,3,0,13,25,12,35,1,1390
+IndiGo,Kolkata,Banglore,No info,1,12,5,6,1,9,20,14,15,0,295
+Air India,Kolkata,Banglore,No info,2,18,5,5,1,16,45,8,55,1,970
+IndiGo,Mumbai,Hyderabad,No info,0,27,3,2,0,2,30,4,0,0,90
+IndiGo,Banglore,Delhi,No info,0,24,5,4,0,16,55,19,55,0,180
+Jet Airways,Kolkata,Banglore,No info,1,24,3,6,1,13,55,20,40,0,405
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,21,6,4,0,6,0,8,45,0,165
+IndiGo,Banglore,Delhi,No info,0,3,3,6,1,23,30,2,20,1,170
+Jet Airways,Delhi,Cochin,No info,2,27,5,0,0,23,5,12,35,1,810
+IndiGo,Banglore,Delhi,No info,0,24,6,0,0,21,15,0,15,1,180
+Jet Airways,Kolkata,Banglore,No info,1,6,5,0,0,16,30,23,35,0,425
+Multiple carriers,Delhi,Cochin,No info,1,9,3,5,1,7,30,19,15,0,705
+Jet Airways,Delhi,Cochin,No info,1,24,6,0,0,13,0,19,0,0,360
+Air India,Kolkata,Banglore,No info,2,12,6,2,0,7,0,5,25,1,1345
+Vistara,Banglore,Delhi,No info,0,21,5,1,0,11,30,14,20,0,170
+Air Asia,Delhi,Cochin,No info,1,15,5,2,0,7,55,22,25,0,870
+Vistara,Kolkata,Banglore,No info,1,1,5,2,0,17,0,23,25,0,385
+SpiceJet,Banglore,Delhi,No check-in baggage included,0,3,6,0,0,5,55,8,35,0,160
+Multiple carriers,Delhi,Cochin,No info,1,9,4,1,0,9,45,0,55,1,910
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,6,5,0,0,21,10,16,20,1,1150
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,15,5,2,0,14,5,19,50,0,345
+GoAir,Banglore,Delhi,No info,0,3,3,6,1,7,45,10,40,0,175
+IndiGo,Delhi,Cochin,No info,1,27,3,2,0,11,55,22,20,0,625
+Jet Airways,Delhi,Cochin,No info,1,3,6,0,0,19,15,4,25,1,550
+Air India,Delhi,Cochin,No info,1,1,3,4,0,20,40,9,25,1,765
+Vistara,Kolkata,Banglore,No info,1,9,5,3,0,20,20,20,20,1,1440
+Air India,Banglore,Delhi,No info,2,21,3,3,0,8,15,22,55,0,880
+SpiceJet,Kolkata,Banglore,No info,0,15,3,4,0,6,55,9,35,0,160
+IndiGo,Banglore,Delhi,No info,0,15,3,4,0,7,10,10,5,0,175
+Air India,Delhi,Cochin,No info,1,21,4,6,1,9,45,8,15,1,1350
+IndiGo,Delhi,Cochin,No info,1,1,4,0,0,16,0,21,0,0,300
+IndiGo,Delhi,Cochin,No info,1,9,3,5,1,6,40,22,20,0,940
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,6,3,2,0,23,5,4,25,1,320
+Air India,Banglore,Delhi,No info,2,12,3,1,0,17,25,13,55,1,1230
+Air India,Delhi,Cochin,No info,2,1,6,5,1,9,45,9,25,1,1420
+Vistara,Kolkata,Banglore,No info,1,1,5,2,0,7,10,23,25,0,975
+Jet Airways,Delhi,Cochin,No info,2,12,6,2,0,5,30,4,25,1,1375
+Vistara,Mumbai,Hyderabad,No info,1,6,3,2,0,14,40,22,55,0,495
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,12,6,2,0,9,35,18,0,0,505
+Air India,Kolkata,Banglore,No info,2,24,5,4,0,9,50,8,55,1,1385
+Jet Airways,Kolkata,Banglore,No info,1,1,4,0,0,16,30,12,0,1,1170
+Air India,Banglore,Delhi,No info,2,18,3,0,0,8,50,11,10,1,1580
+IndiGo,Kolkata,Banglore,No info,1,21,5,1,0,15,15,20,30,0,315
+Vistara,Banglore,Delhi,No info,0,9,5,3,0,21,0,23,50,0,170
+SpiceJet,Chennai,Kolkata,No info,0,6,3,2,0,8,20,10,35,0,135
+Multiple carriers,Delhi,Cochin,No info,1,18,5,5,1,13,0,1,30,1,750
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,9,3,5,1,8,0,9,10,1,1510
+IndiGo,Delhi,Cochin,No info,1,18,5,5,1,11,25,1,30,1,845
+Jet Airways,Kolkata,Banglore,No info,1,6,6,3,0,17,0,14,25,1,1285
+Jet Airways,Mumbai,Hyderabad,In-flight meal not included,0,21,3,3,0,15,50,17,20,0,90
+Multiple carriers,Delhi,Cochin,No info,1,1,6,5,1,10,35,19,15,0,520
+IndiGo,Kolkata,Banglore,No info,1,9,6,6,1,15,15,20,5,0,290
+IndiGo,Banglore,Delhi,No info,0,24,4,2,0,8,30,11,20,0,170
+Air India,Kolkata,Banglore,No info,1,6,5,0,0,10,0,20,25,0,625
+Air India,Kolkata,Banglore,No info,2,9,5,3,0,14,30,8,55,1,1105
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,1,5,2,0,6,30,16,20,0,590
+Air India,Mumbai,Hyderabad,No info,0,3,3,6,1,15,0,16,25,0,85
+Air India,Delhi,Cochin,No info,2,9,6,6,1,12,0,7,40,1,1180
+SpiceJet,Delhi,Cochin,No info,1,3,6,0,0,15,45,22,5,0,380
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,6,6,3,0,6,30,16,20,0,590
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,9,6,6,1,18,15,4,25,1,610
+Air India,Kolkata,Banglore,No info,1,15,5,2,0,9,10,13,15,0,245
+Air India,Banglore,Delhi,No info,1,6,3,2,0,11,50,11,35,1,1425
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,18,5,5,1,17,45,20,45,0,180
+Air India,Banglore,Delhi,No info,1,21,3,3,0,19,10,10,15,1,905
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,12,6,2,0,2,15,19,0,0,1005
+Air India,Banglore,Delhi,No info,2,6,3,2,0,6,45,23,25,0,1000
+IndiGo,Chennai,Kolkata,No info,0,27,5,0,0,5,15,7,40,0,145
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,15,6,5,1,15,0,19,0,1,1680
+Vistara,Kolkata,Banglore,No info,1,24,3,6,1,9,55,10,50,1,1495
+Air Asia,Delhi,Cochin,No info,1,21,5,1,0,20,45,7,10,1,625
+Air India,Delhi,Cochin,No info,2,15,6,5,1,13,15,7,40,1,1105
+Jet Airways,Banglore,Delhi,No info,0,1,4,0,0,8,20,11,20,0,180
+Air India,Banglore,Delhi,No info,0,27,5,0,0,21,5,23,55,0,170
+SpiceJet,Mumbai,Hyderabad,No info,0,15,3,4,0,5,45,7,5,0,80
+SpiceJet,Banglore,Delhi,No info,0,24,3,6,1,5,45,8,35,0,170
+IndiGo,Delhi,Cochin,No info,1,3,6,0,0,20,25,1,30,1,305
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,15,4,0,0,19,50,22,50,0,180
+Multiple carriers,Delhi,Cochin,No info,1,9,3,5,1,6,0,12,55,0,415
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,12,5,6,1,14,5,18,15,1,1690
+Air Asia,Kolkata,Banglore,No info,2,18,5,5,1,15,10,23,30,0,500
+Air India,Delhi,Cochin,No info,2,9,6,6,1,17,15,19,15,1,1560
+GoAir,Banglore,Delhi,No info,0,21,6,4,0,7,45,10,40,0,175
+Air India,Kolkata,Banglore,No info,2,9,5,3,0,16,50,5,35,1,765
+Jet Airways,Delhi,Cochin,No info,1,12,6,2,0,10,0,19,0,0,540
+Air India,Mumbai,Hyderabad,No info,0,18,6,1,0,21,5,22,25,0,80
+Air India,Kolkata,Banglore,No info,2,6,6,3,0,16,50,13,45,1,1255
+IndiGo,Kolkata,Banglore,No info,0,21,4,6,1,17,15,19,50,0,155
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,21,5,1,0,18,55,18,15,1,1400
+IndiGo,Kolkata,Banglore,No info,1,1,4,0,0,15,15,20,5,0,290
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,12,5,6,1,8,25,12,0,1,1655
+Jet Airways,Delhi,Cochin,No info,2,3,6,0,0,20,0,4,25,1,505
+Jet Airways,Delhi,Cochin,No info,2,6,5,0,0,21,25,19,0,1,1295
+Vistara,Kolkata,Banglore,No info,1,6,6,3,0,7,10,22,40,0,930
+Multiple carriers,Delhi,Cochin,No info,1,21,5,1,0,6,40,19,0,0,740
+Multiple carriers,Delhi,Cochin,No info,1,12,6,2,0,11,30,1,30,1,840
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,15,5,2,0,18,55,23,35,1,1720
+IndiGo,Delhi,Cochin,No info,1,27,3,2,0,7,35,22,20,0,885
+Jet Airways,Banglore,Delhi,No info,1,1,3,4,0,8,0,19,10,0,670
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,18,3,0,0,22,50,21,20,1,1350
+SpiceJet,Delhi,Cochin,No info,1,27,3,2,0,16,35,22,50,0,375
+Air India,Delhi,Cochin,No info,1,24,5,4,0,10,0,19,15,0,555
+IndiGo,Kolkata,Banglore,No info,0,9,6,6,1,11,30,14,5,0,155
+IndiGo,Delhi,Cochin,No info,1,18,5,5,1,7,35,12,10,0,275
+Jet Airways,Mumbai,Hyderabad,In-flight meal not included,0,3,5,4,0,19,35,21,5,0,90
+Vistara,Kolkata,Banglore,No info,1,24,3,6,1,9,55,22,55,0,780
+Vistara,Kolkata,Banglore,No info,1,21,5,1,0,17,0,9,5,1,965
+Multiple carriers,Delhi,Cochin,No info,1,1,6,5,1,7,30,19,15,0,705
+Jet Airways,Mumbai,Hyderabad,No info,0,12,5,6,1,7,5,8,30,0,85
+Air India,Banglore,Delhi,No info,1,9,3,5,1,10,30,22,55,0,745
+Jet Airways,Banglore,Delhi,No info,0,24,4,2,0,11,10,14,5,0,175
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,15,3,4,0,11,40,7,40,1,1200
+IndiGo,Banglore,Delhi,No info,0,12,4,4,0,0,30,3,25,0,175
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,27,3,2,0,13,55,4,25,1,870
+SpiceJet,Banglore,Delhi,No info,0,9,5,3,0,5,55,8,35,0,160
+Air Asia,Kolkata,Banglore,No info,0,1,4,0,0,10,20,12,55,0,155
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,12,3,1,0,8,55,9,10,1,1455
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,1,4,0,0,9,35,22,5,0,750
+Multiple carriers,Delhi,Cochin,No info,1,12,6,2,0,9,0,21,0,0,720
+Jet Airways,Kolkata,Banglore,No info,1,9,5,3,0,6,30,8,15,1,1545
+IndiGo,Delhi,Cochin,No info,1,21,5,1,0,2,0,7,25,0,325
+SpiceJet,Kolkata,Banglore,No info,1,6,5,0,0,8,35,17,15,0,520
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,1,4,0,0,22,50,19,0,1,1210
+Jet Airways,Kolkata,Banglore,No info,1,24,3,6,1,8,25,19,40,0,675
+Multiple carriers,Delhi,Cochin,No info,1,1,6,5,1,11,30,1,30,1,840
+IndiGo,Banglore,Delhi,No info,0,24,3,6,1,6,0,8,45,0,165
+GoAir,Delhi,Cochin,No info,1,27,5,0,0,10,35,19,35,0,540
+Multiple carriers,Delhi,Cochin,No info,1,6,3,2,0,4,45,19,15,0,870
+Jet Airways,Mumbai,Hyderabad,No info,0,9,3,5,1,2,55,4,25,0,90
+SpiceJet,Kolkata,Banglore,No check-in baggage included,0,18,6,1,0,6,55,9,30,0,155
+IndiGo,Kolkata,Banglore,No info,0,1,5,2,0,15,15,17,45,0,150
+Jet Airways,Banglore,Delhi,No info,1,12,3,1,0,7,0,20,20,0,800
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,27,6,3,0,19,10,19,0,1,1430
+Multiple carriers,Delhi,Cochin,No info,1,15,5,2,0,7,0,19,0,0,720
+IndiGo,Banglore,Delhi,No info,0,6,6,3,0,22,10,1,0,1,170
+Vistara,Banglore,Delhi,No info,0,21,3,3,0,19,40,22,20,0,160
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,9,3,5,1,15,5,18,50,1,1665
+Multiple carriers,Delhi,Cochin,No info,1,27,3,2,0,7,5,22,20,0,915
+GoAir,Kolkata,Banglore,No info,1,21,5,1,0,23,30,7,45,1,495
+IndiGo,Banglore,Delhi,No info,0,24,3,6,1,20,0,22,55,0,175
+Jet Airways,Banglore,Delhi,No info,1,1,3,4,0,11,40,8,15,1,1235
+IndiGo,Banglore,Delhi,No info,0,18,5,5,1,4,0,6,50,0,170
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,24,5,4,0,21,10,8,15,1,665
+Air Asia,Banglore,Delhi,No info,0,15,4,0,0,11,10,13,55,0,165
+Jet Airways,Kolkata,Banglore,No info,1,6,6,3,0,20,25,10,55,1,870
+Air Asia,Kolkata,Banglore,No info,0,15,4,0,0,22,50,1,20,1,150
+Multiple carriers,Delhi,Cochin,No info,1,24,6,0,0,4,55,12,35,0,460
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,15,6,5,1,5,30,4,25,1,1375
+IndiGo,Kolkata,Banglore,No info,0,21,5,1,0,4,40,7,15,0,155
+Multiple carriers,Delhi,Cochin,No info,1,21,3,3,0,6,40,19,15,0,755
+Multiple carriers,Delhi,Cochin,No info,1,3,3,6,1,17,45,1,35,1,470
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,12,5,6,1,20,0,8,15,1,735
+Multiple carriers,Delhi,Cochin,No info,1,12,6,2,0,8,50,19,15,0,625
+SpiceJet,Kolkata,Banglore,No check-in baggage included,0,1,5,2,0,22,20,0,40,1,140
+Jet Airways,Kolkata,Banglore,No info,1,24,5,4,0,17,0,18,0,1,1500
+Jet Airways,Delhi,Cochin,No info,2,12,6,2,0,18,25,4,25,1,600
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,6,6,3,0,9,35,4,25,1,1130
+Vistara,Banglore,Delhi,No info,0,15,5,2,0,9,45,12,35,0,170
+Air India,Delhi,Cochin,No info,2,15,5,2,0,16,55,19,15,1,1580
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,1,6,5,1,9,40,4,25,1,1125
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,18,3,0,0,21,25,10,25,1,780
+SpiceJet,Banglore,Delhi,No info,1,18,3,0,0,15,35,23,40,0,485
+Jet Airways,Delhi,Cochin,No info,1,27,5,0,0,14,0,19,0,0,300
+IndiGo,Kolkata,Banglore,No info,1,1,4,0,0,19,20,23,45,0,265
+IndiGo,Delhi,Cochin,No info,1,6,6,3,0,7,35,22,30,0,895
+Air India,Banglore,Delhi,No info,2,9,3,5,1,8,50,23,55,0,905
+Jet Airways,Delhi,Cochin,No info,1,27,5,0,0,20,55,19,0,1,1325
+Jet Airways,Mumbai,Hyderabad,In-flight meal not included,0,27,6,3,0,19,35,21,5,0,90
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,1,6,5,1,19,50,22,50,0,180
+IndiGo,Kolkata,Banglore,No info,0,27,3,2,0,17,15,19,55,0,160
+IndiGo,Delhi,Cochin,No info,1,15,6,5,1,10,35,21,0,0,625
+Jet Airways,Kolkata,Banglore,No info,1,1,5,2,0,18,55,4,40,1,585
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,6,3,2,0,22,50,0,45,1,1555
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,15,6,5,1,11,30,12,35,1,1505
+Jet Airways,Mumbai,Hyderabad,No info,0,18,5,5,1,19,35,21,5,0,90
+IndiGo,Chennai,Kolkata,No info,0,21,5,1,0,5,15,7,40,0,145
+IndiGo,Kolkata,Banglore,No info,0,21,3,3,0,15,20,17,55,0,155
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,12,6,2,0,14,5,10,5,1,1200
+IndiGo,Kolkata,Banglore,No info,1,24,4,2,0,6,20,10,30,0,250
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,1,6,5,1,17,30,4,25,1,655
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,15,6,5,1,19,45,4,25,1,520
+Multiple carriers,Delhi,Cochin,No info,1,24,5,4,0,10,20,19,0,0,520
+Jet Airways,Delhi,Cochin,No info,1,9,4,1,0,19,45,12,35,1,1010
+SpiceJet,Mumbai,Hyderabad,No info,0,1,3,4,0,13,10,14,30,0,80
+Jet Airways,Kolkata,Banglore,No info,1,9,5,3,0,9,35,19,10,0,575
+SpiceJet,Chennai,Kolkata,No info,0,18,5,5,1,9,45,12,0,0,135
+Multiple carriers,Delhi,Cochin,No info,1,15,5,2,0,7,30,19,15,0,705
+Multiple carriers,Delhi,Cochin,No info,1,18,5,5,1,11,40,21,0,0,560
+Jet Airways,Delhi,Cochin,No info,2,27,6,3,0,9,40,12,35,1,1615
+SpiceJet,Kolkata,Banglore,No info,0,24,5,4,0,6,55,9,30,0,155
+Multiple carriers,Delhi,Cochin,No info,1,3,3,6,1,7,0,18,50,0,710
+Multiple carriers,Delhi,Cochin,No info,1,6,3,2,0,13,5,22,20,0,555
+Multiple carriers,Delhi,Cochin,No info,1,1,5,2,0,14,55,22,30,0,455
+Jet Airways,Kolkata,Banglore,No info,1,15,5,2,0,6,30,23,35,0,1025
+Air Asia,Kolkata,Banglore,No info,1,21,5,1,0,7,35,19,25,0,710
+Vistara,Kolkata,Banglore,No info,1,6,5,0,0,20,20,18,50,1,1350
+Jet Airways,Delhi,Cochin,No info,1,27,5,0,0,22,50,4,25,1,335
+Multiple carriers,Delhi,Cochin,No info,1,21,3,3,0,13,15,22,20,0,545
+Air Asia,Banglore,Delhi,No info,0,27,6,3,0,11,10,13,55,0,165
+Jet Airways,Kolkata,Banglore,No info,1,6,6,3,0,14,5,19,50,0,345
+IndiGo,Delhi,Cochin,No info,1,27,5,0,0,9,15,21,0,0,705
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,1,5,2,0,6,30,12,0,0,330
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,6,3,2,0,16,50,4,25,1,2135
+Air India,Kolkata,Banglore,No info,2,9,6,6,1,20,30,13,45,1,1035
+Jet Airways,Kolkata,Banglore,No info,1,18,5,5,1,16,30,8,15,1,945
+Air India,Kolkata,Banglore,No info,2,24,3,6,1,16,50,5,35,1,765
+IndiGo,Delhi,Cochin,No info,0,21,4,6,1,14,25,17,40,0,195
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,18,5,5,1,9,40,4,25,1,1125
+Air India,Delhi,Cochin,No info,1,6,6,3,0,12,30,9,25,1,1255
+Jet Airways,Delhi,Cochin,No info,0,1,6,5,1,11,0,14,15,0,195
+Air India,Kolkata,Banglore,No info,0,9,5,3,0,14,15,16,45,0,150
+Air India,Banglore,Delhi,No info,1,3,3,6,1,6,55,23,20,0,985
+Vistara,Kolkata,Banglore,No info,1,9,5,3,0,20,20,18,50,1,1350
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,6,5,0,0,8,25,9,20,1,1495
+IndiGo,Chennai,Kolkata,No info,0,18,3,0,0,5,15,7,35,0,140
+Multiple carriers,Delhi,Cochin,No info,1,27,6,3,0,7,5,19,15,0,730
+Multiple carriers,Delhi,Cochin,No info,1,6,3,2,0,8,25,19,15,0,650
+IndiGo,Delhi,Cochin,No info,1,12,6,2,0,10,35,21,0,0,625
+IndiGo,Kolkata,Banglore,No info,0,1,6,5,1,11,30,14,5,0,155
+IndiGo,Kolkata,Banglore,No info,0,12,3,1,0,17,15,19,55,0,160
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,1,4,0,0,20,0,23,35,1,1655
+Jet Airways,Kolkata,Banglore,No info,1,12,5,6,1,20,25,22,5,1,1540
+Multiple carriers,Delhi,Cochin,No info,1,9,5,3,0,8,45,21,0,0,735
+Multiple carriers,Delhi,Cochin,No info,1,15,6,5,1,14,0,1,30,1,690
+Multiple carriers,Delhi,Cochin,In-flight meal not included,1,27,6,3,0,12,50,1,30,1,760
+IndiGo,Delhi,Cochin,No info,1,6,3,2,0,7,45,13,40,0,355
+Air India,Kolkata,Banglore,No info,3,24,3,6,1,5,50,21,50,0,960
+Multiple carriers,Delhi,Cochin,No info,2,15,5,2,0,17,50,1,30,1,460
+Jet Airways,Kolkata,Banglore,No info,1,24,5,4,0,21,10,10,5,1,775
+IndiGo,Delhi,Cochin,No info,1,12,6,2,0,11,55,22,30,0,635
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,9,5,3,0,9,0,19,0,0,600
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,9,5,3,0,9,35,18,0,0,505
+IndiGo,Delhi,Cochin,No info,1,9,3,5,1,7,20,12,30,0,310
+Air India,Kolkata,Banglore,No info,2,12,6,2,0,9,25,17,20,1,1915
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,1,6,5,1,11,30,19,0,0,450
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,1,6,5,1,19,45,4,25,1,520
+IndiGo,Chennai,Kolkata,No info,0,24,6,0,0,14,45,17,5,0,140
+IndiGo,Chennai,Kolkata,No info,0,18,3,0,0,14,40,17,5,0,145
+Jet Airways,Delhi,Cochin,No info,2,9,5,3,0,13,25,12,35,1,1390
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,27,6,3,0,9,40,12,35,1,1615
+IndiGo,Banglore,Delhi,No info,0,24,3,6,1,16,55,19,45,0,170
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,12,5,6,1,8,25,18,15,0,590
+IndiGo,Delhi,Cochin,No info,1,9,4,1,0,6,50,12,10,0,320
+Jet Airways,Delhi,Cochin,No info,2,9,5,3,0,21,25,12,35,1,910
+IndiGo,Delhi,Cochin,No info,1,18,5,5,1,17,30,1,30,1,480
+Air India,Delhi,Cochin,No info,2,27,6,3,0,10,55,7,40,1,1245
+IndiGo,Chennai,Kolkata,No info,0,21,6,4,0,7,55,10,15,0,140
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,12,6,2,0,18,55,16,20,1,1285
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,9,6,6,1,2,15,12,35,0,620
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,12,3,1,0,22,55,9,30,1,635
+Air Asia,Kolkata,Banglore,No info,0,9,5,3,0,19,55,22,25,0,150
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,21,3,3,0,8,0,19,10,0,670
+Air India,Delhi,Cochin,No info,2,21,3,3,0,5,0,19,15,1,2295
+SpiceJet,Delhi,Cochin,No info,1,9,3,5,1,15,55,21,55,0,360
+SpiceJet,Banglore,Delhi,No info,0,24,3,6,1,20,30,23,20,0,170
+IndiGo,Mumbai,Hyderabad,No info,0,3,5,4,0,16,55,18,25,0,90
+Jet Airways,Delhi,Cochin,No info,1,18,5,5,1,2,15,12,35,0,620
+IndiGo,Delhi,Cochin,No info,2,6,3,2,0,4,55,21,20,0,985
+IndiGo,Delhi,Cochin,No info,2,27,3,2,0,7,35,21,20,0,825
+SpiceJet,Delhi,Cochin,No info,1,9,5,3,0,15,45,22,5,0,380
+IndiGo,Kolkata,Banglore,No info,0,12,5,6,1,15,30,18,5,0,155
+SpiceJet,Kolkata,Banglore,No info,0,9,6,6,1,22,20,0,40,1,140
+Air India,Delhi,Cochin,No info,0,21,4,6,1,18,5,21,10,0,185
+Multiple carriers,Delhi,Cochin,No info,1,9,3,5,1,8,0,21,0,0,780
+IndiGo,Banglore,Delhi,No info,0,21,3,3,0,18,55,21,45,0,170
+Jet Airways,Delhi,Cochin,No info,1,27,6,3,0,13,0,19,0,0,360
+Jet Airways,Delhi,Cochin,No info,2,6,6,3,0,5,30,4,25,1,1375
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,6,6,3,0,20,0,20,45,1,1485
+IndiGo,Mumbai,Hyderabad,No info,0,3,4,2,0,20,5,21,40,0,95
+Air India,Delhi,Cochin,No info,2,21,3,3,0,18,45,19,15,1,1470
+Jet Airways,Banglore,Delhi,No info,0,24,6,0,0,6,0,8,45,0,165
+SpiceJet,Mumbai,Hyderabad,No info,0,6,5,0,0,22,45,0,15,1,90
+IndiGo,Delhi,Cochin,No info,1,6,6,3,0,8,35,16,10,0,455
+Jet Airways,Delhi,Cochin,No info,2,9,3,5,1,8,20,18,50,1,2070
+IndiGo,Delhi,Cochin,No info,1,15,6,5,1,16,10,22,30,0,380
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,1,6,5,1,14,35,4,25,1,830
+Vistara,Banglore,Delhi,No info,0,18,5,5,1,9,45,12,35,0,170
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,24,6,0,0,19,15,12,35,1,1040
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,1,5,2,0,16,30,23,35,0,425
+Jet Airways,Kolkata,Banglore,No info,1,6,6,3,0,18,55,18,15,1,1400
+Air Asia,Banglore,Delhi,No info,0,9,6,6,1,11,10,13,55,0,165
+Air Asia,Banglore,Delhi,No info,0,15,3,4,0,23,25,2,10,1,165
+Air India,Banglore,Delhi,No info,0,18,4,3,0,10,0,12,45,0,165
+IndiGo,Chennai,Kolkata,No info,0,24,3,6,1,14,40,17,5,0,145
+Air Asia,Delhi,Cochin,No info,1,6,5,0,0,20,45,6,35,1,590
+IndiGo,Mumbai,Hyderabad,No info,0,21,6,4,0,20,5,21,40,0,95
+Jet Airways,Delhi,Cochin,No info,1,6,3,2,0,21,50,19,45,1,1315
+Multiple carriers,Delhi,Cochin,No info,1,6,6,3,0,9,0,19,15,0,615
+IndiGo,Banglore,Delhi,No info,0,1,4,0,0,18,55,21,50,0,175
+Multiple carriers,Delhi,Cochin,No info,1,9,6,6,1,8,45,21,0,0,735
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,9,5,3,0,16,30,23,35,0,425
+Air India,Kolkata,Banglore,No info,0,9,6,6,1,20,45,23,20,0,155
+Jet Airways,Mumbai,Hyderabad,No info,0,27,5,0,0,7,5,8,30,0,85
+Multiple carriers,Delhi,Cochin,No info,1,18,5,5,1,4,55,19,0,0,845
+IndiGo,Delhi,Cochin,No info,0,27,3,2,0,21,5,0,20,1,195
+SpiceJet,Kolkata,Banglore,No info,1,6,5,0,0,15,55,21,25,0,330
+Air India,Kolkata,Banglore,No info,2,18,5,5,1,16,45,16,15,1,1410
+IndiGo,Kolkata,Banglore,No info,1,24,3,6,1,7,10,12,35,0,325
+IndiGo,Mumbai,Hyderabad,No info,0,6,6,3,0,20,5,21,40,0,95
+SpiceJet,Mumbai,Hyderabad,No info,0,15,3,4,0,13,10,14,30,0,80
+IndiGo,Banglore,Delhi,No info,0,21,5,1,0,4,0,6,50,0,170
+SpiceJet,Banglore,Delhi,No check-in baggage included,0,18,6,1,0,21,10,0,5,1,175
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,18,5,5,1,18,15,19,0,1,1485
+Air India,Delhi,Cochin,No info,1,3,6,0,0,20,0,7,40,1,700
+IndiGo,Delhi,Cochin,No info,1,9,5,3,0,8,35,16,10,0,455
+Air India,Kolkata,Banglore,No info,2,12,5,6,1,16,50,13,45,1,1255
+Air India,Delhi,Cochin,No info,0,9,3,5,1,18,5,21,10,0,185
+Air India,Delhi,Cochin,No info,2,27,3,2,0,19,45,19,15,1,1410
+Jet Airways,Delhi,Cochin,No info,2,12,6,2,0,21,25,19,0,1,1295
+Jet Airways,Banglore,Delhi,No info,0,3,4,2,0,19,50,22,50,0,180
+Multiple carriers,Delhi,Cochin,No info,1,27,5,0,0,15,15,1,30,1,615
+Jet Airways,Banglore,Delhi,No info,0,21,6,4,0,7,10,10,10,0,180
+Multiple carriers,Delhi,Cochin,No info,1,6,3,2,0,4,0,13,20,0,560
+IndiGo,Delhi,Cochin,No info,1,21,5,1,0,7,35,18,10,0,635
+Air India,Delhi,Cochin,No info,1,3,6,0,0,12,30,9,25,1,1255
+Jet Airways,Banglore,Delhi,No info,1,15,3,4,0,9,45,15,55,0,370
+Jet Airways,Kolkata,Banglore,No info,1,6,5,0,0,20,25,9,45,1,800
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,21,3,3,0,16,55,7,40,1,885
+Air India,Delhi,Cochin,No info,2,18,5,5,1,5,55,19,15,0,800
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,24,3,6,1,13,55,12,0,1,1325
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,1,4,0,0,14,5,23,35,0,570
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,21,3,3,0,16,55,23,0,0,365
+Vistara,Banglore,Delhi,No info,0,24,3,6,1,19,40,22,20,0,160
+Multiple carriers,Delhi,Cochin,No info,1,6,6,3,0,8,0,21,0,0,780
+Jet Airways,Kolkata,Banglore,No info,1,18,5,5,1,8,25,20,45,0,740
+Multiple carriers,Delhi,Cochin,No info,1,6,6,3,0,6,40,19,0,0,740
+IndiGo,Delhi,Cochin,No info,1,24,6,0,0,4,55,21,0,0,965
+Jet Airways,Banglore,Delhi,No info,1,18,3,0,0,14,5,23,0,0,535
+Multiple carriers,Delhi,Cochin,No info,1,1,6,5,1,19,0,1,30,1,390
+IndiGo,Mumbai,Hyderabad,No info,0,24,5,4,0,16,55,18,25,0,90
+IndiGo,Banglore,Delhi,No info,0,3,3,6,1,22,20,1,10,1,170
+Vistara,Banglore,Delhi,No info,0,18,6,1,0,21,0,23,50,0,170
+IndiGo,Delhi,Cochin,No info,0,18,3,0,0,5,35,8,50,0,195
+Multiple carriers,Delhi,Cochin,No info,1,18,5,5,1,11,25,19,0,0,455
+Jet Airways,Mumbai,Hyderabad,No info,0,3,6,0,0,2,55,4,20,0,85
+Multiple carriers,Delhi,Cochin,No info,1,18,5,5,1,13,0,21,0,0,480
+Air India,Delhi,Cochin,No info,2,21,3,3,0,16,40,19,15,1,1595
+Air Asia,Delhi,Cochin,No info,1,9,6,6,1,7,55,22,25,0,870
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,27,5,0,0,21,50,4,25,1,395
+IndiGo,Delhi,Cochin,No info,1,6,6,3,0,11,25,1,30,1,845
+SpiceJet,Kolkata,Banglore,No info,1,12,5,6,1,8,35,17,15,0,520
+GoAir,Delhi,Cochin,No info,1,18,5,5,1,14,25,19,35,0,310
+Vistara,Kolkata,Banglore,No info,1,12,5,6,1,20,20,18,50,1,1350
+Air India,Delhi,Cochin,No info,1,9,5,3,0,8,0,19,15,0,675
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,18,5,5,1,11,30,19,0,0,450
+Vistara,Banglore,Delhi,No info,0,15,6,5,1,21,0,23,50,0,170
+Vistara,Chennai,Kolkata,No info,0,12,3,1,0,7,5,9,20,0,135
+Multiple carriers,Delhi,Cochin,No info,1,6,3,2,0,10,0,1,35,1,935
+Air India,Banglore,Delhi,No info,1,21,3,3,0,17,25,23,15,0,350
+Jet Airways,Kolkata,Banglore,No info,1,6,6,3,0,6,30,12,0,0,330
+IndiGo,Delhi,Cochin,No info,1,12,6,2,0,7,15,12,30,0,315
+Air India,Delhi,Cochin,No info,2,27,3,2,0,13,5,9,25,1,1220
+Air India,Kolkata,Banglore,No info,1,18,5,5,1,20,30,20,25,1,1435
+IndiGo,Delhi,Cochin,No info,1,15,4,0,0,7,35,12,10,0,275
+Jet Airways,Delhi,Cochin,No info,1,12,6,2,0,22,50,4,25,1,335
+Jet Airways,Kolkata,Banglore,No info,1,9,6,6,1,21,10,9,20,1,730
+IndiGo,Mumbai,Hyderabad,No info,0,9,3,5,1,19,5,20,30,0,85
+IndiGo,Kolkata,Banglore,No info,1,1,4,0,0,6,20,10,20,0,240
+Air India,Banglore,Delhi,No info,0,27,6,3,0,13,20,16,10,0,170
+Jet Airways,Mumbai,Hyderabad,No info,0,1,6,5,1,19,35,21,5,0,90
+Jet Airways,Kolkata,Banglore,No info,1,18,5,5,1,17,0,18,0,1,1500
+Jet Airways,Kolkata,Banglore,No info,1,21,5,1,0,20,25,10,55,1,870
+Multiple carriers,Delhi,Cochin,No info,1,18,5,5,1,18,15,1,30,1,435
+IndiGo,Delhi,Cochin,No info,1,15,6,5,1,4,55,21,0,0,965
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,21,5,1,0,13,0,19,0,0,360
+SpiceJet,Delhi,Cochin,No info,1,15,6,5,1,6,5,11,20,0,315
+Jet Airways,Banglore,Delhi,No info,1,1,3,4,0,8,55,19,10,0,615
+Multiple carriers,Delhi,Cochin,In-flight meal not included,1,3,3,6,1,9,0,21,0,0,720
+Vistara,Kolkata,Banglore,No info,1,12,6,2,0,17,0,18,50,1,1550
+IndiGo,Mumbai,Hyderabad,No info,0,1,5,2,0,12,0,13,30,0,90
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,15,5,2,0,6,30,4,40,1,1330
+IndiGo,Mumbai,Hyderabad,No info,0,6,5,0,0,20,5,21,40,0,95
+SpiceJet,Kolkata,Banglore,No check-in baggage included,0,1,6,5,1,9,0,11,25,0,145
+IndiGo,Kolkata,Banglore,No info,1,12,5,6,1,15,15,20,30,0,315
+IndiGo,Delhi,Cochin,No info,1,3,3,6,1,10,45,21,0,0,615
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,9,3,5,1,20,50,4,25,1,455
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,12,5,6,1,8,25,4,40,1,1215
+Air India,Kolkata,Banglore,No info,2,24,3,6,1,7,0,1,20,1,1100
+IndiGo,Kolkata,Banglore,No info,0,21,5,1,0,20,20,22,55,0,155
+Jet Airways,Banglore,Delhi,No info,1,6,3,2,0,8,55,19,10,0,615
+IndiGo,Delhi,Cochin,No info,1,9,5,3,0,10,35,21,0,0,625
+Air India,Delhi,Cochin,No info,0,18,5,5,1,18,5,21,10,0,185
+Multiple carriers,Delhi,Cochin,No info,1,3,3,6,1,4,45,18,50,0,845
+IndiGo,Delhi,Cochin,No info,1,9,6,6,1,8,35,22,30,0,835
+IndiGo,Banglore,Delhi,No info,1,3,3,6,1,11,20,15,25,0,245
+IndiGo,Kolkata,Banglore,No info,1,9,4,1,0,6,15,10,20,0,245
+Jet Airways,Delhi,Cochin,No info,1,21,3,3,0,16,0,4,25,1,745
+Multiple carriers,Delhi,Cochin,No info,1,9,6,6,1,13,5,22,30,0,565
+SpiceJet,Chennai,Kolkata,No info,0,24,6,0,0,9,45,12,0,0,135
+Vistara,Banglore,Delhi,No info,1,1,3,4,0,6,40,12,35,0,355
+Multiple carriers,Delhi,Cochin,No info,1,27,6,3,0,13,0,21,0,0,480
+Air India,Banglore,Delhi,No info,0,24,3,6,1,17,0,19,45,0,165
+Vistara,Kolkata,Banglore,No info,1,6,6,3,0,20,20,10,45,1,865
+Jet Airways,Delhi,Cochin,No info,1,27,3,2,0,18,15,19,45,1,1530
+IndiGo,Delhi,Cochin,No info,1,9,6,6,1,4,55,11,30,0,395
+IndiGo,Kolkata,Banglore,No info,1,3,4,2,0,19,35,23,15,0,220
+Air Asia,Kolkata,Banglore,No info,0,24,6,0,0,10,20,12,55,0,155
+Air India,Kolkata,Banglore,No info,2,9,5,3,0,12,0,21,50,0,590
+IndiGo,Banglore,Delhi,No info,0,15,4,0,0,1,30,4,15,0,165
+Multiple carriers,Delhi,Cochin,No info,1,15,6,5,1,8,0,19,15,0,675
+SpiceJet,Kolkata,Banglore,No info,1,15,5,2,0,11,35,18,50,0,435
+SpiceJet,Kolkata,Banglore,No info,1,1,4,0,0,11,35,18,50,0,435
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,21,5,1,0,8,25,16,20,0,475
+IndiGo,Kolkata,Banglore,No info,0,21,6,4,0,9,35,12,20,0,165
+Jet Airways,Banglore,Delhi,No info,1,6,3,2,0,8,0,0,45,1,1005
+IndiGo,Delhi,Cochin,No info,1,27,4,5,1,7,15,12,30,0,315
+Jet Airways,Delhi,Cochin,No info,2,21,3,3,0,19,10,4,25,1,1995
+GoAir,Banglore,Delhi,No info,0,6,5,0,0,7,45,10,40,0,175
+Air India,Delhi,Cochin,No info,1,15,6,5,1,5,15,6,50,1,1535
+IndiGo,Chennai,Kolkata,No info,0,1,3,4,0,19,35,21,55,0,140
+Air Asia,Delhi,Cochin,No info,1,12,6,2,0,7,55,13,25,0,330
+GoAir,Banglore,Delhi,No info,0,21,5,1,0,20,55,23,40,0,165
+Air India,Banglore,Delhi,No info,2,3,3,6,1,5,50,18,40,0,770
+Air India,Banglore,Delhi,No info,0,24,5,4,0,13,20,16,10,0,170
+Air India,Delhi,Cochin,No info,0,1,6,5,1,18,5,21,10,0,185
+Air India,Delhi,Cochin,No info,3,21,3,3,0,5,15,7,40,1,1585
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,12,6,2,0,18,55,8,15,1,800
+Jet Airways,Kolkata,Banglore,No info,1,12,6,2,0,17,0,10,55,1,1075
+IndiGo,Banglore,Delhi,No info,0,21,3,3,0,8,30,11,30,0,180
+Jet Airways,Banglore,Delhi,No info,1,18,3,0,0,22,50,23,0,1,1450
+IndiGo,Kolkata,Banglore,No info,0,3,6,0,0,21,25,0,5,1,160
+Air India,Delhi,Cochin,No info,2,21,3,3,0,13,20,7,40,1,1100
+Air India,Kolkata,Banglore,No info,1,15,5,2,0,10,0,16,15,0,375
+Multiple carriers,Delhi,Cochin,No info,1,24,6,0,0,8,45,21,0,0,735
+IndiGo,Kolkata,Banglore,No info,1,12,6,2,0,19,35,23,15,0,220
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,27,6,3,0,13,25,19,0,1,1775
+IndiGo,Banglore,Delhi,No info,0,15,6,5,1,18,55,21,50,0,175
+IndiGo,Delhi,Cochin,No info,1,21,5,1,0,11,25,1,30,1,845
+Air India,Kolkata,Banglore,No info,1,1,5,2,0,9,10,13,15,0,245
+IndiGo,Delhi,Cochin,No info,1,3,6,0,0,6,50,12,10,0,320
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,21,3,3,0,5,45,18,25,0,760
+Multiple carriers,Delhi,Cochin,No info,1,3,6,0,0,18,0,1,30,1,450
+IndiGo,Kolkata,Banglore,No info,0,1,6,5,1,15,30,18,5,0,155
+Jet Airways,Delhi,Cochin,No info,1,3,3,6,1,9,0,4,25,1,1165
+IndiGo,Kolkata,Banglore,No info,0,3,3,6,1,15,20,17,55,0,155
+SpiceJet,Kolkata,Banglore,No check-in baggage included,0,21,5,1,0,9,0,11,25,0,145
+Multiple carriers,Delhi,Cochin,No info,1,9,5,3,0,6,0,12,35,0,395
+Multiple carriers,Delhi,Cochin,No info,1,9,6,6,1,3,50,12,35,0,525
+Air India,Delhi,Cochin,No info,1,27,3,2,0,12,30,9,25,1,1255
+Vistara,Kolkata,Banglore,No info,1,6,5,0,0,20,20,23,25,1,1625
+Air India,Delhi,Cochin,No info,2,1,6,5,1,10,55,7,40,1,1245
+Air India,Banglore,Delhi,No info,0,18,5,5,1,6,10,8,55,0,165
+Air India,Kolkata,Banglore,No info,2,21,5,1,0,9,25,18,20,0,535
+IndiGo,Kolkata,Banglore,No info,1,12,6,2,0,15,15,20,30,0,315
+IndiGo,Delhi,Cochin,No info,1,9,5,3,0,9,15,21,0,0,705
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,9,5,3,0,16,30,8,15,1,945
+Multiple carriers,Delhi,Cochin,No info,1,27,3,2,0,10,0,1,35,1,935
+Air India,Delhi,Cochin,No info,1,1,6,5,1,3,50,19,15,0,925
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,24,5,4,0,16,30,16,20,1,1430
+Air India,Kolkata,Banglore,No info,1,12,6,2,0,19,0,11,5,1,965
+Vistara,Delhi,Cochin,No info,0,21,5,1,0,14,40,17,50,0,190
+Jet Airways,Banglore,Delhi,No info,1,1,3,4,0,18,40,8,15,1,815
+Jet Airways,Delhi,Cochin,No info,1,9,6,6,1,10,0,19,0,0,540
+SpiceJet,Banglore,Delhi,No info,0,15,4,0,0,21,10,0,5,1,175
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,3,6,0,0,9,0,4,25,1,1165
+IndiGo,Mumbai,Hyderabad,No info,0,1,3,4,0,20,5,21,35,0,90
+IndiGo,Delhi,Cochin,No info,2,6,3,2,0,7,35,21,20,0,825
+Air Asia,Kolkata,Banglore,No info,0,15,3,4,0,19,35,22,5,0,150
+Air India,Delhi,Cochin,No info,2,15,6,5,1,14,25,19,15,1,1730
+Air India,Mumbai,Hyderabad,No info,1,6,3,2,0,9,15,18,5,0,530
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,18,5,5,1,14,5,19,50,0,345
+Jet Airways,Delhi,Cochin,No info,2,9,3,5,1,16,50,4,25,1,2135
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,15,3,4,0,8,55,15,15,0,380
+IndiGo,Delhi,Cochin,No info,1,27,3,2,0,6,40,13,20,0,400
+Multiple carriers,Delhi,Cochin,No info,1,18,5,5,1,9,15,19,0,0,585
+Multiple carriers,Delhi,Cochin,No info,1,9,5,3,0,12,50,19,15,0,385
+Air India,Kolkata,Banglore,No info,2,18,5,5,1,9,25,5,25,1,1200
+Air India,Delhi,Cochin,No info,3,27,5,0,0,5,15,7,40,1,1585
+IndiGo,Banglore,Delhi,No info,0,21,4,6,1,8,30,11,20,0,170
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,3,6,0,0,9,0,19,0,0,600
+IndiGo,Delhi,Cochin,No info,1,9,6,6,1,7,15,12,30,0,315
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,24,6,0,0,7,5,12,35,0,330
+Vistara,Banglore,Delhi,No info,0,18,5,5,1,11,30,14,20,0,170
+Vistara,Kolkata,Banglore,No info,1,12,5,6,1,17,0,23,25,0,385
+SpiceJet,Chennai,Kolkata,No check-in baggage included,0,24,6,0,0,17,45,20,5,0,140
+IndiGo,Chennai,Kolkata,No info,0,12,3,1,0,14,40,17,5,0,145
+Air India,Delhi,Cochin,No info,2,1,6,5,1,12,55,19,15,1,1820
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,18,5,5,1,22,50,19,0,1,1210
+Multiple carriers,Delhi,Cochin,No info,1,9,5,3,0,9,45,16,10,0,385
+Multiple carriers,Delhi,Cochin,No info,1,21,3,3,0,12,50,19,15,0,385
+SpiceJet,Kolkata,Banglore,No check-in baggage included,0,12,6,2,0,17,10,19,40,0,150
+IndiGo,Chennai,Kolkata,No info,0,9,5,3,0,14,45,17,5,0,140
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,6,5,0,0,14,5,22,35,0,510
+Jet Airways,Delhi,Cochin,No info,2,9,5,3,0,5,30,19,0,0,810
+Jet Airways,Kolkata,Banglore,No info,1,9,6,6,1,14,5,22,35,0,510
+Jet Airways,Kolkata,Banglore,No info,1,15,5,2,0,18,55,9,20,1,865
+IndiGo,Delhi,Cochin,No info,1,15,6,5,1,9,15,1,30,1,975
+SpiceJet,Delhi,Cochin,No info,1,12,6,2,0,15,45,22,5,0,380
+Air India,Delhi,Cochin,No info,0,24,6,0,0,5,10,8,0,0,170
+Jet Airways,Banglore,Delhi,No info,1,1,3,4,0,7,0,0,45,1,1065
+Air India,Kolkata,Banglore,No info,2,12,5,6,1,9,25,1,20,1,955
+Air Asia,Kolkata,Banglore,No info,0,6,6,3,0,22,50,1,20,1,150
+Air India,Kolkata,Banglore,No info,2,9,6,6,1,12,0,21,50,0,590
+IndiGo,Delhi,Cochin,No info,1,6,6,3,0,10,35,21,0,0,625
+Jet Airways,Banglore,Delhi,No info,0,27,6,3,0,19,50,22,50,0,180
+Jet Airways,Delhi,Cochin,No info,2,12,6,2,0,14,35,4,25,1,830
+IndiGo,Delhi,Cochin,No info,0,9,3,5,1,14,30,17,35,0,185
+Multiple carriers,Delhi,Cochin,No info,1,12,6,2,0,7,30,21,0,0,810
+Jet Airways,Kolkata,Banglore,No info,1,1,4,0,0,6,30,12,0,0,330
+IndiGo,Delhi,Cochin,No info,1,27,3,2,0,9,10,1,35,1,985
+IndiGo,Delhi,Cochin,No info,1,6,6,3,0,5,10,10,5,0,295
+IndiGo,Banglore,Delhi,No info,0,12,6,2,0,1,30,4,15,0,165
+IndiGo,Banglore,Delhi,No info,0,9,3,5,1,18,55,21,45,0,170
+Multiple carriers,Delhi,Cochin,No info,1,6,3,2,0,6,0,13,20,0,440
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,12,4,4,0,8,20,11,20,0,180
+Air India,Banglore,Delhi,No info,0,6,6,3,0,17,0,19,45,0,165
+IndiGo,Chennai,Kolkata,No info,0,21,3,3,0,22,5,0,25,1,140
+Air India,Delhi,Cochin,No info,2,27,5,0,0,12,0,7,40,1,1180
+IndiGo,Delhi,Cochin,No info,2,9,3,5,1,4,55,21,20,0,985
+GoAir,Banglore,Delhi,No info,0,27,6,3,0,20,55,23,40,0,165
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,12,6,2,0,5,30,4,25,1,1375
+Air India,Mumbai,Hyderabad,No info,0,21,5,1,0,6,20,7,40,0,80
+Multiple carriers,Delhi,Cochin,No info,1,21,5,1,0,7,30,19,15,0,705
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,21,3,3,0,14,5,23,0,0,535
+Air India,Delhi,Cochin,No info,2,9,6,6,1,5,55,19,15,0,800
+Vistara,Banglore,Delhi,No info,0,3,6,0,0,21,0,23,50,0,170
+Jet Airways,Kolkata,Banglore,No info,1,24,5,4,0,9,35,19,10,0,575
+Air Asia,Banglore,Delhi,No info,0,1,5,2,0,11,10,13,55,0,165
+Multiple carriers,Delhi,Cochin,No info,1,9,3,5,1,9,45,22,20,0,755
+SpiceJet,Banglore,Delhi,No info,0,12,6,2,0,21,10,0,5,1,175
+Jet Airways,Kolkata,Banglore,No info,1,24,5,4,0,14,5,12,0,1,1315
+Vistara,Banglore,Delhi,No info,0,21,6,4,0,7,0,9,40,0,160
+Multiple carriers,Delhi,Cochin,No info,1,21,3,3,0,11,30,19,15,0,465
+Multiple carriers,Delhi,Cochin,No info,1,18,5,5,1,15,15,1,30,1,615
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,15,5,2,0,21,10,18,15,1,1265
+GoAir,Delhi,Cochin,No info,1,24,5,4,0,7,25,13,35,0,370
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,21,3,3,0,16,10,18,50,1,1600
+IndiGo,Delhi,Cochin,No info,1,3,3,6,1,17,10,1,35,1,505
+Air India,Delhi,Cochin,No info,2,6,3,2,0,5,55,19,15,1,2240
+Air Asia,Kolkata,Banglore,No info,1,6,5,0,0,6,50,10,30,0,220
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,27,6,3,0,11,40,19,0,0,440
+Jet Airways,Kolkata,Banglore,No info,1,21,5,1,0,9,35,18,0,0,505
+Jet Airways,Delhi,Cochin,No info,1,18,5,5,1,21,50,19,0,1,1270
+Jet Airways,Banglore,Delhi,No info,0,24,4,2,0,6,0,8,45,0,165
+GoAir,Banglore,Delhi,No info,0,15,4,0,0,11,40,14,30,0,170
+Jet Airways,Delhi,Cochin,No info,2,27,6,3,0,23,5,4,25,1,1760
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,12,6,2,0,5,30,4,25,1,1375
+IndiGo,Chennai,Kolkata,No info,0,12,3,1,0,5,15,7,35,0,140
+Jet Airways,Kolkata,Banglore,No info,1,18,5,5,1,20,25,10,55,1,870
+Air India,Mumbai,Hyderabad,No info,0,15,3,4,0,13,55,15,25,0,90
+IndiGo,Delhi,Cochin,No info,1,27,5,0,0,5,10,10,5,0,295
+IndiGo,Banglore,Delhi,No info,0,1,6,5,1,18,25,21,20,0,175
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,21,3,3,0,19,15,4,25,1,550
+Jet Airways,Delhi,Cochin,No info,1,18,5,5,1,7,5,12,35,0,330
+Vistara,Kolkata,Banglore,No info,1,9,5,3,0,20,20,23,25,1,1625
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,6,5,0,0,6,30,19,50,0,800
+Multiple carriers,Delhi,Cochin,No info,1,27,6,3,0,10,35,19,0,0,505
+Jet Airways,Kolkata,Banglore,No info,1,24,3,6,1,21,10,19,40,1,1350
+Jet Airways,Banglore,Delhi,No info,1,6,3,2,0,22,50,11,25,1,755
+SpiceJet,Chennai,Kolkata,No info,0,12,6,2,0,17,45,20,5,0,140
+Multiple carriers,Delhi,Cochin,No info,1,1,5,2,0,12,50,19,15,0,385
+Multiple carriers,Delhi,Cochin,No info,1,12,6,2,0,10,0,21,0,0,660
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,9,6,6,1,10,0,19,0,0,540
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,12,6,2,0,14,5,22,35,0,510
+IndiGo,Delhi,Cochin,No info,1,21,5,1,0,5,5,18,10,0,785
+Vistara Premium economy,Banglore,Delhi,No info,0,3,3,6,1,9,50,12,35,0,165
+IndiGo,Delhi,Cochin,No info,1,18,5,5,1,9,15,21,0,0,705
+Multiple carriers,Delhi,Cochin,In-flight meal not included,1,9,5,3,0,8,0,21,0,0,780
+Jet Airways,Mumbai,Hyderabad,No info,0,9,3,5,1,10,20,11,50,0,90
+Air Asia,Kolkata,Banglore,No info,1,24,3,6,1,22,30,10,40,1,730
+IndiGo,Kolkata,Banglore,No info,1,9,6,6,1,4,50,9,50,0,300
+Air India,Kolkata,Banglore,No info,2,6,5,0,0,9,25,15,5,1,1780
+Multiple carriers,Delhi,Cochin,No info,1,15,6,5,1,10,20,21,0,0,640
+IndiGo,Delhi,Cochin,No info,1,1,6,5,1,10,35,21,0,0,625
+Air India,Kolkata,Banglore,No info,2,12,5,6,1,9,25,5,25,1,1200
+Jet Airways,Delhi,Cochin,No info,2,12,6,2,0,18,20,4,25,1,605
+Multiple carriers,Delhi,Cochin,No info,1,21,5,1,0,17,40,0,55,1,435
+IndiGo,Delhi,Cochin,No info,1,27,3,2,0,8,35,22,20,0,825
+SpiceJet,Kolkata,Banglore,No check-in baggage included,0,3,6,0,0,9,0,11,25,0,145
+IndiGo,Banglore,Delhi,No info,0,27,6,3,0,10,10,13,0,0,170
+Air India,Banglore,Delhi,No info,0,24,3,6,1,6,10,8,55,0,165
+Jet Airways,Delhi,Cochin,No info,2,27,3,2,0,5,25,18,50,0,805
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,12,6,2,0,8,25,12,0,1,1655
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,9,3,5,1,16,0,4,25,1,745
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,21,5,1,0,15,0,12,35,1,1295
+Air India,Kolkata,Banglore,No info,2,12,6,2,0,9,25,13,45,1,1700
+Jet Airways,Kolkata,Banglore,No info,1,24,5,4,0,17,0,10,55,1,1075
+Multiple carriers,Delhi,Cochin,No info,1,21,3,3,0,10,0,18,50,0,530
+Air India,Mumbai,Hyderabad,No info,0,15,5,2,0,13,55,15,25,0,90
+Air India,Delhi,Cochin,No info,2,21,3,3,0,17,15,19,15,1,1560
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,3,6,0,0,2,15,12,35,0,620
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,6,6,3,0,14,5,4,40,1,875
+Jet Airways,Banglore,Delhi,No info,0,12,4,4,0,19,50,22,50,0,180
+SpiceJet,Kolkata,Banglore,No check-in baggage included,0,18,5,5,1,22,20,0,40,1,140
+IndiGo,Banglore,Delhi,No info,0,9,5,3,0,18,25,21,20,0,175
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,27,5,0,0,6,0,8,45,0,165
+Air India,Delhi,Cochin,No info,2,9,3,5,1,5,55,7,40,1,1545
+Multiple carriers,Delhi,Cochin,No info,1,3,6,0,0,14,0,1,30,1,690
+SpiceJet,Chennai,Kolkata,No info,0,3,3,6,1,9,30,12,5,0,155
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,15,6,5,1,8,20,11,20,0,180
+Air India,Delhi,Cochin,No info,1,18,5,5,1,20,0,7,40,1,700
+GoAir,Banglore,Delhi,No info,0,24,3,6,1,20,55,23,50,0,175
+SpiceJet,Delhi,Cochin,No info,1,3,3,6,1,8,45,13,15,0,270
+Multiple carriers,Delhi,Cochin,No info,1,12,6,2,0,7,30,19,0,0,690
+Multiple carriers,Delhi,Cochin,No info,1,15,6,5,1,11,40,21,0,0,560
+Air India,Banglore,Delhi,No info,0,12,5,6,1,21,5,23,55,0,170
+SpiceJet,Kolkata,Banglore,No info,1,1,4,0,0,11,15,18,30,0,435
+Vistara,Banglore,Delhi,No info,0,24,6,0,0,11,30,14,20,0,170
+Air India,Delhi,Cochin,No info,2,27,5,0,0,16,55,19,15,1,1580
+IndiGo,Kolkata,Banglore,No info,1,12,6,2,0,15,15,20,5,0,290
+IndiGo,Kolkata,Banglore,No info,0,27,6,3,0,15,30,18,5,0,155
+IndiGo,Banglore,Delhi,No info,0,24,6,0,0,20,0,22,50,0,170
+IndiGo,Delhi,Cochin,No info,1,9,3,5,1,17,10,1,35,1,505
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,24,3,6,1,18,55,4,45,1,590
+Air India,Delhi,Cochin,No info,2,1,6,5,1,13,20,7,40,1,1100
+Jet Airways,Banglore,Delhi,No info,1,18,3,0,0,7,0,18,25,0,685
+Air India,Kolkata,Banglore,No info,1,1,5,2,0,20,30,8,55,1,745
+Multiple carriers,Delhi,Cochin,No info,1,3,6,0,0,3,50,12,35,0,525
+IndiGo,Chennai,Kolkata,No info,0,12,6,2,0,19,35,21,55,0,140
+Jet Airways,Delhi,Cochin,No info,1,15,6,5,1,7,5,19,0,0,715
+Vistara,Kolkata,Banglore,No info,1,1,5,2,0,20,20,22,40,1,1580
+SpiceJet,Banglore,Delhi,No info,0,18,4,3,0,5,55,8,35,0,160
+Air Asia,Kolkata,Banglore,No info,2,6,5,0,0,15,10,23,30,0,500
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,24,6,0,0,22,50,4,25,1,335
+Multiple carriers,Delhi,Cochin,No info,1,3,3,6,1,9,55,21,0,0,665
+Air India,Delhi,Cochin,No info,2,9,6,6,1,13,5,9,25,1,1220
+IndiGo,Chennai,Kolkata,No info,0,21,3,3,0,14,40,17,5,0,145
+Multiple carriers,Delhi,Cochin,No info,3,6,3,2,0,11,35,1,35,1,840
+Vistara,Kolkata,Banglore,No info,1,24,5,4,0,7,10,10,45,1,1655
+Air India,Banglore,Delhi,No info,3,12,3,1,0,8,50,18,5,1,1995
+SpiceJet,Kolkata,Banglore,No info,0,3,4,2,0,17,10,19,40,0,150
+Multiple carriers,Delhi,Cochin,No info,1,21,5,1,0,7,30,21,0,0,810
+Jet Airways,Banglore,Delhi,No info,1,6,3,2,0,5,50,12,20,0,390
+GoAir,Banglore,Delhi,No info,0,15,5,2,0,20,55,23,40,0,165
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,3,5,4,0,6,0,8,45,0,165
+Jet Airways,Banglore,Delhi,No info,0,27,5,0,0,11,10,14,5,0,175
+Jet Airways,Delhi,Cochin,No info,2,27,5,0,0,23,5,4,25,1,1760
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,21,3,3,0,7,5,4,25,1,1280
+Air India,Banglore,Delhi,No info,0,27,6,3,0,6,10,8,55,0,165
+SpiceJet,Banglore,Delhi,No check-in baggage included,0,21,4,6,1,21,10,0,5,1,175
+Air India,Kolkata,Banglore,No info,2,12,6,2,0,10,0,13,45,1,1665
+Vistara,Kolkata,Banglore,No info,1,12,5,6,1,7,10,20,20,0,790
+IndiGo,Banglore,Delhi,No info,0,9,6,6,1,4,0,6,50,0,170
+SpiceJet,Kolkata,Banglore,No info,0,12,5,6,1,9,0,11,25,0,145
+IndiGo,Delhi,Cochin,No info,1,21,3,3,0,17,30,1,35,1,485
+IndiGo,Kolkata,Banglore,No info,0,1,5,2,0,21,25,0,5,1,160
+IndiGo,Banglore,Delhi,No info,0,9,5,3,0,0,30,3,25,0,175
+Air India,Kolkata,Banglore,No info,1,12,5,6,1,9,25,7,55,1,1350
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,1,6,5,1,18,15,19,0,1,1485
+Multiple carriers,Delhi,Cochin,No info,1,6,5,0,0,14,55,22,30,0,455
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,6,6,3,0,6,0,8,45,0,165
+Air India,Delhi,Cochin,No info,2,12,6,2,0,22,0,19,15,1,1275
+IndiGo,Banglore,Delhi,No info,0,9,5,3,0,22,10,1,0,1,170
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,21,3,3,0,7,0,23,0,0,960
+Multiple carriers,Delhi,Cochin,No info,1,27,6,3,0,13,0,1,30,1,750
+Jet Airways,Delhi,Cochin,No info,2,27,5,0,0,23,5,19,0,1,1195
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,15,5,2,0,6,30,19,50,0,800
+Air India,Mumbai,Hyderabad,No info,1,12,3,1,0,20,0,23,45,1,1665
+IndiGo,Chennai,Kolkata,No info,0,6,5,0,0,11,35,14,0,0,145
+Air India,Kolkata,Banglore,No info,0,27,3,2,0,20,45,23,20,0,155
+Air India,Mumbai,Hyderabad,No info,0,24,6,0,0,19,30,20,45,0,75
+IndiGo,Banglore,Delhi,No info,0,24,3,6,1,20,0,22,55,0,175
+Air India,Mumbai,Hyderabad,No info,2,6,3,2,0,9,40,9,10,1,1410
+Air India,Delhi,Cochin,No info,1,3,3,6,1,20,30,8,15,1,705
+Air India,Delhi,Cochin,No info,0,12,6,2,0,18,5,21,10,0,185
+SpiceJet,Kolkata,Banglore,No info,0,27,4,5,1,6,55,9,30,0,155
+Multiple carriers,Delhi,Cochin,No info,1,18,5,5,1,17,45,1,30,1,465
+Multiple carriers,Delhi,Cochin,No info,1,6,3,2,0,10,0,21,0,0,660
+Multiple carriers,Delhi,Cochin,No info,1,9,5,3,0,9,15,19,0,0,585
+Multiple carriers,Delhi,Cochin,No info,1,9,5,3,0,8,0,21,0,0,780
+SpiceJet,Chennai,Kolkata,No info,0,1,6,5,1,9,45,12,0,0,135
+Vistara,Banglore,Delhi,No info,1,21,3,3,0,6,40,12,35,0,355
+Air India,Banglore,Delhi,No info,0,9,3,5,1,6,10,8,55,0,165
+Jet Airways,Kolkata,Banglore,No info,1,12,5,6,1,21,10,8,15,1,665
+Air Asia,Kolkata,Banglore,No info,0,3,6,0,0,19,55,22,25,0,150
+IndiGo,Banglore,Delhi,No info,0,9,3,5,1,0,40,3,25,0,165
+Air India,Delhi,Cochin,No info,1,3,6,0,0,17,40,23,0,0,320
+Air India,Delhi,Cochin,No info,2,21,5,1,0,6,50,7,40,1,1490
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,6,5,0,0,18,55,4,40,1,585
+Jet Airways,Delhi,Cochin,No info,1,3,6,0,0,13,0,4,25,1,925
+SpiceJet,Delhi,Cochin,No info,1,15,5,2,0,8,45,13,15,0,270
+Jet Airways,Delhi,Cochin,No info,2,9,5,3,0,5,30,4,25,1,1375
+IndiGo,Delhi,Cochin,No info,0,6,4,5,1,5,35,8,50,0,195
+Jet Airways,Kolkata,Banglore,No info,1,24,3,6,1,16,55,22,35,0,340
+SpiceJet,Chennai,Kolkata,No info,0,1,6,5,1,8,20,10,35,0,135
+IndiGo,Banglore,Delhi,No info,0,24,3,6,1,18,55,21,45,0,170
+Air India,Delhi,Cochin,No info,2,21,3,3,0,12,0,19,15,0,435
+Multiple carriers,Delhi,Cochin,No info,1,9,6,6,1,17,45,1,30,1,465
+Air India,Banglore,Delhi,No info,0,24,3,6,1,21,10,23,55,0,165
+Jet Airways,Kolkata,Banglore,No info,1,1,5,2,0,16,30,10,5,1,1055
+IndiGo,Delhi,Cochin,No info,1,9,5,3,0,16,0,21,0,0,300
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,15,5,2,0,8,25,23,35,0,910
+Multiple carriers,Delhi,Cochin,No info,1,12,6,2,0,10,35,19,0,0,505
+IndiGo,Banglore,Delhi,No info,0,21,4,6,1,22,10,1,0,1,170
+SpiceJet,Chennai,Kolkata,No check-in baggage included,0,12,5,6,1,17,45,20,5,0,140
+Jet Airways,Delhi,Cochin,No info,1,24,6,0,0,10,0,19,0,0,540
+IndiGo,Delhi,Cochin,No info,1,15,4,0,0,2,0,7,25,0,325
+IndiGo,Kolkata,Banglore,No info,1,21,5,1,0,15,10,20,50,0,340
+IndiGo,Banglore,Delhi,No info,0,21,5,1,0,23,30,2,20,1,170
+Jet Airways,Delhi,Cochin,No info,2,21,3,3,0,18,25,4,25,1,600
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,3,6,0,0,9,40,19,0,0,560
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,6,5,0,0,7,10,10,10,0,180
+Air India,Banglore,Delhi,No info,2,6,3,2,0,6,45,16,30,1,2025
+SpiceJet,Banglore,Delhi,No info,0,6,5,0,0,21,10,0,5,1,175
+IndiGo,Delhi,Cochin,No info,1,24,6,0,0,15,0,1,30,1,630
+Jet Airways,Kolkata,Banglore,No info,1,24,5,4,0,14,5,20,45,0,400
+Jet Airways,Banglore,Delhi,1 Long layover,1,1,3,4,0,7,0,19,10,0,730
+SpiceJet,Banglore,Delhi,No check-in baggage included,0,1,6,5,1,5,55,8,35,0,160
+Air India,Banglore,Delhi,No info,1,21,3,3,0,9,30,16,20,0,410
+Vistara,Banglore,Delhi,No info,0,18,6,1,0,19,30,22,15,0,165
+IndiGo,Delhi,Cochin,No info,1,3,3,6,1,16,0,21,0,0,300
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,9,5,3,0,2,15,19,0,0,1005
+Jet Airways,Kolkata,Banglore,No info,1,6,6,3,0,6,30,19,50,0,800
+IndiGo,Delhi,Cochin,No info,1,6,3,2,0,7,20,12,30,0,310
+Jet Airways,Mumbai,Hyderabad,No info,0,3,5,4,0,7,5,8,30,0,85
+Jet Airways,Delhi,Cochin,No info,2,12,6,2,0,20,0,4,25,1,505
+Vistara,Banglore,Delhi,No info,0,9,4,1,0,17,0,19,35,0,155
+Jet Airways,Kolkata,Banglore,No info,1,1,4,0,0,20,25,19,10,1,1365
+Air India,Mumbai,Hyderabad,No info,2,6,3,2,0,8,0,18,10,0,610
+IndiGo,Banglore,Delhi,No info,0,18,5,5,1,6,5,8,50,0,165
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,9,3,5,1,16,50,4,25,1,2135
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,21,3,3,0,7,0,18,25,0,685
+Vistara,Banglore,Delhi,No info,0,24,6,0,0,19,30,22,15,0,165
+Multiple carriers,Delhi,Cochin,No info,1,27,5,0,0,9,15,19,0,0,585
+IndiGo,Kolkata,Banglore,No info,0,3,4,2,0,14,25,16,55,0,150
+Air India,Mumbai,Hyderabad,No info,0,9,5,3,0,6,20,7,40,0,80
+Air India,Kolkata,Banglore,No info,2,12,6,2,0,7,0,5,25,1,1345
+Multiple carriers,Delhi,Cochin,No info,1,12,6,2,0,7,30,19,15,0,705
+IndiGo,Mumbai,Hyderabad,No info,0,6,6,3,0,16,55,18,25,0,90
+Jet Airways,Delhi,Cochin,No info,2,18,5,5,1,9,40,4,25,1,1125
+Air India,Mumbai,Hyderabad,No info,0,6,3,2,0,13,55,15,25,0,90
+Jet Airways,Kolkata,Banglore,No info,1,9,6,6,1,20,0,9,20,1,800
+Jet Airways,Kolkata,Banglore,No info,1,9,5,3,0,20,0,8,15,1,735
+IndiGo,Kolkata,Banglore,No info,0,15,6,5,1,11,30,14,5,0,155
+IndiGo,Delhi,Cochin,No info,1,24,5,4,0,16,0,1,30,1,570
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,15,3,4,0,22,50,23,0,1,1450
+IndiGo,Kolkata,Banglore,No info,1,6,4,5,1,15,15,20,5,0,290
+Vistara,Banglore,Delhi,No info,1,15,3,4,0,6,40,21,55,0,915
+Air Asia,Banglore,Delhi,No info,0,15,4,0,0,4,55,7,45,0,170
+Air India,Kolkata,Banglore,No info,2,1,4,0,0,10,0,10,0,1,1440
+Jet Airways,Kolkata,Banglore,No info,1,12,5,6,1,17,0,19,10,1,1570
+IndiGo,Banglore,Delhi,No info,0,15,6,5,1,22,10,1,0,1,170
+Jet Airways,Banglore,Delhi,No info,0,15,6,5,1,7,10,10,10,0,180
+Air Asia,Kolkata,Banglore,No info,1,18,5,5,1,7,35,23,30,0,955
+Multiple carriers,Delhi,Cochin,No info,1,27,3,2,0,7,0,18,50,0,710
+IndiGo,Chennai,Kolkata,No info,0,3,6,0,0,11,35,14,0,0,145
+Multiple carriers,Delhi,Cochin,No info,1,6,3,2,0,11,40,21,0,0,560
+Vistara,Delhi,Cochin,No info,0,27,3,2,0,14,55,17,50,0,175
+Jet Airways,Mumbai,Hyderabad,In-flight meal not included,0,21,3,3,0,10,20,11,50,0,90
+Multiple carriers,Delhi,Cochin,No info,1,27,6,3,0,17,0,1,30,1,510
+Vistara,Banglore,Delhi,No info,0,24,3,6,1,9,50,12,35,0,165
+Air India,Kolkata,Banglore,No info,2,24,5,4,0,12,0,11,10,1,1390
+IndiGo,Banglore,Delhi,No info,0,21,6,4,0,10,10,13,0,0,170
+Jet Airways,Delhi,Cochin,No info,2,24,6,0,0,11,45,12,35,1,1490
+IndiGo,Banglore,Delhi,No info,0,9,4,1,0,0,30,3,25,0,175
+GoAir,Delhi,Cochin,No info,1,6,6,3,0,7,0,12,55,0,355
+Jet Airways,Banglore,Delhi,No info,1,6,3,2,0,16,55,7,40,1,885
+Multiple carriers,Delhi,Cochin,No info,1,9,3,5,1,4,0,19,45,0,945
+Multiple carriers,Delhi,Cochin,No info,1,15,6,5,1,9,15,19,0,0,585
+Jet Airways,Kolkata,Banglore,No info,1,12,6,2,0,8,25,16,20,0,475
+Multiple carriers,Delhi,Cochin,No info,1,15,6,5,1,12,50,19,15,0,385
+Air India,Kolkata,Banglore,No info,0,21,6,4,0,20,45,23,20,0,155
+Jet Airways,Banglore,Delhi,No info,0,1,6,5,1,11,10,14,5,0,175
+Jet Airways,Delhi,Cochin,No info,2,9,5,3,0,5,30,4,25,1,1375
+Air India,Delhi,Cochin,No info,1,27,6,3,0,17,40,8,15,1,875
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,1,5,2,0,20,25,9,45,1,800
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,21,3,3,0,11,40,18,25,0,405
+Jet Airways,Kolkata,Banglore,No info,1,21,5,1,0,6,30,4,40,1,1330
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,21,5,1,0,14,5,12,0,1,1315
+Air India,Mumbai,Hyderabad,No info,1,6,3,2,0,16,40,9,15,1,995
+Vistara,Banglore,Delhi,No info,0,21,5,1,0,21,0,23,50,0,170
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,1,4,0,0,20,0,9,20,1,800
+Jet Airways,Mumbai,Hyderabad,No info,0,15,6,5,1,7,5,8,30,0,85
+SpiceJet,Banglore,Delhi,No check-in baggage included,0,12,6,2,0,21,10,0,5,1,175
+Air India,Delhi,Cochin,No info,2,9,3,5,1,6,50,19,15,1,2185
+Air India,Delhi,Cochin,No info,2,21,5,1,0,12,0,19,15,0,435
+IndiGo,Delhi,Cochin,No info,1,15,6,5,1,7,35,12,10,0,275
+Multiple carriers,Delhi,Cochin,No info,1,3,6,0,0,4,55,19,0,0,845
+Air Asia,Kolkata,Banglore,No info,1,24,3,6,1,7,45,11,30,0,225
+SpiceJet,Mumbai,Hyderabad,No info,0,3,3,6,1,22,45,0,10,1,85
+IndiGo,Delhi,Cochin,No info,0,15,4,0,0,5,35,8,50,0,195
+Jet Airways,Banglore,Delhi,No info,0,9,5,3,0,17,45,20,45,0,180
+Air India,Chennai,Kolkata,No info,0,3,6,0,0,11,40,13,55,0,135
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,9,5,3,0,16,30,12,0,1,1170
+Multiple carriers,Delhi,Cochin,No info,1,1,6,5,1,10,0,19,0,0,540
+Multiple carriers,Delhi,Cochin,No info,1,15,5,2,0,7,30,19,15,0,705
+Multiple carriers,Delhi,Cochin,No info,1,6,3,2,0,7,0,13,20,0,380
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,12,6,2,0,10,0,12,35,1,1595
+Multiple carriers,Delhi,Cochin,No info,1,27,6,3,0,7,0,21,0,0,840
+Air India,Delhi,Cochin,No info,2,15,5,2,0,17,15,19,15,1,1560
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,3,5,4,0,7,10,10,10,0,180
+Jet Airways,Delhi,Cochin,No info,1,9,5,3,0,22,50,19,0,1,1210
+Air Asia,Kolkata,Banglore,No info,0,1,6,5,1,19,55,22,25,0,150
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,12,6,2,0,10,0,19,0,0,540
+Multiple carriers,Delhi,Cochin,No info,1,3,3,6,1,10,20,18,50,0,510
+Multiple carriers,Delhi,Cochin,No info,1,15,5,2,0,4,55,19,15,0,860
+GoAir,Banglore,Delhi,No info,0,24,3,6,1,20,55,23,50,0,175
+Air Asia,Kolkata,Banglore,No info,0,6,5,0,0,22,50,1,20,1,150
+IndiGo,Kolkata,Banglore,No info,0,1,5,2,0,14,25,16,55,0,150
+IndiGo,Delhi,Cochin,No info,1,24,6,0,0,6,50,22,30,0,940
+IndiGo,Delhi,Cochin,No info,1,9,6,6,1,11,55,22,30,0,635
+SpiceJet,Mumbai,Hyderabad,No check-in baggage included,0,15,5,2,0,5,45,7,15,0,90
+Air India,Banglore,Delhi,No info,0,18,5,5,1,21,5,23,55,0,170
+SpiceJet,Mumbai,Hyderabad,No check-in baggage included,0,6,5,0,0,13,15,14,45,0,90
+IndiGo,Delhi,Cochin,No info,0,3,6,0,0,21,5,0,20,1,195
+SpiceJet,Mumbai,Hyderabad,No info,0,1,4,0,0,22,45,0,15,1,90
+Multiple carriers Premium economy,Delhi,Cochin,No info,1,21,3,3,0,17,45,1,35,1,470
+IndiGo,Banglore,Delhi,No info,0,27,6,3,0,20,0,22,50,0,170
+Jet Airways,Delhi,Cochin,No info,2,27,6,3,0,23,5,19,0,1,1195
+Multiple carriers,Delhi,Cochin,No info,1,6,3,2,0,6,0,18,50,0,770
+Jet Airways,Kolkata,Banglore,No info,1,12,6,2,0,14,5,12,0,1,1315
+IndiGo,Banglore,Delhi,No info,0,3,3,6,1,18,55,21,45,0,170
+Vistara,Delhi,Cochin,No info,0,9,6,6,1,6,0,9,10,0,190
+IndiGo,Mumbai,Hyderabad,No info,0,6,5,0,0,16,55,18,25,0,90
+SpiceJet,Kolkata,Banglore,No info,1,12,6,2,0,11,15,18,30,0,435
+IndiGo,Delhi,Cochin,No info,1,3,3,6,1,11,30,1,35,1,845
+Multiple carriers,Delhi,Cochin,No info,1,6,3,2,0,7,5,19,15,0,730
+Vistara,Banglore,Delhi,No info,0,9,5,3,0,11,30,14,20,0,170
+IndiGo,Banglore,Delhi,No info,0,24,3,6,1,8,30,11,30,0,180
+IndiGo,Delhi,Cochin,No info,1,9,6,6,1,10,35,15,35,0,300
+Multiple carriers,Delhi,Cochin,No info,1,1,6,5,1,15,15,1,30,1,615
+IndiGo,Banglore,Delhi,No info,0,1,4,0,0,23,30,2,20,1,170
+Multiple carriers,Delhi,Cochin,No info,1,9,5,3,0,9,15,19,15,0,600
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,12,6,2,0,20,0,18,15,1,1335
+Multiple carriers,Delhi,Cochin,No info,1,15,5,2,0,17,45,1,30,1,465
+Jet Airways,Mumbai,Hyderabad,No info,0,6,6,3,0,7,5,8,30,0,85
+IndiGo,Delhi,Cochin,No info,1,1,6,5,1,16,0,1,30,1,570
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,1,4,0,0,16,30,9,20,1,1010
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,21,3,3,0,7,5,18,50,0,705
+Jet Airways,Delhi,Cochin,No info,2,9,4,1,0,21,25,19,0,1,1295
+Jet Airways,Mumbai,Hyderabad,In-flight meal not included,0,1,4,0,0,7,5,8,30,0,85
+Jet Airways,Delhi,Cochin,No info,1,6,6,3,0,18,15,4,25,1,610
+Multiple carriers,Delhi,Cochin,No info,2,27,5,0,0,15,5,1,30,1,625
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,6,4,5,1,17,45,20,45,0,180
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,24,6,0,0,9,40,19,0,0,560
+Jet Airways,Delhi,Cochin,No info,1,1,6,5,1,20,55,19,0,1,1325
+Jet Airways,Banglore,Delhi,No info,0,9,6,6,1,7,10,10,10,0,180
+Air India,Kolkata,Banglore,No info,2,18,5,5,1,5,50,23,15,0,1045
+Air India,Banglore,Delhi,No info,2,12,3,1,0,6,45,13,55,1,1870
+Jet Airways,Delhi,Cochin,No info,1,3,3,6,1,23,5,4,25,1,320
+Air India,Kolkata,Banglore,No info,2,9,5,3,0,12,0,11,10,1,1390
+Jet Airways,Kolkata,Banglore,No info,1,1,5,2,0,20,25,18,0,1,1295
+Jet Airways,Delhi,Cochin,No info,2,24,6,0,0,19,10,12,35,1,1045
+Air India,Delhi,Cochin,No info,2,6,3,2,0,9,45,9,25,1,1420
+SpiceJet,Kolkata,Banglore,No info,0,18,3,0,0,17,15,19,45,0,150
+Air India,Banglore,Delhi,No info,1,1,3,4,0,9,30,16,20,0,410
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,24,3,6,1,21,10,4,45,1,455
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,15,3,4,0,8,55,9,0,1,1445
+Jet Airways,Banglore,Delhi,No info,0,6,6,3,0,8,20,11,20,0,180
+Air India,Delhi,Cochin,No info,1,9,4,1,0,10,0,19,15,0,555
+IndiGo,Delhi,Cochin,No info,1,1,6,5,1,6,40,21,0,0,860
+Air Asia,Kolkata,Banglore,No info,0,27,5,0,0,19,55,22,25,0,150
+Multiple carriers,Delhi,Cochin,No info,1,1,6,5,1,8,0,21,0,0,780
+Air India,Kolkata,Banglore,No info,2,1,4,0,0,16,50,15,5,1,1335
+Vistara,Banglore,Delhi,No info,0,12,4,4,0,19,30,22,15,0,165
+SpiceJet,Kolkata,Banglore,No info,0,6,5,0,0,6,55,9,30,0,155
+Air India,Delhi,Cochin,No info,0,9,3,5,1,14,10,17,10,0,180
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,1,5,2,0,14,5,19,50,0,345
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,21,3,3,0,18,40,10,25,1,945
+Jet Airways,Banglore,Delhi,No info,1,6,3,2,0,9,45,15,55,0,370
+Air India,Kolkata,Banglore,No info,2,6,5,0,0,7,0,5,25,1,1345
+Air India,Banglore,Delhi,No info,0,27,4,5,1,17,0,19,45,0,165
+IndiGo,Banglore,Delhi,No info,1,1,3,4,0,11,20,15,25,0,245
+IndiGo,Delhi,Cochin,No info,1,15,6,5,1,20,25,1,30,1,305
+IndiGo,Kolkata,Banglore,No info,0,18,6,1,0,15,30,18,5,0,155
+IndiGo,Delhi,Cochin,No info,1,27,3,2,0,7,30,21,0,0,810
+Multiple carriers,Delhi,Cochin,In-flight meal not included,1,18,5,5,1,10,0,1,30,1,930
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,3,6,0,0,14,0,19,0,0,300
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,6,6,3,0,11,10,14,5,0,175
+Air India,Delhi,Cochin,No info,1,24,6,0,0,9,45,9,25,1,1420
+Multiple carriers,Delhi,Cochin,No info,1,1,6,5,1,6,0,12,35,0,395
+Air India,Delhi,Cochin,No info,1,6,4,5,1,9,45,9,25,1,1420
+Jet Airways,Delhi,Cochin,No info,2,6,3,2,0,19,10,4,25,1,1995
+IndiGo,Kolkata,Banglore,No info,0,3,4,2,0,22,15,0,50,1,155
+Multiple carriers,Delhi,Cochin,No info,1,21,5,1,0,14,0,1,30,1,690
+Jet Airways,Mumbai,Hyderabad,No info,0,15,5,2,0,10,20,11,50,0,90
+IndiGo,Banglore,Delhi,No info,0,12,5,6,1,20,0,22,50,0,170
+Jet Airways,Delhi,Cochin,No info,2,15,6,5,1,20,0,19,0,1,1380
+SpiceJet,Kolkata,Banglore,No info,0,18,6,1,0,22,20,0,40,1,140
+Jet Airways,Kolkata,Banglore,No info,1,12,5,6,1,8,25,9,20,1,1495
+Air India,Banglore,Delhi,No info,0,9,5,3,0,6,10,8,55,0,165
+Air India,Chennai,Kolkata,No info,0,6,6,3,0,11,40,13,55,0,135
+Air India,Kolkata,Banglore,No info,2,9,6,6,1,10,0,5,25,1,1165
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,21,3,3,0,8,0,13,15,0,315
+Jet Airways,Delhi,Cochin,In-flight meal not included,0,9,5,3,0,11,0,14,15,0,195
+Multiple carriers,Delhi,Cochin,No info,1,9,4,1,0,8,0,21,0,0,780
+IndiGo,Delhi,Cochin,No info,1,27,3,2,0,10,45,15,30,0,285
+Multiple carriers,Delhi,Cochin,No info,1,24,6,0,0,6,40,19,15,0,755
+Air India,Banglore,Delhi,No info,1,15,3,4,0,8,15,18,40,0,625
+Air India,Delhi,Cochin,No info,1,12,6,2,0,3,50,19,15,0,925
+IndiGo,Delhi,Cochin,No info,1,12,6,2,0,15,10,20,0,0,290
+Air India,Mumbai,Hyderabad,No info,0,18,5,5,1,21,5,22,25,0,80
+Air India,Banglore,Delhi,No info,1,1,3,4,0,11,50,11,35,1,1425
+Multiple carriers,Delhi,Cochin,No info,1,3,6,0,0,7,5,21,0,0,835
+GoAir,Banglore,Delhi,No info,0,9,3,5,1,20,55,23,50,0,175
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,15,6,5,1,8,0,4,25,1,1225
+Air India,Mumbai,Hyderabad,No info,0,6,5,0,0,21,5,22,25,0,80
+SpiceJet,Banglore,Delhi,No info,0,15,3,4,0,20,30,23,20,0,170
+IndiGo,Mumbai,Hyderabad,No info,0,27,3,2,0,16,55,18,25,0,90
+SpiceJet,Mumbai,Hyderabad,No check-in baggage included,0,1,6,5,1,5,45,7,15,0,90
+Air India,Banglore,Delhi,No info,0,1,3,4,0,10,0,12,45,0,165
+Multiple carriers,Delhi,Cochin,No info,1,3,6,0,0,9,0,19,15,0,615
+IndiGo,Kolkata,Banglore,No info,0,6,5,0,0,20,20,22,55,0,155
+SpiceJet,Kolkata,Banglore,No check-in baggage included,0,24,3,6,1,17,15,19,45,0,150
+SpiceJet,Kolkata,Banglore,No info,0,12,5,6,1,22,20,0,40,1,140
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,6,5,0,0,20,0,20,45,1,1485
+Jet Airways,Kolkata,Banglore,No info,1,12,6,2,0,16,30,22,35,0,365
+SpiceJet,Mumbai,Hyderabad,No info,0,1,6,5,1,13,15,14,45,0,90
+Jet Airways,Kolkata,Banglore,No info,1,24,5,4,0,21,10,9,20,1,730
+Jet Airways,Mumbai,Hyderabad,In-flight meal not included,0,1,4,0,0,19,35,21,5,0,90
+Jet Airways,Kolkata,Banglore,No info,1,9,5,3,0,21,10,9,20,1,730
+GoAir,Banglore,Delhi,No info,0,12,6,2,0,11,40,14,30,0,170
+SpiceJet,Banglore,Delhi,No check-in baggage included,0,12,4,4,0,21,10,0,5,1,175
+IndiGo,Kolkata,Banglore,No info,0,27,5,0,0,4,40,7,15,0,155
+Jet Airways,Kolkata,Banglore,No info,1,9,5,3,0,17,0,14,25,1,1285
+Jet Airways,Banglore,Delhi,No info,1,18,3,0,0,21,25,5,5,1,460
+Multiple carriers,Delhi,Cochin,No info,1,15,6,5,1,17,45,1,30,1,465
+IndiGo,Banglore,Delhi,No info,0,15,5,2,0,16,55,19,55,0,180
+Multiple carriers,Delhi,Cochin,No info,1,9,5,3,0,11,40,21,0,0,560
+Jet Airways,Banglore,Delhi,No info,1,1,3,4,0,16,55,11,25,1,1110
+Air India,Mumbai,Hyderabad,No info,0,9,6,6,1,19,30,20,45,0,75
+IndiGo,Chennai,Kolkata,No info,0,15,5,2,0,13,15,15,35,0,140
+IndiGo,Banglore,Delhi,No info,0,9,5,3,0,16,55,19,55,0,180
+IndiGo,Kolkata,Banglore,No info,0,3,5,4,0,9,35,12,20,0,165
+Jet Airways,Delhi,Cochin,No info,2,12,6,2,0,9,40,12,35,1,1615
+Multiple carriers,Delhi,Cochin,No info,1,1,6,5,1,10,20,21,0,0,640
+Jet Airways,Delhi,Cochin,No info,1,27,3,2,0,17,30,19,45,1,1575
+Air India,Kolkata,Banglore,No info,2,9,5,3,0,5,50,12,30,1,1840
+Air India,Delhi,Cochin,No info,1,15,6,5,1,9,45,9,25,1,1420
+Vistara,Chennai,Kolkata,No info,0,9,5,3,0,17,45,20,5,0,140
+IndiGo,Delhi,Cochin,No info,1,6,6,3,0,15,10,20,0,0,290
+Air India,Delhi,Cochin,No info,1,3,3,6,1,8,0,7,40,1,1420
+Multiple carriers,Delhi,Cochin,No info,1,3,3,6,1,15,5,1,35,1,630
+Vistara,Kolkata,Banglore,No info,1,24,5,4,0,20,20,9,5,1,765
+Jet Airways,Delhi,Cochin,No info,2,9,4,1,0,19,10,19,0,1,1430
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,18,6,1,0,19,50,22,50,0,180
+Air India,Delhi,Cochin,No info,1,9,3,5,1,17,45,8,15,1,870
+Air India,Kolkata,Banglore,No info,2,18,5,5,1,8,20,23,15,0,895
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,12,5,6,1,14,5,16,20,1,1575
+SpiceJet,Chennai,Kolkata,No info,0,15,6,5,1,17,45,20,5,0,140
+SpiceJet,Chennai,Kolkata,No check-in baggage included,0,15,6,5,1,17,45,20,5,0,140
+Jet Airways,Mumbai,Hyderabad,No info,0,21,5,1,0,2,55,4,20,0,85
+Air India,Delhi,Cochin,No info,2,15,6,5,1,13,15,19,15,1,1800
+Jet Airways,Delhi,Cochin,No info,2,27,5,0,0,9,40,19,0,0,560
+IndiGo,Kolkata,Banglore,No info,0,18,3,0,0,21,25,0,5,1,160
+IndiGo,Delhi,Cochin,No info,1,27,3,2,0,7,20,12,30,0,310
+Multiple carriers,Delhi,Cochin,No info,1,27,6,3,0,11,25,19,0,0,455
+IndiGo,Banglore,Delhi,No info,0,24,4,2,0,21,15,0,15,1,180
+Multiple carriers,Delhi,Cochin,No info,1,27,5,0,0,4,55,12,35,0,460
+Jet Airways,Kolkata,Banglore,No info,1,21,5,1,0,20,25,23,35,1,1630
+IndiGo,Kolkata,Banglore,No info,0,15,4,0,0,15,15,17,45,0,150
+SpiceJet,Mumbai,Hyderabad,No info,0,15,5,2,0,13,15,14,45,0,90
+Multiple carriers,Delhi,Cochin,No info,1,3,3,6,1,9,55,1,35,1,940
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,1,4,0,0,18,55,8,15,1,800
+IndiGo,Delhi,Cochin,No info,1,6,6,3,0,17,10,1,30,1,500
+Multiple carriers,Delhi,Cochin,No info,1,9,5,3,0,10,0,21,0,0,660
+Multiple carriers,Delhi,Cochin,No info,1,12,6,2,0,11,30,19,15,0,465
+Jet Airways,Kolkata,Banglore,No info,1,9,5,3,0,9,35,18,0,0,505
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,15,5,2,0,21,10,8,15,1,665
+Jet Airways,Kolkata,Banglore,No info,1,1,4,0,0,20,0,20,45,1,1485
+Vistara,Banglore,Delhi,No info,0,15,6,5,1,19,30,22,15,0,165
+Jet Airways,Delhi,Cochin,No info,2,15,6,5,1,18,20,19,0,1,1480
+IndiGo,Banglore,Delhi,No info,0,24,4,2,0,7,10,10,5,0,175
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,21,5,1,0,16,30,23,35,0,425
+Air India,Mumbai,Hyderabad,No info,0,18,5,5,1,19,30,20,45,0,75
+Vistara,Kolkata,Banglore,No info,1,15,5,2,0,20,20,23,25,1,1625
+Jet Airways,Delhi,Cochin,No info,2,6,6,3,0,5,30,19,0,0,810
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,1,4,0,0,17,30,19,0,1,1530
+Multiple carriers,Delhi,Cochin,No info,1,24,6,0,0,10,0,1,30,1,930
+IndiGo,Kolkata,Banglore,No info,1,9,5,3,0,19,35,23,15,0,220
+IndiGo,Delhi,Cochin,No info,1,6,3,2,0,6,40,15,30,0,530
+Multiple carriers,Delhi,Cochin,No info,1,9,5,3,0,7,10,22,30,0,920
+Air India,Delhi,Cochin,No info,1,27,6,3,0,10,0,19,15,0,555
+IndiGo,Delhi,Cochin,No info,1,15,5,2,0,8,35,22,30,0,835
+SpiceJet,Kolkata,Banglore,No info,0,27,4,5,1,14,55,17,25,0,150
+Multiple carriers,Delhi,Cochin,No info,1,12,6,2,0,13,0,21,0,0,480
+Multiple carriers,Delhi,Cochin,No info,1,27,6,3,0,9,0,21,0,0,720
+Air India,Mumbai,Hyderabad,No info,1,6,3,2,0,19,40,9,10,1,810
+Vistara,Banglore,Delhi,No info,0,3,4,2,0,21,0,23,50,0,170
+Multiple carriers,Delhi,Cochin,No info,1,9,6,6,1,8,0,21,0,0,780
+Multiple carriers,Delhi,Cochin,No info,1,24,6,0,0,10,0,21,0,0,660
+Multiple carriers,Delhi,Cochin,No info,1,6,3,2,0,11,40,18,50,0,430
+Vistara,Mumbai,Hyderabad,No info,1,6,3,2,0,15,40,19,55,1,1695
+Jet Airways,Delhi,Cochin,No info,1,3,3,6,1,13,0,18,50,0,350
+SpiceJet,Kolkata,Banglore,No info,0,1,6,5,1,14,55,17,25,0,150
+Jet Airways,Delhi,Cochin,No info,2,6,6,3,0,5,30,4,25,1,1375
+Multiple carriers,Delhi,Cochin,In-flight meal not included,1,6,3,2,0,15,5,1,35,1,630
+Multiple carriers,Delhi,Cochin,No info,1,9,4,1,0,7,30,19,0,0,690
+Jet Airways,Kolkata,Banglore,No info,1,12,6,2,0,8,25,4,40,1,1215
+Jet Airways,Delhi,Cochin,No info,1,1,6,5,1,13,0,4,25,1,925
+Air India,Delhi,Cochin,No info,1,6,6,3,0,17,40,23,0,0,320
+Multiple carriers,Delhi,Cochin,No info,1,12,6,2,0,17,30,1,30,1,480
+IndiGo,Kolkata,Banglore,No info,0,24,3,6,1,21,25,0,5,1,160
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,24,3,6,1,6,30,20,40,0,850
+Vistara,Banglore,Delhi,No info,0,15,3,4,0,11,30,14,10,0,160
+Air India,Delhi,Cochin,No info,2,1,6,5,1,7,5,9,25,1,1580
+IndiGo,Chennai,Kolkata,No info,0,1,3,4,0,22,5,0,25,1,140
+Air India,Delhi,Cochin,No info,1,18,5,5,1,6,10,23,0,0,1010
+Air India,Delhi,Cochin,No info,1,24,6,0,0,8,0,19,15,0,675
+SpiceJet,Kolkata,Banglore,No check-in baggage included,0,9,5,3,0,22,20,0,40,1,140
+IndiGo,Banglore,Delhi,No info,0,24,3,6,1,1,30,4,15,0,165
+IndiGo,Delhi,Cochin,No info,1,6,5,0,0,16,0,1,30,1,570
+Air India,Delhi,Cochin,No info,2,12,6,2,0,16,40,19,15,1,1595
+Air India,Kolkata,Banglore,No info,2,15,5,2,0,12,0,21,50,0,590
+Multiple carriers,Delhi,Cochin,No info,1,15,6,5,1,17,30,1,30,1,480
+Jet Airways,Delhi,Cochin,No info,0,3,6,0,0,11,0,14,15,0,195
+Air India,Delhi,Cochin,No info,2,21,5,1,0,12,55,19,15,1,1820
+Multiple carriers,Delhi,Cochin,No info,1,27,3,2,0,19,0,1,35,1,395
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,21,5,1,0,15,0,19,0,1,1680
+Multiple carriers,Delhi,Cochin,No info,1,12,6,2,0,13,0,19,15,0,375
+Air India,Chennai,Kolkata,No info,0,24,5,4,0,11,40,13,55,0,135
+IndiGo,Delhi,Cochin,No info,1,15,5,2,0,20,25,1,30,1,305
+Air India,Delhi,Cochin,No info,1,15,6,5,1,13,0,7,40,1,1120
+Air India,Delhi,Cochin,No info,2,9,3,5,1,19,45,19,15,1,1410
+Air India,Kolkata,Banglore,No info,2,15,5,2,0,17,30,13,45,1,1215
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,12,6,2,0,21,50,19,0,1,1270
+Jet Airways,Banglore,Delhi,No info,0,9,4,1,0,17,45,20,45,0,180
+Jet Airways,Mumbai,Hyderabad,No info,0,1,3,4,0,19,35,21,5,0,90
+Jet Airways,Delhi,Cochin,No info,2,18,5,5,1,23,5,19,0,1,1195
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,18,5,5,1,16,30,4,40,1,730
+Multiple carriers,Delhi,Cochin,No info,1,24,6,0,0,11,30,21,0,0,570
+Jet Airways,Delhi,Cochin,No info,1,9,6,6,1,2,15,19,0,0,1005
+Jet Airways,Kolkata,Banglore,No info,1,1,5,2,0,18,55,8,15,1,800
+Air India,Delhi,Cochin,No info,2,3,3,6,1,5,55,19,15,1,2240
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,9,6,6,1,10,0,12,35,1,1595
+Multiple carriers,Delhi,Cochin,No info,1,3,6,0,0,13,0,21,0,0,480
+IndiGo,Delhi,Cochin,No info,1,15,6,5,1,15,0,1,30,1,630
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,12,6,2,0,19,45,12,35,1,1010
+IndiGo,Delhi,Cochin,No info,1,3,3,6,1,14,20,22,20,0,480
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,21,3,3,0,15,0,18,50,1,1670
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,21,3,3,0,8,0,16,10,0,490
+Air India,Banglore,Delhi,No info,2,9,3,5,1,8,50,23,55,1,2345
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,18,6,1,0,17,45,20,45,0,180
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,1,5,2,0,14,5,10,5,1,1200
+GoAir,Kolkata,Banglore,No info,1,1,4,0,0,23,30,7,45,1,495
+IndiGo,Banglore,Delhi,No info,0,27,5,0,0,18,55,21,50,0,175
+Multiple carriers,Delhi,Cochin,No info,1,9,5,3,0,7,0,21,0,0,840
+IndiGo,Delhi,Cochin,No info,1,9,6,6,1,7,30,21,0,0,810
+SpiceJet,Banglore,Delhi,No info,0,27,6,3,0,9,30,12,20,0,170
+Jet Airways,Banglore,Delhi,No info,1,6,3,2,0,20,35,20,20,1,1425
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,9,5,3,0,21,50,4,25,1,395
+SpiceJet,Banglore,Delhi,No info,0,3,3,6,1,5,45,8,35,0,170
+Multiple carriers,Delhi,Cochin,No info,1,1,6,5,1,6,0,19,0,0,780
+SpiceJet,Mumbai,Hyderabad,No check-in baggage included,0,27,5,0,0,5,45,7,15,0,90
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,21,5,1,0,9,0,4,25,1,1165
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,24,6,0,0,5,30,4,25,1,1375
+Jet Airways,Delhi,Cochin,No info,1,1,6,5,1,20,55,4,25,1,450
+IndiGo,Delhi,Cochin,No info,1,6,6,3,0,17,30,1,30,1,480
+Air India,Kolkata,Banglore,No info,0,3,3,6,1,20,45,23,20,0,155
+Jet Airways,Delhi,Cochin,No info,1,24,6,0,0,20,55,4,25,1,450
+Air India,Delhi,Cochin,No info,0,3,4,2,0,5,10,8,0,0,170
+Vistara,Banglore,Delhi,No info,1,9,3,5,1,6,40,12,35,0,355
+IndiGo,Mumbai,Hyderabad,No info,0,3,4,2,0,21,20,22,50,0,90
+Jet Airways,Kolkata,Banglore,No info,1,15,5,2,0,20,0,9,20,1,800
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,6,5,0,0,16,30,16,20,1,1430
+Air India,Kolkata,Banglore,No info,1,12,5,6,1,7,0,23,15,0,975
+Multiple carriers,Delhi,Cochin,No info,1,3,6,0,0,14,0,21,0,0,420
+Jet Airways,Delhi,Cochin,No info,2,21,5,1,0,9,40,4,25,1,1125
+IndiGo,Kolkata,Banglore,No info,1,1,4,0,0,15,15,20,30,0,315
+Air India,Delhi,Cochin,No info,1,6,3,2,0,8,0,7,40,1,1420
+Multiple carriers,Delhi,Cochin,No info,1,12,6,2,0,10,35,19,15,0,520
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,1,5,2,0,6,30,19,50,0,800
+Multiple carriers,Delhi,Cochin,No info,1,3,6,0,0,10,0,1,30,1,930
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,21,5,1,0,8,25,9,20,1,1495
+Air India,Kolkata,Banglore,No info,2,9,6,6,1,16,50,5,35,1,765
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,24,6,0,0,5,30,19,0,0,810
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,1,4,0,0,14,5,22,35,0,510
+Vistara,Banglore,Delhi,No info,0,15,6,5,1,11,30,14,20,0,170
+IndiGo,Mumbai,Hyderabad,No info,0,18,6,1,0,16,55,18,25,0,90
+IndiGo,Delhi,Cochin,No info,1,3,3,6,1,6,40,21,0,0,860
+Jet Airways,Kolkata,Banglore,No info,1,24,5,4,0,6,30,4,40,1,1330
+Air India,Delhi,Cochin,No info,1,15,6,5,1,20,0,7,40,1,700
+Air India,Delhi,Cochin,No info,1,3,6,0,0,9,45,9,25,1,1420
+Vistara,Banglore,Delhi,No info,0,12,5,6,1,19,30,22,15,0,165
+IndiGo,Delhi,Cochin,No info,1,12,6,2,0,6,50,16,10,0,560
+IndiGo,Kolkata,Banglore,No info,0,18,4,3,0,15,15,17,45,0,150
+IndiGo,Kolkata,Banglore,No info,0,12,5,6,1,14,25,16,55,0,150
+Jet Airways,Kolkata,Banglore,No info,1,24,5,4,0,20,25,22,5,1,1540
+IndiGo,Banglore,Delhi,No info,0,6,4,5,1,21,15,0,15,1,180
+Multiple carriers,Delhi,Cochin,No info,1,9,6,6,1,15,0,1,30,1,630
+IndiGo,Delhi,Cochin,No info,1,9,6,6,1,5,5,12,10,0,425
+IndiGo,Mumbai,Hyderabad,No info,0,9,3,5,1,20,5,21,35,0,90
+Vistara,Banglore,Delhi,No info,0,1,5,2,0,17,0,19,35,0,155
+Jet Airways,Kolkata,Banglore,No info,1,15,5,2,0,20,0,10,5,1,845
+Air India,Delhi,Cochin,No info,2,21,5,1,0,19,45,19,15,1,1410
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,3,4,2,0,9,0,19,0,0,600
+IndiGo,Delhi,Cochin,No info,1,9,3,5,1,8,35,22,20,0,825
+Air India,Kolkata,Banglore,No info,2,12,5,6,1,16,50,5,35,1,765
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,12,5,6,1,18,55,23,35,1,1720
+Jet Airways,Delhi,Cochin,No info,2,1,6,5,1,9,40,19,0,0,560
+Jet Airways,Kolkata,Banglore,No info,1,18,5,5,1,8,25,19,50,0,685
+Air India,Banglore,Delhi,No info,2,12,3,1,0,5,50,22,10,0,980
+IndiGo,Delhi,Cochin,No info,1,9,3,5,1,16,10,22,20,0,370
+Air India,Delhi,Cochin,No info,2,3,6,0,0,22,0,19,15,1,1275
+Jet Airways,Delhi,Cochin,No info,2,9,6,6,1,9,25,12,35,1,1630
+Jet Airways,Mumbai,Hyderabad,No info,0,15,5,2,0,19,35,21,5,0,90
+Air India,Delhi,Cochin,No info,1,3,4,2,0,9,45,9,25,1,1420
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,15,5,2,0,16,30,20,45,1,1695
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,6,3,2,0,15,5,4,25,1,800
+Jet Airways,Delhi,Cochin,No info,1,9,3,5,1,15,5,4,25,1,800
+Jet Airways,Kolkata,Banglore,No info,1,1,4,0,0,9,35,22,5,0,750
+Jet Airways,Kolkata,Banglore,No info,1,15,5,2,0,9,35,9,45,1,1450
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,12,3,1,0,22,55,19,10,1,1215
+Jet Airways,Delhi,Cochin,No info,1,6,3,2,0,20,50,4,25,1,455
+Multiple carriers,Delhi,Cochin,No info,1,3,6,0,0,11,40,19,0,0,440
+Air India,Banglore,Delhi,No info,0,24,5,4,0,10,0,12,45,0,165
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,15,5,2,0,21,10,12,0,1,890
+Air India,Delhi,Cochin,No info,2,27,5,0,0,7,10,19,15,0,725
+SpiceJet,Chennai,Kolkata,No check-in baggage included,0,12,6,2,0,8,20,10,35,0,135
+Air India,Banglore,Delhi,No info,1,21,3,3,0,8,50,22,5,0,795
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,24,4,2,0,15,15,18,10,0,175
+Air India,Banglore,Delhi,No info,0,12,6,2,0,17,0,19,45,0,165
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,15,5,2,0,21,10,22,35,1,1525
+IndiGo,Banglore,Delhi,No info,0,21,6,4,0,1,30,4,15,0,165
+Jet Airways,Kolkata,Banglore,No info,1,1,5,2,0,14,5,9,20,1,1155
+Jet Airways,Mumbai,Hyderabad,No info,0,24,6,0,0,10,20,11,50,0,90
+Jet Airways,Kolkata,Banglore,No info,1,24,5,4,0,20,0,10,5,1,845
+SpiceJet,Banglore,Delhi,No info,0,1,3,4,0,5,45,8,35,0,170
+IndiGo,Mumbai,Hyderabad,No info,0,3,5,4,0,12,0,13,30,0,90
+Air India,Delhi,Cochin,No info,1,9,3,5,1,9,45,9,25,1,1420
+Vistara,Kolkata,Banglore,No info,1,9,6,6,1,20,20,9,5,1,765
+Jet Airways,Delhi,Cochin,No info,2,24,6,0,0,19,10,19,0,1,1430
+Air India,Banglore,Delhi,No info,2,3,3,6,1,17,0,22,55,1,1795
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,1,4,0,0,16,30,12,0,1,1170
+Jet Airways,Mumbai,Hyderabad,In-flight meal not included,0,1,5,2,0,10,20,11,50,0,90
+Multiple carriers,Delhi,Cochin,No info,1,15,6,5,1,13,0,21,0,0,480
+IndiGo,Delhi,Cochin,No info,2,21,3,3,0,8,35,21,20,0,765
+Multiple carriers,Delhi,Cochin,No info,1,6,6,3,0,7,30,19,0,0,690
+Jet Airways,Kolkata,Banglore,No info,1,12,6,2,0,8,25,10,5,1,1540
+IndiGo,Delhi,Cochin,No info,1,6,3,2,0,11,30,1,35,1,845
+Air India,Kolkata,Banglore,No info,1,9,6,6,1,9,25,11,10,1,1545
+Air India,Delhi,Cochin,No info,2,15,6,5,1,5,0,19,15,1,2295
+Jet Airways,Delhi,Cochin,No info,2,9,6,6,1,9,35,12,35,1,1620
+Air India,Kolkata,Banglore,No info,2,24,3,6,1,7,0,13,45,1,1845
+Air Asia,Kolkata,Banglore,No info,0,12,4,4,0,10,20,12,55,0,155
+IndiGo,Kolkata,Banglore,No info,1,1,5,2,0,17,35,22,15,0,280
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,9,5,3,0,19,45,12,35,1,1010
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,27,6,3,0,15,15,18,10,0,175
+Air India,Banglore,Delhi,No info,0,15,5,2,0,17,0,19,45,0,165
+Air India,Delhi,Cochin,No info,1,9,6,6,1,13,30,23,0,0,570
+SpiceJet,Banglore,Delhi,No check-in baggage included,0,27,4,5,1,21,10,0,5,1,175
+Jet Airways,Delhi,Cochin,No info,2,27,6,3,0,13,25,19,0,1,1775
+IndiGo,Kolkata,Banglore,No info,0,9,5,3,0,15,15,17,45,0,150
+GoAir,Banglore,Delhi,No info,0,9,5,3,0,11,40,14,30,0,170
+Multiple carriers,Delhi,Cochin,No info,1,27,3,2,0,9,45,16,10,0,385
+IndiGo,Delhi,Cochin,No info,1,1,6,5,1,15,10,20,0,0,290
+Jet Airways,Kolkata,Banglore,No info,1,6,6,3,0,18,55,16,20,1,1285
+Jet Airways,Banglore,Delhi,No info,0,6,5,0,0,11,10,14,5,0,175
+GoAir,Delhi,Cochin,No info,1,21,3,3,0,6,0,13,20,0,440
+IndiGo,Delhi,Cochin,No info,1,6,6,3,0,4,55,21,0,0,965
+IndiGo,Mumbai,Hyderabad,No info,0,3,6,0,0,16,55,18,25,0,90
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,1,4,0,0,20,0,4,40,1,520
+Air Asia,Kolkata,Banglore,No info,2,15,4,0,0,15,10,23,30,0,500
+SpiceJet,Mumbai,Hyderabad,No check-in baggage included,0,3,5,4,0,22,45,0,15,1,90
+IndiGo,Kolkata,Banglore,No info,0,9,6,6,1,4,40,7,15,0,155
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,21,3,3,0,8,55,18,25,0,570
+Multiple carriers,Delhi,Cochin,No info,1,9,4,1,0,9,0,19,0,0,600
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,27,5,0,0,19,50,22,50,0,180
+IndiGo,Delhi,Cochin,No info,0,27,5,0,0,5,35,8,50,0,195
+IndiGo,Mumbai,Hyderabad,No info,0,18,5,5,1,2,35,4,5,0,90
+Jet Airways,Delhi,Cochin,No info,1,18,5,5,1,13,0,19,0,0,360
+SpiceJet,Chennai,Kolkata,No check-in baggage included,0,12,5,6,1,8,20,10,35,0,135
+Jet Airways,Delhi,Cochin,No info,2,24,6,0,0,9,40,4,25,1,1125
+SpiceJet,Banglore,Delhi,No info,0,6,6,3,0,9,30,12,20,0,170
+Air India,Delhi,Cochin,No info,2,15,6,5,1,10,55,19,15,0,500
+Jet Airways,Banglore,Delhi,No info,0,15,5,2,0,7,10,10,10,0,180
+Multiple carriers,Delhi,Cochin,No info,1,24,5,4,0,12,50,19,15,0,385
+Multiple carriers,Delhi,Cochin,No info,1,24,6,0,0,8,0,19,0,0,660
+Jet Airways,Delhi,Cochin,No info,1,6,3,2,0,17,30,4,25,1,655
+Vistara,Banglore,Delhi,No info,0,1,3,4,0,16,0,18,35,0,155
+Jet Airways,Banglore,Delhi,No info,1,1,3,4,0,11,40,19,10,0,450
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,15,5,2,0,14,5,22,35,0,510
+Multiple carriers,Delhi,Cochin,No info,1,9,5,3,0,16,0,1,30,1,570
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,6,6,3,0,14,5,22,35,0,510
+Multiple carriers,Delhi,Cochin,No info,1,15,6,5,1,10,0,21,0,0,660
+IndiGo,Kolkata,Banglore,No info,0,18,3,0,0,14,20,16,55,0,155
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,6,5,0,0,8,25,20,45,0,740
+Air Asia,Delhi,Cochin,No info,1,9,5,3,0,7,55,22,25,0,870
+Multiple carriers,Delhi,Cochin,No info,1,6,3,2,0,8,0,18,50,0,650
+Air India,Mumbai,Hyderabad,No info,0,27,6,3,0,6,20,7,40,0,80
+Vistara,Banglore,Delhi,No info,0,18,4,3,0,11,30,14,20,0,170
+IndiGo,Banglore,Delhi,No info,0,9,5,3,0,20,0,22,50,0,170
+Multiple carriers,Delhi,Cochin,No info,1,9,5,3,0,11,40,19,0,0,440
+Multiple carriers,Delhi,Cochin,No info,1,18,5,5,1,10,0,21,0,0,660
+Jet Airways,Delhi,Cochin,No info,1,27,3,2,0,19,45,19,45,1,1440
+Jet Airways,Kolkata,Banglore,No info,1,6,6,3,0,18,55,22,35,1,1660
+Jet Airways,Delhi,Cochin,No info,2,9,6,6,1,20,0,4,25,1,505
+Multiple carriers,Delhi,Cochin,No info,1,9,5,3,0,19,0,1,30,1,390
+Jet Airways,Kolkata,Banglore,No info,1,9,5,3,0,20,0,9,20,1,800
+IndiGo,Kolkata,Banglore,No info,1,24,5,4,0,17,35,22,15,0,280
+GoAir,Banglore,Delhi,No info,0,18,3,0,0,7,45,10,40,0,175
+Multiple carriers,Delhi,Cochin,No info,1,21,3,3,0,12,50,21,0,0,490
+Air Asia,Kolkata,Banglore,No info,0,3,3,6,1,10,20,12,55,0,155
+SpiceJet,Kolkata,Banglore,No info,0,6,4,5,1,6,55,9,30,0,155
+Multiple carriers,Delhi,Cochin,No info,1,9,6,6,1,17,30,1,30,1,480
+Jet Airways,Kolkata,Banglore,No info,1,9,5,3,0,18,55,4,40,1,585
+IndiGo,Banglore,Delhi,No info,0,24,5,4,0,0,30,3,25,0,175
+IndiGo,Kolkata,Banglore,No info,0,1,3,4,0,5,30,8,20,0,170
+IndiGo,Kolkata,Banglore,No info,0,1,4,0,0,22,15,0,50,1,155
+SpiceJet,Banglore,Delhi,No info,0,18,4,3,0,9,30,12,20,0,170
+Multiple carriers,Delhi,Cochin,No info,1,9,5,3,0,12,50,21,0,0,490
+Jet Airways,Kolkata,Banglore,No info,1,12,6,2,0,8,25,20,45,0,740
+SpiceJet,Delhi,Cochin,No info,1,27,6,3,0,15,45,22,5,0,380
+Air India,Delhi,Cochin,No info,2,1,6,5,1,16,40,19,15,1,1595
+IndiGo,Banglore,Delhi,No info,0,6,5,0,0,18,25,21,20,0,175
+SpiceJet,Chennai,Kolkata,No info,0,12,6,2,0,9,45,12,0,0,135
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,9,3,5,1,21,50,4,25,1,395
+IndiGo,Delhi,Cochin,No info,1,12,6,2,0,6,50,22,30,0,940
+Jet Airways,Kolkata,Banglore,No info,1,18,5,5,1,17,0,22,5,1,1745
+Air India,Kolkata,Banglore,No info,2,6,6,3,0,8,20,23,15,0,895
+Jet Airways,Kolkata,Banglore,No info,1,15,5,2,0,18,55,4,40,1,585
+Air India,Delhi,Cochin,No info,2,15,6,5,1,22,0,19,15,1,1275
+Multiple carriers,Delhi,Cochin,No info,1,24,6,0,0,6,0,19,15,0,795
+Jet Airways,Delhi,Cochin,No info,1,3,3,6,1,13,0,4,25,1,925
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,3,6,0,0,13,0,4,25,1,925
+IndiGo,Delhi,Cochin,No info,1,9,6,6,1,11,25,1,30,1,845
+IndiGo,Banglore,Delhi,No info,0,6,5,0,0,4,0,6,50,0,170
+IndiGo,Kolkata,Banglore,No info,0,6,3,2,0,10,10,12,55,0,165
+IndiGo,Banglore,Delhi,No info,0,24,4,2,0,10,10,13,0,0,170
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,15,4,0,0,6,0,8,45,0,165
+Multiple carriers,Delhi,Cochin,No info,1,6,6,3,0,9,0,21,0,0,720
+Jet Airways,Delhi,Cochin,No info,2,9,3,5,1,10,45,18,50,1,1925
+Jet Airways,Delhi,Cochin,No info,1,6,3,2,0,20,50,19,45,1,1375
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,12,3,1,0,20,35,11,25,1,890
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,24,3,6,1,19,45,8,10,1,745
+Multiple carriers,Delhi,Cochin,No info,1,3,6,0,0,10,20,19,15,0,535
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,21,5,1,0,5,30,19,0,0,810
+IndiGo,Mumbai,Hyderabad,No info,0,9,5,3,0,9,10,10,40,0,90
+Air Asia,Kolkata,Banglore,No info,0,6,5,0,0,10,20,12,55,0,155
+GoAir,Banglore,Delhi,No info,0,3,6,0,0,7,45,10,40,0,175
+Air India,Delhi,Cochin,No info,2,15,5,2,0,19,45,19,15,1,1410
+Air India,Delhi,Cochin,No info,2,27,6,3,0,13,20,7,40,1,1100
+Vistara,Kolkata,Banglore,No info,1,9,6,6,1,20,20,22,55,1,1595
+IndiGo,Delhi,Cochin,No info,1,15,4,0,0,2,0,7,45,0,345
+Jet Airways,Kolkata,Banglore,No info,1,15,5,2,0,18,55,12,0,1,1025
+Air India,Kolkata,Banglore,No info,2,9,5,3,0,9,50,23,15,0,805
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,15,5,2,0,8,25,16,20,0,475
+IndiGo,Kolkata,Banglore,No info,0,15,3,4,0,15,10,17,45,0,155
+SpiceJet,Kolkata,Banglore,No info,0,1,4,0,0,17,10,19,40,0,150
+Multiple carriers,Delhi,Cochin,No info,1,15,6,5,1,17,0,1,30,1,510
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,12,6,2,0,15,0,19,0,1,1680
+Air India,Delhi,Cochin,No info,1,24,6,0,0,17,40,9,35,1,955
+Air India,Delhi,Cochin,No info,2,9,3,5,1,10,55,19,15,1,1940
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,27,3,2,0,20,50,4,25,1,455
+Multiple carriers,Delhi,Cochin,No info,1,6,6,3,0,7,10,16,10,0,540
+Air India,Kolkata,Banglore,No info,0,6,6,3,0,14,15,16,45,0,150
+Multiple carriers,Delhi,Cochin,No info,1,6,3,2,0,6,0,21,0,0,900
+IndiGo,Mumbai,Hyderabad,No info,0,15,6,5,1,2,35,4,5,0,90
+Multiple carriers,Delhi,Cochin,No info,1,18,5,5,1,8,45,19,0,0,615
+Vistara,Chennai,Kolkata,No info,0,9,6,6,1,7,45,10,0,0,135
+Jet Airways,Delhi,Cochin,No info,2,18,5,5,1,19,10,12,35,1,1045
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,9,6,6,1,14,5,4,40,1,875
+Air India,Banglore,Delhi,No info,2,1,3,4,0,8,50,10,35,1,1545
+Air India,Kolkata,Banglore,No info,2,24,5,4,0,7,0,5,25,1,1345
+IndiGo,Banglore,Delhi,No info,0,6,6,3,0,6,5,8,50,0,165
+Air India,Delhi,Cochin,No info,1,3,3,6,1,20,40,9,25,1,765
+Air India,Delhi,Cochin,No info,2,15,6,5,1,22,0,19,15,1,1275
+Jet Airways,Kolkata,Banglore,No info,1,6,6,3,0,6,30,18,15,0,705
+Air Asia,Kolkata,Banglore,No info,0,12,6,2,0,22,50,1,20,1,150
+Multiple carriers,Delhi,Cochin,No info,1,3,6,0,0,13,0,1,30,1,750
+Jet Airways,Banglore,Delhi,No info,1,6,3,2,0,8,55,0,45,1,950
+Air India,Kolkata,Banglore,No info,0,18,6,1,0,20,45,23,20,0,155
+IndiGo,Delhi,Cochin,No info,1,1,6,5,1,8,35,16,10,0,455
+Air India,Delhi,Cochin,No info,2,6,3,2,0,6,50,19,15,1,2185
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,12,3,1,0,22,55,21,20,1,1345
+Air Asia,Delhi,Cochin,No info,1,12,6,2,0,16,45,7,10,1,865
+SpiceJet,Banglore,Delhi,No info,0,15,6,5,1,9,30,12,20,0,170
+Jet Airways,Delhi,Cochin,No info,1,3,6,0,0,11,30,19,0,0,450
+Multiple carriers,Delhi,Cochin,No info,1,3,3,6,1,11,30,21,0,0,570
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,9,6,6,1,21,10,19,50,1,1360
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,21,5,1,0,16,30,22,35,0,365
+IndiGo,Kolkata,Banglore,No info,1,9,5,3,0,19,20,23,45,0,265
+IndiGo,Banglore,Delhi,No info,0,18,4,3,0,7,10,10,5,0,175
+Air Asia,Banglore,Delhi,No info,0,27,6,3,0,4,55,7,45,0,170
+SpiceJet,Kolkata,Banglore,No info,0,15,5,2,0,22,20,0,40,1,140
+SpiceJet,Kolkata,Banglore,No info,0,24,3,6,1,6,55,9,35,0,160
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,18,5,5,1,15,0,19,0,1,1680
+Jet Airways,Kolkata,Banglore,No info,1,1,5,2,0,9,35,21,5,0,690
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,27,5,0,0,17,45,20,45,0,180
+Jet Airways,Delhi,Cochin,No info,1,3,3,6,1,19,45,18,50,1,1385
+IndiGo,Banglore,Delhi,No info,0,1,5,2,0,21,15,0,15,1,180
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,1,6,5,1,15,0,19,0,1,1680
+GoAir,Banglore,Delhi,No info,0,21,4,6,1,20,55,23,40,0,165
+SpiceJet,Banglore,Delhi,No info,0,18,5,5,1,21,10,0,5,1,175
+Multiple carriers,Delhi,Cochin,No info,1,15,5,2,0,9,15,19,0,0,585
+Air Asia,Kolkata,Banglore,No info,0,27,6,3,0,10,20,12,55,0,155
+IndiGo,Delhi,Cochin,No info,1,18,5,5,1,17,5,22,25,0,320
+IndiGo,Banglore,Delhi,No info,0,21,4,6,1,7,10,10,5,0,175
+Air India,Kolkata,Banglore,No info,2,21,5,1,0,16,45,12,30,1,1185
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,6,6,3,0,6,45,4,25,1,1300
+IndiGo,Delhi,Cochin,No info,1,6,3,2,0,4,55,12,0,0,425
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,9,3,5,1,6,50,4,25,1,1295
+Jet Airways,Banglore,Delhi,No info,0,24,6,0,0,8,20,11,20,0,180
+Air India,Banglore,Delhi,No info,0,3,5,4,0,17,0,19,45,0,165
+Air India,Delhi,Cochin,No info,2,27,5,0,0,18,45,19,15,1,1470
+SpiceJet,Delhi,Cochin,No info,1,27,5,0,0,8,45,13,15,0,270
+IndiGo,Banglore,Delhi,No info,0,15,3,4,0,6,0,8,45,0,165
+Jet Airways,Kolkata,Banglore,No info,1,12,5,6,1,18,55,12,0,1,1025
+Multiple carriers,Delhi,Cochin,No info,1,21,5,1,0,10,20,19,0,0,520
+Multiple carriers,Delhi,Cochin,No info,1,9,6,6,1,11,30,1,30,1,840
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,21,3,3,0,8,0,18,25,0,625
+Air Asia,Delhi,Cochin,No info,1,24,6,0,0,7,55,15,45,0,470
+Jet Airways,Banglore,Delhi,No info,1,18,3,0,0,22,50,10,25,1,695
+Jet Airways,Mumbai,Hyderabad,No info,0,3,3,6,1,10,20,11,50,0,90
+Multiple carriers,Delhi,Cochin,No info,1,27,3,2,0,7,10,16,10,0,540
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,12,5,6,1,18,55,20,45,1,1550
+Air India,Delhi,Cochin,No info,2,15,5,2,0,5,55,19,15,1,2240
+Air India,Kolkata,Banglore,No info,2,24,3,6,1,20,30,13,45,1,1035
+Multiple carriers,Delhi,Cochin,No info,2,3,6,0,0,15,5,1,30,1,625
+Multiple carriers,Delhi,Cochin,No info,1,18,5,5,1,16,0,1,30,1,570
+Jet Airways,Delhi,Cochin,No info,1,9,6,6,1,7,5,12,35,0,330
+Jet Airways,Kolkata,Banglore,No info,1,18,5,5,1,21,10,8,15,1,665
+Jet Airways,Delhi,Cochin,No info,2,9,5,3,0,19,10,12,35,1,1045
+Multiple carriers,Delhi,Cochin,No info,1,3,3,6,1,8,55,15,30,0,395
+IndiGo,Banglore,Delhi,No info,0,1,4,0,0,18,25,21,20,0,175
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,9,6,6,1,20,0,8,15,1,735
+Air India,Delhi,Cochin,No info,1,27,5,0,0,12,30,9,25,1,1255
+Air India,Kolkata,Banglore,No info,1,12,6,2,0,16,45,21,5,1,1700
+Jet Airways,Mumbai,Hyderabad,No info,0,9,5,3,0,19,35,21,5,0,90
+Air India,Delhi,Cochin,No info,2,9,6,6,1,12,0,19,15,0,435
+GoAir,Banglore,Delhi,No info,0,9,3,5,1,7,45,10,40,0,175
+Multiple carriers,Delhi,Cochin,No info,1,21,5,1,0,4,55,19,0,0,845
+Jet Airways,Kolkata,Banglore,No info,1,9,5,3,0,14,5,8,15,1,1090
+SpiceJet,Kolkata,Banglore,No check-in baggage included,0,3,5,4,0,22,20,0,40,1,140
+SpiceJet,Mumbai,Hyderabad,No check-in baggage included,0,27,3,2,0,13,10,14,30,0,80
+Jet Airways,Kolkata,Banglore,No info,1,1,4,0,0,8,25,12,0,1,1655
+Multiple carriers,Delhi,Cochin,No info,1,21,5,1,0,17,45,1,30,1,465
+Multiple carriers,Delhi,Cochin,In-flight meal not included,1,24,6,0,0,12,50,1,30,1,760
+IndiGo,Delhi,Cochin,No info,1,18,5,5,1,7,15,12,30,0,315
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,18,3,0,0,16,55,9,30,1,995
+IndiGo,Delhi,Cochin,No info,1,27,6,3,0,2,0,7,45,0,345
+Air India,Banglore,Delhi,No info,2,9,3,5,1,17,25,23,55,1,1830
+Jet Airways,Mumbai,Hyderabad,In-flight meal not included,0,15,6,5,1,2,55,4,20,0,85
+Jet Airways,Kolkata,Banglore,No info,1,12,6,2,0,21,10,8,15,1,665
+Jet Airways,Delhi,Cochin,No info,2,15,6,5,1,9,40,4,25,1,1125
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,9,6,6,1,20,0,19,50,1,1430
+Jet Airways,Kolkata,Banglore,No info,1,12,6,2,0,20,25,14,25,1,1080
+Jet Airways,Kolkata,Banglore,No info,1,24,5,4,0,17,0,21,5,1,1685
+Jet Airways,Kolkata,Banglore,No info,1,6,6,3,0,6,30,10,5,1,1655
+SpiceJet,Kolkata,Banglore,No info,0,18,3,0,0,9,0,11,30,0,150
+SpiceJet,Mumbai,Hyderabad,No check-in baggage included,0,24,6,0,0,5,45,7,15,0,90
+SpiceJet,Chennai,Kolkata,No check-in baggage included,0,18,3,0,0,17,45,20,5,0,140
+IndiGo,Banglore,Delhi,No info,0,24,3,6,1,13,10,16,10,0,180
+Vistara,Banglore,Delhi,No info,0,9,3,5,1,21,10,0,5,1,175
+Jet Airways,Kolkata,Banglore,No info,1,1,5,2,0,14,5,20,45,0,400
+Jet Airways,Delhi,Cochin,No info,2,18,5,5,1,11,40,19,0,0,440
+IndiGo,Banglore,Delhi,No info,0,1,4,0,0,22,10,1,0,1,170
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,12,6,2,0,16,0,19,0,1,1620
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,21,3,3,0,18,25,18,50,1,1465
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,24,3,6,1,6,30,19,40,0,790
+Multiple carriers,Delhi,Cochin,No info,1,27,6,3,0,8,0,19,15,0,675
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,24,5,4,0,16,30,10,5,1,1055
+SpiceJet,Kolkata,Banglore,No info,0,6,6,3,0,6,55,9,30,0,155
+IndiGo,Kolkata,Banglore,No info,0,1,4,0,0,15,15,17,45,0,150
+Jet Airways,Delhi,Cochin,No info,2,21,5,1,0,9,40,12,35,1,1615
+Jet Airways,Delhi,Cochin,No info,2,6,6,3,0,9,35,4,25,1,1130
+Multiple carriers,Delhi,Cochin,No info,1,6,6,3,0,19,0,1,30,1,390
+Multiple carriers,Delhi,Cochin,No info,1,27,3,2,0,10,20,19,15,0,535
+IndiGo,Delhi,Cochin,No info,1,27,6,3,0,17,5,22,25,0,320
+Air Asia,Delhi,Cochin,No info,1,27,3,2,0,7,55,22,15,0,860
+Multiple carriers,Delhi,Cochin,No info,1,21,3,3,0,8,0,21,0,0,780
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,18,3,0,0,21,25,8,15,1,650
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,12,3,1,0,20,35,13,15,1,1000
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,6,5,0,0,18,55,22,0,0,185
+Multiple carriers,Delhi,Cochin,No info,1,1,6,5,1,17,45,1,30,1,465
+SpiceJet,Kolkata,Banglore,No check-in baggage included,0,15,6,5,1,17,10,19,40,0,150
+IndiGo,Delhi,Cochin,No info,2,3,3,6,1,6,40,21,20,0,880
+IndiGo,Mumbai,Hyderabad,No info,0,24,3,6,1,21,20,22,45,0,85
+SpiceJet,Banglore,Delhi,No info,0,21,4,6,1,21,10,0,5,1,175
+GoAir,Banglore,Delhi,No info,0,18,3,0,0,20,55,23,50,0,175
+IndiGo,Kolkata,Banglore,No info,1,15,5,2,0,15,15,20,30,0,315
+Multiple carriers,Delhi,Cochin,No info,1,12,6,2,0,11,40,1,30,1,830
+Air India,Kolkata,Banglore,No info,1,24,3,6,1,9,25,11,10,1,1545
+GoAir,Banglore,Delhi,No info,0,9,3,5,1,11,40,14,35,0,175
+Jet Airways,Banglore,Delhi,No info,1,1,3,4,0,22,50,9,0,1,610
+Jet Airways,Delhi,Cochin,No info,2,9,6,6,1,9,40,4,25,1,1125
+SpiceJet,Mumbai,Hyderabad,No check-in baggage included,0,3,6,0,0,5,45,7,15,0,90
+IndiGo,Chennai,Kolkata,No info,0,21,5,1,0,14,45,17,5,0,140
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,18,5,5,1,20,0,4,40,1,520
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,6,6,3,0,17,45,20,45,0,180
+Jet Airways,Kolkata,Banglore,No info,1,6,6,3,0,18,55,23,35,1,1720
+Jet Airways,Kolkata,Banglore,No info,1,1,4,0,0,20,25,23,35,1,1630
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,24,5,4,0,17,0,14,25,1,1285
+Air India,Delhi,Cochin,No info,2,3,3,6,1,13,5,9,25,1,1220
+SpiceJet,Banglore,Delhi,No info,0,1,3,4,0,20,30,23,20,0,170
+Multiple carriers,Delhi,Cochin,No info,1,18,5,5,1,14,0,1,30,1,690
+Multiple carriers,Delhi,Cochin,No info,1,1,6,5,1,7,0,19,0,0,720
+Air India,Delhi,Cochin,No info,1,9,5,3,0,9,45,9,25,1,1420
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,18,5,5,1,13,0,4,25,1,925
+Multiple carriers,Delhi,Cochin,No info,1,24,5,4,0,8,30,19,0,0,630
+IndiGo,Kolkata,Banglore,No info,0,3,4,2,0,21,25,0,5,1,160
+Air India,Delhi,Cochin,No info,2,6,6,3,0,5,0,7,40,1,1600
+Jet Airways,Banglore,Delhi,No info,1,1,3,4,0,14,5,5,5,1,900
+IndiGo,Banglore,Delhi,No info,0,21,5,1,0,18,55,21,50,0,175
+IndiGo,Banglore,Delhi,No info,0,15,6,5,1,16,55,19,55,0,180
+Jet Airways,Delhi,Cochin,No info,1,27,6,3,0,20,55,4,25,1,450
+SpiceJet,Chennai,Kolkata,No info,0,12,6,2,0,8,20,10,35,0,135
+Jet Airways,Delhi,Cochin,No info,1,9,5,3,0,20,55,19,0,1,1325
+SpiceJet,Delhi,Cochin,No info,1,15,6,5,1,17,55,22,50,0,295
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,6,5,0,0,19,50,22,50,0,180
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,6,6,3,0,18,55,23,35,1,1720
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,24,5,4,0,16,30,20,45,1,1695
+Air India,Kolkata,Banglore,No info,1,3,4,2,0,19,0,4,40,1,580
+IndiGo,Banglore,Delhi,No info,0,21,5,1,0,5,30,8,20,0,170
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,1,5,2,0,14,5,23,35,0,570
+IndiGo,Banglore,Delhi,No info,0,27,4,5,1,8,30,11,20,0,170
+Jet Airways,Banglore,Delhi,No info,0,15,4,0,0,8,20,11,20,0,180
+Jet Airways,Delhi,Cochin,No info,2,9,6,6,1,11,45,12,35,1,1490
+IndiGo,Banglore,Delhi,No info,0,21,3,3,0,23,30,2,20,1,170
+SpiceJet,Kolkata,Banglore,No check-in baggage included,0,3,4,2,0,9,0,11,25,0,145
+Jet Airways,Banglore,Delhi,No info,1,18,3,0,0,16,55,5,5,1,730
+Jet Airways,Kolkata,Banglore,No info,1,15,5,2,0,20,25,21,5,1,1480
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,21,3,3,0,18,15,18,50,1,1475
+Multiple carriers,Delhi,Cochin,No info,1,15,6,5,1,11,30,1,30,1,840
+Air India,Delhi,Cochin,No info,2,6,3,2,0,21,30,19,15,1,1305
+Jet Airways,Mumbai,Hyderabad,In-flight meal not included,0,9,6,6,1,10,20,11,50,0,90
+Multiple carriers,Delhi,Cochin,No info,1,24,6,0,0,7,30,19,0,0,690
+Multiple carriers,Delhi,Cochin,No info,1,21,5,1,0,8,30,19,15,0,645
+IndiGo,Banglore,Delhi,No info,0,9,5,3,0,21,15,0,15,1,180
+SpiceJet,Banglore,Delhi,No info,0,9,3,5,1,9,35,12,30,0,175
+Jet Airways,Delhi,Cochin,No info,2,3,6,0,0,18,25,4,25,1,600
+Multiple carriers,Delhi,Cochin,No info,1,6,3,2,0,19,0,1,35,1,395
+IndiGo,Mumbai,Hyderabad,No info,0,27,6,3,0,9,15,10,45,0,90
+Air India,Banglore,Delhi,No info,0,27,4,5,1,6,10,8,55,0,165
+Jet Airways,Delhi,Cochin,No info,2,21,3,3,0,10,45,4,25,1,1060
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,9,5,3,0,8,25,16,20,0,475
+IndiGo,Kolkata,Banglore,No info,0,21,6,4,0,15,30,18,5,0,155
+Multiple carriers,Delhi,Cochin,No info,1,21,5,1,0,11,30,21,0,0,570
+Multiple carriers,Delhi,Cochin,In-flight meal not included,1,6,3,2,0,13,0,19,15,0,375
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,12,6,2,0,6,45,4,25,1,1300
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,12,3,1,0,18,55,15,15,1,1220
+Vistara,Delhi,Cochin,No info,0,15,5,2,0,14,40,17,50,0,190
+Vistara,Banglore,Delhi,No info,0,6,4,5,1,21,0,23,50,0,170
+Air Asia,Kolkata,Banglore,No info,0,9,6,6,1,22,50,1,20,1,150
+Air India,Kolkata,Banglore,No info,2,24,3,6,1,9,25,5,35,1,1210
+Jet Airways,Kolkata,Banglore,No info,1,18,5,5,1,8,25,18,15,0,590
+Vistara,Kolkata,Banglore,No info,1,12,5,6,1,17,0,20,20,1,1640
+GoAir,Delhi,Cochin,No info,1,21,5,1,0,14,25,19,35,0,310
+Air India,Delhi,Cochin,No info,2,6,3,2,0,5,55,19,15,1,2240
+Air India,Banglore,Delhi,No info,1,18,3,0,0,8,15,12,15,0,240
+Jet Airways,Banglore,Delhi,No info,0,1,5,2,0,6,0,8,45,0,165
+Air India,Delhi,Cochin,No info,3,6,5,0,0,5,15,19,15,1,2280
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,3,3,6,1,8,55,8,15,1,1400
+Jet Airways,Mumbai,Hyderabad,In-flight meal not included,0,15,5,2,0,7,5,8,30,0,85
+Jet Airways,Kolkata,Banglore,No info,1,24,3,6,1,6,30,20,40,0,850
+Jet Airways,Mumbai,Hyderabad,No info,0,1,3,4,0,2,55,4,25,0,90
+Air India,Delhi,Cochin,No info,2,15,5,2,0,10,55,19,15,0,500
+IndiGo,Kolkata,Banglore,No info,1,21,5,1,0,18,5,23,30,0,325
+SpiceJet,Mumbai,Hyderabad,No info,0,27,6,3,0,22,45,0,15,1,90
+Vistara,Banglore,Delhi,No info,0,3,5,4,0,19,30,22,15,0,165
+Multiple carriers,Delhi,Cochin,No info,1,3,3,6,1,12,50,21,0,0,490
+Air Asia,Kolkata,Banglore,No info,0,21,3,3,0,19,35,22,5,0,150
+Multiple carriers,Delhi,Cochin,No info,1,15,5,2,0,13,0,19,15,0,375
+Multiple carriers,Delhi,Cochin,No info,1,9,6,6,1,10,20,1,30,1,910
+GoAir,Banglore,Delhi,No info,0,1,4,0,0,11,40,14,30,0,170
+Jet Airways,Kolkata,Banglore,No info,1,15,5,2,0,20,25,22,5,1,1540
+IndiGo,Delhi,Cochin,No info,1,3,6,0,0,9,15,1,30,1,975
+Jet Airways,Mumbai,Hyderabad,In-flight meal not included,0,27,3,2,0,10,20,11,50,0,90
+Jet Airways,Kolkata,Banglore,No info,1,9,5,3,0,6,30,10,5,1,1655
+Jet Airways,Kolkata,Banglore,No info,1,12,6,2,0,6,30,8,15,1,1545
+Jet Airways,Delhi,Cochin,No info,2,15,6,5,1,5,30,19,0,0,810
+Multiple carriers,Delhi,Cochin,No info,1,27,6,3,0,6,40,19,0,0,740
+Multiple carriers,Delhi,Cochin,No info,1,9,6,6,1,13,0,1,30,1,750
+Air India,Delhi,Cochin,No info,1,18,5,5,1,9,0,19,15,0,615
+Air India,Mumbai,Hyderabad,No info,2,6,3,2,0,11,35,15,15,1,1660
+IndiGo,Delhi,Cochin,No info,1,21,5,1,0,15,10,20,0,0,290
+Jet Airways,Banglore,Delhi,No info,0,3,4,2,0,15,15,18,10,0,175
+Jet Airways,Kolkata,Banglore,No info,1,18,5,5,1,9,35,23,35,0,840
+Vistara,Kolkata,Banglore,No info,1,6,5,0,0,20,20,9,5,1,765
+SpiceJet,Mumbai,Hyderabad,No info,0,24,6,0,0,5,45,7,15,0,90
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,24,5,4,0,20,0,16,20,1,1220
+Jet Airways,Banglore,Delhi,No info,0,24,5,4,0,18,55,22,0,0,185
+IndiGo,Chennai,Kolkata,No info,0,6,5,0,0,19,35,21,55,0,140
+SpiceJet,Mumbai,Hyderabad,No info,0,12,6,2,0,22,45,0,15,1,90
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,6,6,3,0,21,10,10,5,1,775
+Multiple carriers,Delhi,Cochin,In-flight meal not included,1,3,3,6,1,9,0,15,30,0,390
+Jet Airways,Kolkata,Banglore,No info,1,15,5,2,0,6,30,18,15,0,705
+Jet Airways,Kolkata,Banglore,No info,1,12,5,6,1,8,25,16,20,0,475
+IndiGo,Delhi,Cochin,No info,1,9,3,5,1,15,0,21,0,0,360
+Multiple carriers,Delhi,Cochin,No info,1,27,3,2,0,17,30,1,35,1,485
+Jet Airways,Delhi,Cochin,No info,1,3,3,6,1,17,30,18,50,1,1520
+IndiGo,Delhi,Cochin,No info,1,12,6,2,0,5,5,12,10,0,425
+Vistara,Delhi,Cochin,No info,0,9,5,3,0,6,0,9,10,0,190
+Air India,Delhi,Cochin,No info,2,15,6,5,1,12,0,19,15,0,435
+IndiGo,Mumbai,Hyderabad,No info,0,15,6,5,1,20,5,21,40,0,95
+Jet Airways,Kolkata,Banglore,No info,1,9,6,6,1,21,10,16,20,1,1150
+Vistara,Kolkata,Banglore,No info,1,6,5,0,0,7,10,10,45,1,1655
+Jet Airways,Delhi,Cochin,No info,1,9,5,3,0,14,0,19,0,0,300
+IndiGo,Delhi,Cochin,No info,1,6,3,2,0,20,30,1,35,1,305
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,3,6,0,0,15,0,12,35,1,1295
+Air India,Delhi,Cochin,No info,2,9,3,5,1,12,55,19,15,1,1820
+IndiGo,Mumbai,Hyderabad,No info,0,21,6,4,0,12,0,13,30,0,90
+Air India,Kolkata,Banglore,No info,1,6,5,0,0,9,25,11,10,1,1545
+Jet Airways,Kolkata,Banglore,No info,1,6,5,0,0,14,5,22,35,0,510
+Air Asia,Delhi,Cochin,No info,1,27,5,0,0,20,45,6,35,1,590
+Multiple carriers,Delhi,Cochin,No info,1,6,6,3,0,13,0,19,15,0,375
+Air India,Kolkata,Banglore,No info,2,9,6,6,1,9,50,8,55,1,1385
+SpiceJet,Mumbai,Hyderabad,No info,0,24,6,0,0,22,45,0,15,1,90
+IndiGo,Delhi,Cochin,No info,0,6,6,3,0,14,25,17,40,0,195
+Jet Airways,Banglore,Delhi,No info,1,12,3,1,0,18,55,11,25,1,990
+IndiGo,Kolkata,Banglore,No info,1,18,5,5,1,15,15,20,30,0,315
+Jet Airways,Delhi,Cochin,No info,2,18,5,5,1,19,10,19,0,1,1430
+Multiple carriers,Delhi,Cochin,No info,1,1,6,5,1,6,0,19,15,0,795
+Vistara,Kolkata,Banglore,No info,1,15,5,2,0,7,10,9,5,1,1555
+Multiple carriers,Delhi,Cochin,No info,1,21,5,1,0,7,30,19,15,0,705
+Jet Airways,Delhi,Cochin,No info,2,18,5,5,1,23,5,19,0,1,1195
+Air Asia,Banglore,Delhi,No info,0,18,6,1,0,4,55,7,45,0,170
+Multiple carriers,Delhi,Cochin,No info,1,6,6,3,0,8,45,19,15,0,630
+Air India,Kolkata,Banglore,No info,2,21,5,1,0,14,30,8,55,1,1105
+Jet Airways,Mumbai,Hyderabad,In-flight meal not included,0,3,5,4,0,2,55,4,20,0,85
+GoAir,Delhi,Cochin,No info,1,18,5,5,1,10,35,19,35,0,540
+Air India,Banglore,Delhi,No info,1,3,3,6,1,6,55,10,50,1,1675
+Jet Airways,Delhi,Cochin,No info,1,6,6,3,0,7,5,12,35,0,330
+IndiGo,Delhi,Cochin,No info,1,15,6,5,1,11,25,21,0,0,575
+Multiple carriers,Delhi,Cochin,No info,1,21,3,3,0,9,45,22,20,0,755
+GoAir,Delhi,Cochin,No info,1,15,5,2,0,7,25,13,35,0,370
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,18,5,5,1,9,40,12,35,1,1615
+Jet Airways,Banglore,Delhi,No info,0,18,4,3,0,19,50,22,50,0,180
+IndiGo,Kolkata,Banglore,No info,0,3,4,2,0,15,30,18,5,0,155
+Vistara,Kolkata,Banglore,No info,1,12,5,6,1,7,10,10,45,1,1655
+Jet Airways,Mumbai,Hyderabad,No info,0,3,5,4,0,19,35,21,5,0,90
+IndiGo,Banglore,Delhi,No info,0,15,5,2,0,18,25,21,20,0,175
+IndiGo,Delhi,Cochin,No info,1,1,5,2,0,11,25,1,30,1,845
+Multiple carriers,Delhi,Cochin,No info,1,6,3,2,0,12,50,21,0,0,490
+Vistara,Delhi,Cochin,No info,0,18,6,1,0,14,40,17,50,0,190
+SpiceJet,Banglore,Delhi,No check-in baggage included,0,6,4,5,1,5,55,8,35,0,160
+Air India,Kolkata,Banglore,No info,0,24,6,0,0,20,45,23,20,0,155
+Jet Airways,Delhi,Cochin,No info,1,3,6,0,0,18,15,12,35,1,1100
+IndiGo,Kolkata,Banglore,No info,1,24,5,4,0,15,15,20,30,0,315
+Air Asia,Delhi,Cochin,No info,1,24,5,4,0,20,45,7,10,1,625
+IndiGo,Kolkata,Banglore,No info,0,3,4,2,0,20,20,22,55,0,155
+Jet Airways,Banglore,Delhi,No info,0,27,4,5,1,18,55,22,0,0,185
+IndiGo,Mumbai,Hyderabad,No info,0,6,6,3,0,2,35,4,5,0,90
+Air India,Delhi,Cochin,No info,2,12,6,2,0,5,55,19,15,1,2240
+Jet Airways,Banglore,Delhi,No info,0,12,6,2,0,11,10,14,5,0,175
+Air India,Banglore,Delhi,No info,2,12,3,1,0,5,50,22,10,0,980
+SpiceJet,Mumbai,Hyderabad,No info,0,3,3,6,1,5,45,7,5,0,80
+Vistara,Mumbai,Hyderabad,No info,1,6,3,2,0,19,45,19,55,1,1450
+SpiceJet,Kolkata,Banglore,No check-in baggage included,0,18,3,0,0,9,0,11,30,0,150
+Vistara,Delhi,Cochin,No info,0,3,6,0,0,6,0,9,10,0,190
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,6,6,3,0,8,0,19,0,0,660
+Multiple carriers,Delhi,Cochin,No info,1,27,5,0,0,19,0,1,30,1,390
+Air Asia,Kolkata,Banglore,No info,0,24,4,2,0,22,50,1,20,1,150
+IndiGo,Kolkata,Banglore,No info,0,27,5,0,0,15,30,18,5,0,155
+Jet Airways,Delhi,Cochin,No info,2,24,6,0,0,13,25,19,0,1,1775
+IndiGo,Delhi,Cochin,No info,1,9,5,3,0,5,5,16,10,0,665
+Vistara,Banglore,Delhi,No info,0,3,3,6,1,12,0,14,40,0,160
+Jet Airways,Kolkata,Banglore,No info,1,15,5,2,0,14,5,19,50,0,345
+IndiGo,Banglore,Delhi,No info,0,24,5,4,0,6,5,8,50,0,165
+Jet Airways,Delhi,Cochin,No info,1,1,6,5,1,16,0,4,25,1,745
+Jet Airways,Delhi,Cochin,No info,2,12,6,2,0,9,40,4,25,1,1125
+SpiceJet,Kolkata,Banglore,No info,1,15,5,2,0,15,5,20,20,0,315
+SpiceJet,Mumbai,Hyderabad,No check-in baggage included,0,9,6,6,1,13,15,14,45,0,90
+IndiGo,Banglore,Delhi,No info,0,18,6,1,0,7,10,10,5,0,175
+Jet Airways Business,Banglore,Delhi,Business class,1,1,3,4,0,5,45,13,15,0,450
+Jet Airways,Mumbai,Hyderabad,In-flight meal not included,0,27,5,0,0,19,35,21,5,0,90
+Multiple carriers,Delhi,Cochin,No info,1,21,5,1,0,6,0,19,0,0,780
+Air India,Kolkata,Banglore,No info,2,1,4,0,0,9,25,1,20,1,955
+Jet Airways,Delhi,Cochin,No info,2,3,6,0,0,9,40,12,35,1,1615
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,9,5,3,0,6,30,8,15,1,1545
+SpiceJet,Chennai,Kolkata,No check-in baggage included,0,15,5,2,0,8,20,10,35,0,135
+Multiple carriers,Delhi,Cochin,No info,1,15,6,5,1,9,0,19,15,0,615
+IndiGo,Delhi,Cochin,No info,1,9,6,6,1,8,35,16,10,0,455
+Air India,Banglore,Delhi,No info,1,15,3,4,0,5,50,22,45,0,1015
+Multiple carriers,Delhi,Cochin,No info,1,9,6,6,1,11,30,21,0,0,570
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,9,5,3,0,9,0,12,35,1,1655
+IndiGo,Kolkata,Banglore,No info,1,15,5,2,0,19,20,23,45,0,265
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,12,3,1,0,22,55,16,10,1,1035
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,21,5,1,0,10,0,19,0,0,540
+Air India,Delhi,Cochin,No info,2,27,6,3,0,17,15,19,15,1,1560
+IndiGo,Delhi,Cochin,No info,1,21,3,3,0,5,35,10,10,0,275
+Jet Airways Business,Banglore,Delhi,No info,0,3,3,6,1,19,55,22,35,0,160
+IndiGo,Banglore,Delhi,No info,0,24,3,6,1,0,40,3,25,0,165
+SpiceJet,Chennai,Kolkata,No info,0,6,6,3,0,17,45,20,5,0,140
+Multiple carriers,Delhi,Cochin,No info,1,6,6,3,0,11,30,19,15,0,465
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,9,4,1,0,18,55,22,0,0,185
+Multiple carriers,Delhi,Cochin,No info,1,12,6,2,0,12,50,19,15,0,385
+Air India,Kolkata,Banglore,No info,2,15,5,2,0,5,50,23,15,0,1045
+IndiGo,Delhi,Cochin,No info,0,15,3,4,0,21,5,0,20,1,195
+Air Asia,Banglore,Delhi,No info,0,24,4,2,0,23,55,2,45,1,170
+Vistara,Banglore,Delhi,No info,0,21,4,6,1,21,0,23,50,0,170
+Air Asia,Kolkata,Banglore,No info,1,24,5,4,0,22,40,10,40,1,720
+Multiple carriers,Delhi,Cochin,No info,1,12,6,2,0,15,0,1,30,1,630
+Jet Airways,Kolkata,Banglore,No info,1,21,5,1,0,8,25,18,15,0,590
+Air India,Banglore,Delhi,No info,0,9,4,1,0,10,0,12,45,0,165
+Air Asia,Banglore,Delhi,No info,0,9,4,1,0,11,10,13,55,0,165
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,12,3,1,0,20,35,10,25,1,830
+Multiple carriers,Delhi,Cochin,No info,1,3,6,0,0,17,0,1,30,1,510
+Jet Airways,Banglore,Delhi,No info,1,12,3,1,0,8,0,23,0,0,900
+IndiGo,Chennai,Kolkata,No info,0,1,5,2,0,22,5,0,25,1,140
+Air India,Banglore,Delhi,No info,1,3,3,6,1,7,30,22,35,0,905
+Multiple carriers,Delhi,Cochin,No info,1,3,3,6,1,10,0,18,50,0,530
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,18,5,5,1,11,50,17,35,0,345
+Air India,Delhi,Cochin,No info,1,24,6,0,0,20,0,7,40,1,700
+Vistara,Banglore,Delhi,No info,1,21,3,3,0,6,40,10,25,1,1665
+IndiGo,Banglore,Delhi,No info,0,15,3,4,0,0,40,3,25,0,165
+Air Asia,Kolkata,Banglore,No info,1,9,5,3,0,7,35,19,25,0,710
+Vistara,Kolkata,Banglore,No info,1,12,5,6,1,20,20,22,40,1,1580
+Jet Airways,Banglore,Delhi,No info,1,6,3,2,0,21,25,9,0,1,695
+Jet Airways,Kolkata,Banglore,No info,1,6,6,3,0,16,30,22,35,0,365
+Multiple carriers,Delhi,Cochin,No info,1,24,5,4,0,9,0,19,15,0,615
+Jet Airways,Kolkata,Banglore,No info,1,24,5,4,0,20,25,19,10,1,1365
+Multiple carriers,Delhi,Cochin,No info,1,6,6,3,0,15,0,1,30,1,630
+Air India,Delhi,Cochin,No info,2,9,6,6,1,10,55,7,40,1,1245
+Air India,Mumbai,Hyderabad,No info,2,12,3,1,0,9,40,9,10,1,1410
+SpiceJet,Kolkata,Banglore,No info,0,9,3,5,1,14,55,17,20,0,145
+Jet Airways,Banglore,Delhi,No info,0,3,6,0,0,7,10,10,10,0,180
+Air Asia,Kolkata,Banglore,No info,0,1,3,4,0,22,50,1,20,1,150
+Air India,Mumbai,Hyderabad,No info,0,24,6,0,0,13,55,15,25,0,90
+IndiGo,Mumbai,Hyderabad,No info,0,24,3,6,1,12,0,13,25,0,85
+Multiple carriers,Delhi,Cochin,No info,1,21,3,3,0,10,0,21,0,0,660
+Multiple carriers,Delhi,Cochin,No info,1,6,3,2,0,8,0,19,15,0,675
+Jet Airways,Kolkata,Banglore,No info,1,1,4,0,0,20,0,9,20,1,800
+Air India,Banglore,Delhi,Change airports,2,1,3,4,0,10,30,10,20,1,1430
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,18,6,1,0,15,50,18,45,0,175
+Multiple carriers,Delhi,Cochin,No info,1,15,6,5,1,6,40,19,0,0,740
+Air India,Banglore,Delhi,No info,0,3,3,6,1,17,0,19,45,0,165
+SpiceJet,Chennai,Kolkata,No check-in baggage included,0,12,6,2,0,17,45,20,5,0,140
+Multiple carriers,Delhi,Cochin,No info,1,1,6,5,1,6,0,21,0,0,900
+Jet Airways,Kolkata,Banglore,No info,1,9,5,3,0,20,25,9,45,1,800
+Jet Airways,Banglore,Delhi,No info,1,12,3,1,0,21,25,13,15,1,950
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,21,3,3,0,19,15,18,50,1,1415
+Vistara,Banglore,Delhi,No info,0,24,4,2,0,21,0,23,50,0,170
+IndiGo,Banglore,Delhi,No info,1,3,3,6,1,16,55,21,50,0,295
+IndiGo,Banglore,Delhi,No info,0,3,6,0,0,20,0,22,50,0,170
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,6,6,3,0,15,15,18,10,0,175
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,9,5,3,0,7,10,10,10,0,180
+GoAir,Banglore,Delhi,No info,0,9,5,3,0,20,55,23,40,0,165
+Air India,Kolkata,Banglore,No info,2,1,4,0,0,7,0,1,20,1,1100
+Multiple carriers,Delhi,Cochin,No info,1,6,3,2,0,10,45,18,50,0,485
+Multiple carriers,Delhi,Cochin,No info,1,1,6,5,1,10,20,19,0,0,520
+Jet Airways,Delhi,Cochin,No info,2,21,5,1,0,9,40,19,0,0,560
+Jet Airways,Kolkata,Banglore,No info,1,21,5,1,0,21,10,10,5,1,775
+Air Asia,Banglore,Delhi,No info,0,3,4,2,0,11,10,13,55,0,165
+SpiceJet,Mumbai,Hyderabad,No info,0,3,5,4,0,5,45,7,15,0,90
+IndiGo,Mumbai,Hyderabad,No info,0,3,4,2,0,9,10,10,40,0,90
+Vistara,Delhi,Cochin,No info,0,15,6,5,1,6,0,9,10,0,190
+IndiGo,Mumbai,Hyderabad,No info,0,27,5,0,0,19,5,20,35,0,90
+IndiGo,Delhi,Cochin,No info,1,3,3,6,1,7,35,16,10,0,515
+IndiGo,Mumbai,Hyderabad,No info,0,9,6,6,1,20,5,21,40,0,95
+Air India,Kolkata,Banglore,No info,2,9,5,3,0,9,25,1,20,1,955
+Air India,Kolkata,Banglore,No info,2,6,5,0,0,9,25,10,30,1,1505
+Air India,Delhi,Cochin,No info,1,18,5,5,1,7,0,19,15,0,735
+Air India,Kolkata,Banglore,No info,2,9,6,6,1,10,0,10,0,1,1440
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,3,3,6,1,5,45,0,45,1,1140
+Multiple carriers,Delhi,Cochin,No info,1,27,3,2,0,11,30,1,35,1,845
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,15,6,5,1,10,0,12,35,1,1595
+Multiple carriers,Delhi,Cochin,No info,1,3,6,0,0,19,0,1,30,1,390
+Multiple carriers,Delhi,Cochin,No info,1,9,5,3,0,10,0,1,30,1,930
+Jet Airways,Delhi,Cochin,No info,2,15,6,5,1,21,25,19,0,1,1295
+IndiGo,Delhi,Cochin,No info,1,9,3,5,1,14,20,22,20,0,480
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,27,6,3,0,9,0,19,0,0,600
+SpiceJet,Kolkata,Banglore,No check-in baggage included,0,15,4,0,0,9,0,11,25,0,145
+IndiGo,Kolkata,Banglore,No info,1,15,4,0,0,8,10,13,0,0,290
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,3,6,0,0,22,50,12,35,1,825
+Air India,Delhi,Cochin,No info,2,27,3,2,0,12,0,7,40,1,1180
+Jet Airways,Kolkata,Banglore,No info,1,24,3,6,1,6,30,12,0,0,330
+Jet Airways,Kolkata,Banglore,No info,1,24,3,6,1,16,55,23,25,0,390
+Air Asia,Banglore,Delhi,No info,0,1,6,5,1,4,55,7,45,0,170
+SpiceJet,Banglore,Delhi,No check-in baggage included,0,12,5,6,1,21,10,0,5,1,175
+SpiceJet,Delhi,Cochin,No info,1,27,5,0,0,15,45,22,5,0,380
+IndiGo,Mumbai,Hyderabad,No info,0,1,5,2,0,21,20,22,50,0,90
+Jet Airways,Banglore,Delhi,No info,1,1,3,4,0,21,25,5,5,1,460
+Multiple carriers,Delhi,Cochin,No info,1,18,5,5,1,8,0,19,15,0,675
+SpiceJet,Kolkata,Banglore,No info,0,12,3,1,0,22,20,0,40,1,140
+Jet Airways,Kolkata,Banglore,No info,1,18,5,5,1,14,5,20,45,0,400
+Jet Airways,Banglore,Delhi,No info,1,18,3,0,0,14,5,7,40,1,1055
+Air India,Delhi,Cochin,No info,0,15,3,4,0,5,10,8,0,0,170
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,9,6,6,1,20,0,4,25,1,505
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,27,3,2,0,7,5,18,50,0,705
+Air India,Delhi,Cochin,No info,2,9,6,6,1,6,50,19,15,1,2185
+SpiceJet,Kolkata,Banglore,No check-in baggage included,0,24,6,0,0,9,0,11,25,0,145
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,6,5,0,0,20,0,19,50,1,1430
+Air India,Kolkata,Banglore,No info,2,12,6,2,0,9,25,5,25,1,1200
+IndiGo,Kolkata,Banglore,No info,1,12,5,6,1,8,10,13,0,0,290
+Air India,Delhi,Cochin,No info,1,12,6,2,0,5,15,6,50,1,1535
+Multiple carriers,Delhi,Cochin,No info,1,6,5,0,0,12,50,19,15,0,385
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,24,6,0,0,11,30,19,0,0,450
+IndiGo,Delhi,Cochin,No info,1,6,3,2,0,9,10,15,30,0,380
+IndiGo,Delhi,Cochin,No info,1,24,6,0,0,10,35,1,30,1,895
+Air Asia,Kolkata,Banglore,No info,0,9,4,1,0,9,45,12,15,0,150
+Air India,Delhi,Cochin,No info,2,1,6,5,1,17,15,19,15,1,1560
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,12,6,2,0,17,0,23,35,0,395
+Air India,Mumbai,Hyderabad,No info,0,15,6,5,1,21,5,22,25,0,80
+Vistara,Kolkata,Banglore,No info,1,6,6,3,0,20,20,20,20,1,1440
+IndiGo,Delhi,Cochin,No info,1,12,6,2,0,11,25,21,0,0,575
+SpiceJet,Delhi,Cochin,No info,1,24,4,2,0,6,5,11,20,0,315
+Jet Airways,Kolkata,Banglore,No info,1,1,4,0,0,18,55,20,45,1,1550
+IndiGo,Banglore,Delhi,No info,0,24,4,2,0,18,25,21,20,0,175
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,9,5,3,0,20,0,9,20,1,800
+IndiGo,Delhi,Cochin,No info,1,21,5,1,0,5,10,10,5,0,295
+IndiGo,Mumbai,Hyderabad,No info,0,1,4,0,0,6,25,7,55,0,90
+Jet Airways,Kolkata,Banglore,No info,1,15,5,2,0,17,0,18,0,1,1500
+Jet Airways,Kolkata,Banglore,No info,1,1,4,0,0,16,30,18,15,1,1545
+Air Asia,Delhi,Cochin,No info,1,3,3,6,1,20,10,7,10,1,660
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,6,6,3,0,6,30,19,50,0,800
+Air Asia,Kolkata,Banglore,No info,1,6,5,0,0,22,40,10,40,1,720
+Jet Airways,Delhi,Cochin,No info,2,6,3,2,0,5,30,19,45,1,2295
+Vistara,Banglore,Delhi,No info,0,15,4,0,0,11,30,14,20,0,170
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,27,3,2,0,20,50,19,45,1,1375
+Jet Airways,Mumbai,Hyderabad,No info,0,24,6,0,0,7,5,8,30,0,85
+Multiple carriers,Delhi,Cochin,No info,1,27,5,0,0,4,55,19,15,0,860
+Air Asia,Kolkata,Banglore,No info,1,1,4,0,0,7,35,23,30,0,955
+Jet Airways,Kolkata,Banglore,No info,1,1,4,0,0,18,55,12,0,1,1025
+Multiple carriers,Delhi,Cochin,No info,1,9,6,6,1,8,45,19,0,0,615
+Air India,Delhi,Cochin,No info,1,9,5,3,0,20,30,23,0,1,1590
+Air India,Delhi,Cochin,No info,1,3,6,0,0,8,0,19,15,0,675
+Jet Airways,Delhi,Cochin,No info,2,21,5,1,0,5,30,4,25,1,1375
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,12,3,1,0,22,55,23,0,1,1445
+Jet Airways,Kolkata,Banglore,No info,1,15,5,2,0,21,10,9,20,1,730
+Jet Airways,Delhi,Cochin,No info,0,27,6,3,0,11,0,14,15,0,195
+Multiple carriers,Delhi,Cochin,No info,1,6,3,2,0,8,55,19,15,0,620
+Jet Airways,Banglore,Delhi,No info,0,24,4,2,0,8,20,11,20,0,180
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,9,6,6,1,20,55,12,35,1,940
+Multiple carriers,Delhi,Cochin,No info,1,15,6,5,1,10,0,21,0,0,660
+IndiGo,Kolkata,Banglore,No info,1,12,6,2,0,17,35,22,15,0,280
+IndiGo,Kolkata,Banglore,No info,0,3,5,4,0,15,15,17,45,0,150
+IndiGo,Delhi,Cochin,No info,1,1,6,5,1,5,5,12,10,0,425
+IndiGo,Banglore,Delhi,No info,0,9,6,6,1,18,15,21,20,0,185
+IndiGo,Delhi,Cochin,No info,1,3,4,2,0,7,15,12,30,0,315
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,21,5,1,0,9,0,19,0,0,600
+Multiple carriers,Delhi,Cochin,No info,1,3,6,0,0,4,55,19,15,0,860
+GoAir,Delhi,Cochin,No info,1,9,5,3,0,7,0,12,55,0,355
+IndiGo,Mumbai,Hyderabad,No info,1,6,3,2,0,11,15,16,5,0,290
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,1,4,0,0,14,5,20,45,0,400
+Air India,Kolkata,Banglore,No info,2,18,5,5,1,10,0,1,20,1,920
+IndiGo,Chennai,Kolkata,No info,0,24,6,0,0,5,15,7,40,0,145
+Air India,Kolkata,Banglore,No info,2,6,5,0,0,7,0,1,20,1,1100
+IndiGo,Delhi,Cochin,No info,0,24,4,2,0,14,25,17,40,0,195
+IndiGo,Kolkata,Banglore,No info,0,15,6,5,1,15,30,18,5,0,155
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,9,5,3,0,14,0,19,0,0,300
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,12,6,2,0,16,30,16,20,1,1430
+Jet Airways,Mumbai,Hyderabad,No info,2,12,3,1,0,7,15,16,35,0,560
+Jet Airways,Kolkata,Banglore,No info,1,1,4,0,0,10,20,17,35,0,435
+IndiGo,Chennai,Kolkata,No info,0,27,5,0,0,11,35,14,0,0,145
+Multiple carriers,Delhi,Cochin,No info,1,24,6,0,0,8,0,19,15,0,675
+SpiceJet,Banglore,Delhi,No info,0,18,3,0,0,5,45,8,35,0,170
+Air India,Kolkata,Banglore,No info,2,15,5,2,0,10,0,5,25,1,1165
+Multiple carriers,Delhi,Cochin,No info,1,6,3,2,0,7,5,16,10,0,545
+Air Asia,Kolkata,Banglore,No info,2,12,5,6,1,15,10,23,30,0,500
+Air India,Delhi,Cochin,No info,1,3,6,0,0,5,15,6,50,1,1535
+Multiple carriers,Delhi,Cochin,No info,1,15,5,2,0,10,20,1,30,1,910
+Jet Airways,Banglore,Delhi,No info,0,21,5,1,0,8,20,11,20,0,180
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,12,5,6,1,18,55,22,35,1,1660
+Air Asia,Banglore,Delhi,No info,0,18,3,0,0,23,25,2,10,1,165
+Jet Airways,Delhi,Cochin,No info,2,21,5,1,0,19,30,12,35,1,1025
+Vistara,Kolkata,Banglore,No info,1,15,5,2,0,17,0,9,5,1,965
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,9,6,6,1,20,25,19,10,1,1365
+IndiGo,Kolkata,Banglore,No info,0,21,5,1,0,15,15,17,45,0,150
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,18,3,0,0,11,40,19,10,0,450
+Vistara,Banglore,Delhi,No info,0,1,5,2,0,19,30,22,15,0,165
+Vistara,Kolkata,Banglore,No info,1,1,5,2,0,20,20,18,50,1,1350
+SpiceJet,Banglore,Delhi,No check-in baggage included,0,3,4,2,0,5,55,8,35,0,160
+Air India,Delhi,Cochin,No info,1,9,6,6,1,12,30,9,25,1,1255
+Air India,Kolkata,Banglore,No info,2,9,6,6,1,9,50,16,15,1,1825
+IndiGo,Delhi,Cochin,No info,0,24,6,0,0,21,5,0,20,1,195
+Air Asia,Banglore,Delhi,No info,0,24,3,6,1,5,50,8,40,0,170
+GoAir,Banglore,Delhi,No info,0,6,4,5,1,11,40,14,30,0,170
+Air India,Kolkata,Banglore,No info,1,24,5,4,0,16,50,11,10,1,1100
+Jet Airways,Delhi,Cochin,No info,2,24,6,0,0,9,40,4,25,1,1125
+Multiple carriers,Delhi,Cochin,No info,1,12,6,2,0,3,50,19,0,0,910
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,24,3,6,1,16,55,20,40,1,1665
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,12,6,2,0,7,5,12,35,0,330
+Multiple carriers,Delhi,Cochin,In-flight meal not included,1,12,6,2,0,14,55,22,30,0,455
+Jet Airways,Banglore,Delhi,No info,0,15,6,5,1,6,0,8,45,0,165
+IndiGo,Kolkata,Banglore,No info,0,1,6,5,1,15,15,17,45,0,150
+Air India,Banglore,Delhi,No info,0,3,6,0,0,6,10,8,55,0,165
+Jet Airways,Delhi,Cochin,No info,1,3,3,6,1,18,15,4,25,1,610
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,1,4,0,0,11,10,14,5,0,175
+Vistara,Banglore,Delhi,No info,0,6,6,3,0,21,0,23,50,0,170
+Multiple carriers,Delhi,Cochin,No info,1,9,5,3,0,4,55,12,35,0,460
+IndiGo,Delhi,Cochin,No info,1,21,5,1,0,14,20,0,55,1,635
+Air Asia,Delhi,Cochin,No info,1,3,6,0,0,7,55,13,25,0,330
+Air India,Kolkata,Banglore,No info,3,24,5,4,0,7,0,10,30,1,1650
+Air India,Mumbai,Hyderabad,No info,0,15,6,5,1,6,20,7,40,0,80
+SpiceJet,Kolkata,Banglore,No check-in baggage included,0,27,5,0,0,22,20,0,40,1,140
+Multiple carriers,Delhi,Cochin,No info,1,18,5,5,1,7,30,19,0,0,690
+Air Asia,Banglore,Delhi,No info,0,15,6,5,1,23,55,2,45,1,170
+IndiGo,Banglore,Delhi,No info,1,15,3,4,0,11,20,15,25,0,245
+IndiGo,Delhi,Cochin,No info,1,27,6,3,0,8,30,21,0,0,750
+Vistara,Banglore,Delhi,No info,0,3,5,4,0,9,45,12,35,0,170
+Vistara,Kolkata,Banglore,No info,1,24,3,6,1,20,20,10,50,1,870
+IndiGo,Kolkata,Banglore,No info,0,15,4,0,0,4,40,7,15,0,155
+Jet Airways,Mumbai,Hyderabad,In-flight meal not included,0,12,5,6,1,10,20,11,50,0,90
+Jet Airways,Mumbai,Hyderabad,No info,0,15,5,2,0,7,5,8,30,0,85
+Jet Airways,Kolkata,Banglore,No info,1,9,6,6,1,14,5,20,45,0,400
+IndiGo,Chennai,Kolkata,No info,0,12,3,1,0,19,35,21,55,0,140
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,18,5,5,1,6,0,8,45,0,165
+Vistara,Delhi,Cochin,No info,0,12,6,2,0,6,0,9,10,0,190
+Vistara,Delhi,Cochin,No info,0,6,6,3,0,14,40,17,50,0,190
+Jet Airways,Banglore,Delhi,No info,0,3,5,4,0,15,15,18,10,0,175
+Air India,Delhi,Cochin,No info,2,15,6,5,1,18,45,19,15,1,1470
+Air India,Delhi,Cochin,No info,2,27,6,3,0,22,0,19,15,1,1275
+IndiGo,Delhi,Cochin,No info,1,27,6,3,0,4,55,21,0,0,965
+Air India,Banglore,Delhi,No info,2,9,3,5,1,17,25,23,55,1,1830
+Multiple carriers,Delhi,Cochin,No info,1,27,3,2,0,4,45,18,50,0,845
+Multiple carriers,Delhi,Cochin,No info,1,24,6,0,0,18,15,1,30,1,435
+Multiple carriers,Delhi,Cochin,No info,1,27,5,0,0,12,50,19,15,0,385
+Jet Airways,Kolkata,Banglore,No info,1,6,6,3,0,16,30,4,40,1,730
+Jet Airways,Banglore,Delhi,No info,0,1,6,5,1,17,45,20,45,0,180
+Air India,Delhi,Cochin,No info,1,3,6,0,0,9,0,19,15,0,615
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,21,3,3,0,10,0,18,50,0,530
+SpiceJet,Kolkata,Banglore,No check-in baggage included,0,12,6,2,0,9,0,11,25,0,145
+SpiceJet,Chennai,Kolkata,No info,0,21,6,4,0,9,45,12,0,0,135
+Air India,Delhi,Cochin,No info,1,1,6,5,1,17,40,8,15,1,875
+Jet Airways,Banglore,Delhi,No info,1,6,3,2,0,8,0,21,20,0,800
+IndiGo,Kolkata,Banglore,No info,0,24,4,2,0,4,40,7,15,0,155
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,9,6,6,1,16,0,12,35,1,1235
+IndiGo,Banglore,Delhi,No info,0,3,3,6,1,6,0,8,45,0,165
+Multiple carriers,Delhi,Cochin,No info,1,9,6,6,1,10,0,21,0,0,660
+SpiceJet,Mumbai,Hyderabad,No check-in baggage included,0,1,5,2,0,5,45,7,15,0,90
+Air India,Delhi,Cochin,No info,2,3,6,0,0,14,25,19,15,1,1730
+Jet Airways,Kolkata,Banglore,No info,1,21,5,1,0,14,5,12,0,1,1315
+Jet Airways,Banglore,Delhi,No info,1,18,3,0,0,21,25,8,15,1,650
+SpiceJet,Mumbai,Hyderabad,No check-in baggage included,0,27,6,3,0,5,45,7,15,0,90
+Air India,Banglore,Delhi,No info,0,18,3,0,0,6,10,8,55,0,165
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,21,3,3,0,19,15,18,50,1,1415
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,9,6,6,1,5,30,19,0,0,810
+Multiple carriers,Delhi,Cochin,No info,1,27,6,3,0,7,30,19,15,0,705
+IndiGo,Banglore,Delhi,No info,0,21,4,6,1,13,0,15,50,0,170
+Jet Airways,Mumbai,Hyderabad,In-flight meal not included,0,24,6,0,0,10,20,11,50,0,90
+Air India,Mumbai,Hyderabad,No info,1,12,3,1,0,16,50,9,15,1,985
+GoAir,Kolkata,Banglore,No info,1,12,5,6,1,6,40,14,35,0,475
+IndiGo,Delhi,Cochin,No info,1,18,5,5,1,21,50,3,35,1,345
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,27,5,0,0,19,45,12,35,1,1010
+Jet Airways,Mumbai,Hyderabad,No info,0,6,3,2,0,19,35,21,5,0,90
+IndiGo,Banglore,Delhi,No info,0,9,5,3,0,7,10,10,5,0,175
+IndiGo,Delhi,Cochin,No info,1,9,5,3,0,7,35,22,30,0,895
+Jet Airways,Mumbai,Hyderabad,In-flight meal not included,0,27,6,3,0,8,45,10,15,0,90
+Air India,Kolkata,Banglore,No info,2,6,6,3,0,16,50,5,35,1,765
+IndiGo,Delhi,Cochin,No info,1,9,6,6,1,18,35,1,30,1,415
+Jet Airways,Banglore,Delhi,No info,0,24,5,4,0,19,50,22,50,0,180
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,15,5,2,0,16,30,10,5,1,1055
+Vistara,Kolkata,Banglore,No info,1,12,5,6,1,20,20,10,45,1,865
+Multiple carriers Premium economy,Delhi,Cochin,No info,1,21,3,3,0,6,0,19,15,0,795
+Air India,Delhi,Cochin,No info,2,15,6,5,1,13,15,19,15,1,1800
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,24,6,0,0,17,45,20,45,0,180
+Air India,Banglore,Delhi,No info,1,1,3,4,0,13,50,22,10,0,500
+Air India,Delhi,Cochin,No info,2,9,3,5,1,6,50,7,40,1,1490
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,6,6,3,0,14,5,19,50,0,345
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,6,6,3,0,18,55,10,5,1,910
+SpiceJet,Kolkata,Banglore,No check-in baggage included,0,6,5,0,0,17,10,19,40,0,150
+Air India,Kolkata,Banglore,No info,2,12,6,2,0,10,0,5,25,1,1165
+GoAir,Delhi,Cochin,No info,1,21,4,6,1,7,30,13,35,0,365
+Jet Airways,Mumbai,Hyderabad,No info,0,12,6,2,0,10,20,11,50,0,90
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,9,6,6,1,20,0,18,15,1,1335
+SpiceJet,Chennai,Kolkata,No check-in baggage included,0,15,5,2,0,9,45,12,0,0,135
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,1,6,5,1,14,35,4,25,1,830
+Jet Airways,Banglore,Delhi,No info,1,1,3,4,0,11,40,20,20,0,520
+Vistara,Banglore,Delhi,No info,0,24,5,4,0,9,45,12,35,0,170
+Vistara,Kolkata,Banglore,No info,1,9,5,3,0,7,10,10,45,1,1655
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,18,3,0,0,21,25,9,30,1,725
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,12,3,1,0,18,55,21,20,1,1585
+Vistara,Mumbai,Hyderabad,No info,1,6,3,2,0,14,40,16,45,1,1565
+Jet Airways,Banglore,Delhi,No info,0,3,6,0,0,8,20,11,20,0,180
+Multiple carriers,Delhi,Cochin,No info,1,27,3,2,0,12,50,1,35,1,765
+Jet Airways,Mumbai,Hyderabad,No info,0,15,3,4,0,2,55,4,25,0,90
+Jet Airways,Banglore,Delhi,No info,0,3,5,4,0,18,55,22,0,0,185
+IndiGo,Delhi,Cochin,No info,1,9,5,3,0,2,0,7,45,0,345
+Air Asia,Kolkata,Banglore,No info,0,9,4,1,0,22,50,1,20,1,150
+IndiGo,Mumbai,Hyderabad,No info,0,21,3,3,0,20,5,21,35,0,90
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,27,3,2,0,5,10,4,25,1,1395
+Vistara,Kolkata,Banglore,No info,1,18,5,5,1,17,0,23,25,0,385
+IndiGo,Delhi,Cochin,No info,1,12,6,2,0,16,10,22,30,0,380
+IndiGo,Delhi,Cochin,No info,1,15,6,5,1,17,10,1,30,1,500
+Multiple carriers,Delhi,Cochin,No info,1,6,6,3,0,6,0,12,35,0,395
+Air India,Delhi,Cochin,No info,2,27,3,2,0,6,50,19,15,1,2185
+Air India,Delhi,Cochin,No info,2,27,5,0,0,16,40,19,15,1,1595
+Jet Airways,Kolkata,Banglore,No info,1,1,4,0,0,20,25,21,5,1,1480
+Jet Airways,Kolkata,Banglore,No info,1,24,5,4,0,9,35,10,55,1,1520
+Vistara,Banglore,Delhi,No info,0,15,5,2,0,21,0,23,50,0,170
+Jet Airways,Delhi,Cochin,No info,1,3,3,6,1,15,5,18,50,1,1665
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,24,5,4,0,16,30,23,35,0,425
+Air India,Delhi,Cochin,No info,1,3,6,0,0,6,10,23,0,0,1010
+Air Asia,Kolkata,Banglore,No info,0,12,3,1,0,9,45,12,15,0,150
+Multiple carriers,Delhi,Cochin,No info,1,15,5,2,0,10,0,1,30,1,930
+IndiGo,Banglore,Delhi,No info,0,15,5,2,0,23,30,2,20,1,170
+Jet Airways,Delhi,Cochin,No info,2,27,5,0,0,5,30,4,25,1,1375
+Jet Airways,Delhi,Cochin,No info,2,12,6,2,0,21,25,12,35,1,910
+Air India,Delhi,Cochin,No info,0,9,6,6,1,5,10,8,0,0,170
+Jet Airways,Banglore,Delhi,No info,0,24,5,4,0,15,15,18,10,0,175
+IndiGo,Mumbai,Hyderabad,No info,0,15,5,2,0,19,5,20,35,0,90
+IndiGo,Kolkata,Banglore,No info,0,24,5,4,0,21,25,0,5,1,160
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,21,5,1,0,21,10,20,45,1,1415
+IndiGo,Banglore,Delhi,No info,0,15,3,4,0,18,55,21,45,0,170
+SpiceJet,Delhi,Cochin,No info,1,21,5,1,0,8,45,13,15,0,270
+Air India,Chennai,Kolkata,No info,0,27,6,3,0,11,40,13,55,0,135
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,1,5,2,0,14,5,20,45,0,400
+Air India,Kolkata,Banglore,No info,1,1,4,0,0,16,50,11,10,1,1100
+Air Asia,Banglore,Delhi,No info,0,9,5,3,0,23,55,2,45,1,170
+Air Asia,Kolkata,Banglore,No info,1,1,5,2,0,7,35,19,25,0,710
+Jet Airways,Delhi,Cochin,No info,1,1,6,5,1,22,50,4,25,1,335
+Jet Airways,Kolkata,Banglore,No info,1,9,5,3,0,14,5,10,5,1,1200
+SpiceJet,Mumbai,Hyderabad,No check-in baggage included,0,18,5,5,1,13,15,14,45,0,90
+IndiGo,Kolkata,Banglore,No info,1,9,5,3,0,15,15,20,5,0,290
+SpiceJet,Banglore,Delhi,No check-in baggage included,0,9,6,6,1,9,30,12,20,0,170
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,3,6,0,0,15,0,4,25,1,805
+Air India,Delhi,Cochin,No info,1,21,5,1,0,7,0,19,15,0,735
+IndiGo,Chennai,Kolkata,No info,0,24,5,4,0,19,35,21,55,0,140
+Air India,Delhi,Cochin,No info,0,12,5,6,1,14,10,17,10,0,180
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,15,5,2,0,14,5,12,0,1,1315
+IndiGo,Delhi,Cochin,No info,1,9,3,5,1,8,35,16,10,0,455
+GoAir,Banglore,Delhi,No info,0,27,4,5,1,11,40,14,30,0,170
+Multiple carriers,Delhi,Cochin,No info,1,27,5,0,0,10,35,19,0,0,505
+Vistara,Banglore,Delhi,No info,0,9,5,3,0,19,30,22,15,0,165
+SpiceJet,Mumbai,Hyderabad,No info,0,21,6,4,0,13,15,14,45,0,90
+Air India,Banglore,Delhi,No info,0,9,3,5,1,5,45,8,45,0,180
+Jet Airways,Delhi,Cochin,No info,2,15,6,5,1,18,20,4,25,1,605
+Jet Airways,Kolkata,Banglore,No info,1,24,5,4,0,21,10,12,0,1,890
+Vistara,Banglore,Delhi,No info,0,1,3,4,0,9,50,12,35,0,165
+Jet Airways,Delhi,Cochin,No info,2,27,5,0,0,11,40,19,0,0,440
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,21,3,3,0,22,0,4,25,1,385
+Air India,Kolkata,Banglore,No info,0,27,4,5,1,14,15,16,45,0,150
+Multiple carriers,Delhi,Cochin,In-flight meal not included,1,27,5,0,0,10,0,21,0,0,660
+GoAir,Delhi,Cochin,No info,1,1,6,5,1,10,35,19,35,0,540
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,24,5,4,0,8,25,16,20,0,475
+Multiple carriers,Delhi,Cochin,No info,1,24,6,0,0,7,0,19,0,0,720
+Jet Airways,Banglore,Delhi,No info,0,27,6,3,0,6,0,8,45,0,165
+Multiple carriers,Delhi,Cochin,No info,1,15,5,2,0,11,40,21,0,0,560
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,1,6,5,1,5,30,4,25,1,1375
+IndiGo,Delhi,Cochin,No info,1,21,5,1,0,11,25,21,0,0,575
+SpiceJet,Mumbai,Hyderabad,No info,0,1,4,0,0,13,15,14,45,0,90
+Multiple carriers,Delhi,Cochin,In-flight meal not included,1,27,5,0,0,13,0,21,0,0,480
+Jet Airways,Delhi,Cochin,No info,2,21,5,1,0,9,40,12,35,1,1615
+Air Asia,Kolkata,Banglore,No info,0,27,4,5,1,10,20,12,55,0,155
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,21,5,1,0,9,35,22,5,0,750
+SpiceJet,Delhi,Cochin,No info,1,12,6,2,0,6,5,11,20,0,315
+Jet Airways,Kolkata,Banglore,No info,1,9,6,6,1,9,35,19,10,0,575
+Multiple carriers,Delhi,Cochin,No info,1,9,5,3,0,18,0,1,30,1,450
+Jet Airways,Delhi,Cochin,No info,1,6,6,3,0,9,0,4,25,1,1165
+IndiGo,Kolkata,Banglore,No info,1,24,4,2,0,15,15,20,30,0,315
+IndiGo,Delhi,Cochin,No info,1,24,6,0,0,14,20,22,30,0,490
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,12,4,4,0,15,15,18,10,0,175
+Air India,Kolkata,Banglore,No info,1,24,3,6,1,9,25,21,50,0,745
+Jet Airways,Delhi,Cochin,No info,2,27,6,3,0,9,25,12,35,1,1630
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,6,6,3,0,19,15,19,0,1,1425
+Air India,Delhi,Cochin,No info,1,27,3,2,0,4,0,19,15,0,915
+Multiple carriers,Delhi,Cochin,No info,1,6,6,3,0,9,15,19,15,0,600
+IndiGo,Delhi,Cochin,No info,1,6,3,2,0,6,40,16,10,0,570
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,24,6,0,0,9,0,19,0,0,600
+IndiGo,Delhi,Cochin,No info,1,3,3,6,1,9,10,15,30,0,380
+Jet Airways,Kolkata,Banglore,No info,1,18,5,5,1,9,35,22,5,0,750
+IndiGo,Delhi,Cochin,No info,1,3,6,0,0,7,35,22,30,0,895
+SpiceJet,Kolkata,Banglore,No info,0,15,5,2,0,9,0,11,25,0,145
+IndiGo,Banglore,Delhi,No info,0,9,3,5,1,7,10,10,5,0,175
+Vistara,Kolkata,Banglore,No info,1,9,5,3,0,20,20,22,40,1,1580
+Air India,Delhi,Cochin,No info,2,12,6,2,0,5,55,7,40,1,1545
+Jet Airways,Delhi,Cochin,No info,2,3,3,6,1,19,10,4,25,1,1995
+Jet Airways,Kolkata,Banglore,No info,1,9,5,3,0,14,5,22,35,0,510
+Jet Airways,Mumbai,Hyderabad,In-flight meal not included,0,18,5,5,1,2,55,4,20,0,85
+Air India,Kolkata,Banglore,No info,0,24,3,6,1,14,15,16,45,0,150
+SpiceJet,Mumbai,Hyderabad,No check-in baggage included,0,9,6,6,1,5,45,7,15,0,90
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,1,5,2,0,8,25,19,50,0,685
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,1,6,5,1,22,50,19,0,1,1210
+Multiple carriers,Delhi,Cochin,No info,1,6,3,2,0,12,50,19,15,0,385
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,3,6,0,0,7,5,12,35,0,330
+IndiGo,Mumbai,Hyderabad,No info,0,1,3,4,0,19,5,20,30,0,85
+Multiple carriers,Delhi,Cochin,No info,1,12,6,2,0,10,20,1,30,1,910
+IndiGo,Banglore,Delhi,No info,0,12,4,4,0,22,10,1,0,1,170
+Jet Airways,Delhi,Cochin,No info,1,3,3,6,1,20,50,18,50,1,1320
+IndiGo,Kolkata,Banglore,No info,0,6,3,2,0,9,35,12,20,0,165
+Air India,Delhi,Cochin,No info,2,18,5,5,1,12,0,19,15,0,435
+SpiceJet,Chennai,Kolkata,No info,0,6,5,0,0,9,45,12,0,0,135
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,1,6,5,1,9,0,19,0,0,600
+Jet Airways,Kolkata,Banglore,No info,1,12,5,6,1,17,0,18,0,1,1500
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,18,6,1,0,18,55,22,0,0,185
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,24,6,0,0,19,45,19,0,1,1395
+Vistara,Delhi,Cochin,No info,0,21,4,6,1,6,0,9,10,0,190
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,9,5,3,0,22,50,12,35,1,825
+SpiceJet,Kolkata,Banglore,No check-in baggage included,0,3,4,2,0,22,20,0,40,1,140
+Air India,Banglore,Delhi,No info,0,6,6,3,0,13,20,16,10,0,170
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,12,6,2,0,11,30,19,0,0,450
+Multiple carriers,Delhi,Cochin,No info,1,15,6,5,1,9,45,16,10,0,385
+Multiple carriers,Delhi,Cochin,No info,1,9,6,6,1,7,30,19,0,0,690
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,24,3,6,1,16,55,4,45,1,710
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,12,5,6,1,14,5,23,35,0,570
+SpiceJet,Kolkata,Banglore,No check-in baggage included,0,18,4,3,0,6,55,9,30,0,155
+IndiGo,Delhi,Cochin,No info,1,15,6,5,1,6,50,22,30,0,940
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,12,6,2,0,17,30,12,35,1,1145
+IndiGo,Delhi,Cochin,No info,1,24,5,4,0,21,50,3,35,1,345
+Multiple carriers,Delhi,Cochin,No info,1,9,6,6,1,7,0,21,0,0,840
+Air India,Banglore,Delhi,No info,2,6,3,2,0,6,45,16,20,0,575
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,21,3,3,0,9,40,18,50,0,550
+Multiple carriers,Delhi,Cochin,No info,1,6,6,3,0,8,30,19,0,0,630
+Air India,Delhi,Cochin,No info,2,3,6,0,0,18,45,19,15,1,1470
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,9,5,3,0,11,10,14,5,0,175
+GoAir,Delhi,Cochin,No info,1,27,5,0,0,14,25,19,35,0,310
+Air India,Delhi,Cochin,No info,1,1,6,5,1,13,0,19,15,0,375
+Multiple carriers,Delhi,Cochin,No info,1,27,6,3,0,9,0,19,0,0,600
+Jet Airways,Delhi,Cochin,No info,1,21,5,1,0,19,15,19,0,1,1425
+SpiceJet,Chennai,Kolkata,No check-in baggage included,0,24,5,4,0,17,45,20,5,0,140
+Air India,Delhi,Cochin,No info,1,21,4,6,1,9,45,23,0,0,795
+IndiGo,Delhi,Cochin,No info,1,6,6,3,0,6,50,12,10,0,320
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,21,3,3,0,6,20,4,25,1,1325
+Jet Airways,Kolkata,Banglore,No info,1,6,5,0,0,9,35,22,5,0,750
+Vistara,Banglore,Delhi,No info,0,21,6,4,0,9,45,12,35,0,170
+SpiceJet,Mumbai,Hyderabad,No info,0,21,5,1,0,22,45,0,15,1,90
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,24,3,6,1,18,55,16,20,1,1285
+Jet Airways,Delhi,Cochin,No info,2,9,4,1,0,19,10,12,35,1,1045
+SpiceJet,Kolkata,Banglore,No check-in baggage included,0,24,4,2,0,9,0,11,25,0,145
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,18,5,5,1,20,0,12,0,1,960
+Vistara,Chennai,Kolkata,No info,0,12,5,6,1,7,5,9,20,0,135
+IndiGo,Delhi,Cochin,No info,1,15,5,2,0,7,35,12,10,0,275
+Air India,Kolkata,Banglore,No info,2,6,5,0,0,10,0,1,20,1,920
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,27,3,2,0,6,20,18,50,0,750
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,21,5,1,0,20,25,14,25,1,1080
+IndiGo,Delhi,Cochin,No info,1,24,4,2,0,7,15,12,30,0,315
+IndiGo,Mumbai,Hyderabad,No info,0,24,3,6,1,6,20,7,45,0,85
+Air India,Banglore,Delhi,No info,0,24,6,0,0,17,0,19,45,0,165
+Jet Airways,Kolkata,Banglore,No info,1,6,5,0,0,14,5,20,45,0,400
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,6,5,0,0,6,30,12,0,0,330
+Jet Airways,Delhi,Cochin,No info,2,1,6,5,1,9,40,4,25,1,1125
+Air India,Banglore,Delhi,No info,0,12,4,4,0,17,0,19,45,0,165
+Multiple carriers,Delhi,Cochin,No info,1,6,3,2,0,8,0,21,0,0,780
+SpiceJet,Mumbai,Hyderabad,No check-in baggage included,0,3,6,0,0,22,45,0,15,1,90
+Jet Airways,Mumbai,Hyderabad,No info,0,1,3,4,0,15,50,17,20,0,90
+Jet Airways,Kolkata,Banglore,No info,1,1,4,0,0,20,0,4,40,1,520
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,6,5,0,0,17,0,22,5,1,1745
+SpiceJet,Chennai,Kolkata,No info,0,18,6,1,0,8,20,10,35,0,135
+Air India,Delhi,Cochin,No info,2,3,6,0,0,16,40,19,15,1,1595
+Jet Airways,Banglore,Delhi,No info,0,6,6,3,0,15,15,18,10,0,175
+IndiGo,Kolkata,Banglore,No info,1,6,4,5,1,19,35,23,15,0,220
+Air India,Delhi,Cochin,No info,2,27,5,0,0,19,45,19,15,1,1410
+IndiGo,Delhi,Cochin,No info,1,15,4,0,0,7,15,12,30,0,315
+Jet Airways,Delhi,Cochin,No info,2,9,6,6,1,5,30,19,0,0,810
+Jet Airways,Delhi,Cochin,No info,2,21,5,1,0,5,30,19,0,0,810
+Air Asia,Delhi,Cochin,No info,1,9,6,6,1,16,45,7,10,1,865
+Jet Airways,Kolkata,Banglore,No info,1,6,6,3,0,21,10,8,15,1,665
+Jet Airways,Kolkata,Banglore,No info,1,6,5,0,0,21,10,4,40,1,450
+IndiGo,Banglore,Delhi,No info,0,6,5,0,0,16,55,19,55,0,180
+Multiple carriers,Delhi,Cochin,No info,1,24,6,0,0,16,0,1,30,1,570
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,1,5,2,0,19,50,22,50,0,180
+Air India,Kolkata,Banglore,No info,0,9,3,5,1,20,45,23,20,0,155
+Jet Airways,Banglore,Delhi,No info,0,15,3,4,0,19,55,22,35,0,160
+Air India,Delhi,Cochin,No info,2,9,5,3,0,10,55,7,40,1,1245
+Air Asia,Delhi,Cochin,No info,1,18,5,5,1,16,45,22,25,0,340
+Jet Airways,Banglore,Delhi,No info,1,18,3,0,0,8,0,16,10,0,490
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,18,5,5,1,2,15,12,35,0,620
+Multiple carriers,Delhi,Cochin,No info,1,24,6,0,0,9,0,19,15,0,615
+IndiGo,Mumbai,Hyderabad,No info,0,24,3,6,1,9,10,10,40,0,90
+Air India,Kolkata,Banglore,No info,1,12,6,2,0,19,0,4,40,1,580
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,21,3,3,0,5,30,18,50,0,800
+Air India,Delhi,Cochin,No info,1,9,3,5,1,12,30,9,25,1,1255
+Multiple carriers,Delhi,Cochin,No info,1,21,5,1,0,15,15,1,30,1,615
+IndiGo,Banglore,Delhi,No info,0,21,3,3,0,21,20,0,15,1,175
+Air India,Kolkata,Banglore,No info,2,15,5,2,0,12,0,18,30,1,1830
+Jet Airways,Kolkata,Banglore,No info,1,21,5,1,0,17,0,19,10,1,1570
+Jet Airways,Banglore,Delhi,No info,0,3,6,0,0,6,0,8,45,0,165
+Multiple carriers,Delhi,Cochin,No info,1,21,5,1,0,11,40,19,0,0,440
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,21,3,3,0,5,45,20,20,0,875
+Jet Airways,Banglore,Delhi,No info,1,6,3,2,0,20,35,11,25,1,890
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,12,5,6,1,16,30,4,40,1,730
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,27,6,3,0,5,30,19,0,0,810
+Multiple carriers,Delhi,Cochin,No info,1,21,3,3,0,13,0,19,15,0,375
+GoAir,Delhi,Cochin,No info,1,6,3,2,0,7,0,12,50,0,350
+Jet Airways,Banglore,Delhi,No info,0,9,6,6,1,19,50,22,50,0,180
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,1,5,2,0,9,35,22,5,0,750
+IndiGo,Banglore,Delhi,No info,0,24,6,0,0,0,25,3,15,0,170
+IndiGo,Delhi,Cochin,No info,1,9,5,3,0,8,30,21,0,0,750
+Air India,Kolkata,Banglore,No info,1,12,6,2,0,9,25,21,50,0,745
+Air India,Kolkata,Banglore,No info,2,6,5,0,0,9,10,9,50,1,1480
+Air India,Banglore,Delhi,No info,2,21,3,3,0,10,30,21,25,0,655
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,27,3,2,0,5,10,4,25,1,1395
+IndiGo,Mumbai,Hyderabad,No info,0,1,6,5,1,19,5,20,35,0,90
+Jet Airways,Kolkata,Banglore,No info,1,9,5,3,0,8,25,19,50,0,685
+GoAir,Delhi,Cochin,No info,1,15,6,5,1,14,25,19,35,0,310
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,21,5,1,0,9,40,12,35,1,1615
+Jet Airways,Delhi,Cochin,No info,2,21,3,3,0,9,40,4,25,1,1125
+Air Asia,Banglore,Delhi,No info,0,1,4,0,0,11,10,13,55,0,165
+SpiceJet,Chennai,Kolkata,No info,0,3,5,4,0,9,45,12,0,0,135
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,27,3,2,0,9,0,4,25,1,1165
+IndiGo,Delhi,Cochin,No info,1,3,6,0,0,17,30,1,30,1,480
+IndiGo,Delhi,Cochin,No info,1,21,5,1,0,6,50,18,10,0,680
+Air India,Delhi,Cochin,No info,1,24,6,0,0,9,45,23,0,0,795
+Vistara,Banglore,Delhi,No info,0,3,4,2,0,17,0,19,35,0,155
+Air India,Delhi,Cochin,No info,2,15,6,5,1,16,55,19,15,1,1580
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,6,6,3,0,19,30,4,25,1,535
+IndiGo,Kolkata,Banglore,No info,0,3,3,6,1,21,25,0,5,1,160
+Air India,Delhi,Cochin,No info,2,9,5,3,0,17,15,19,15,1,1560
+Jet Airways,Banglore,Delhi,No info,1,1,3,4,0,8,0,0,45,1,1005
+Jet Airways,Delhi,Cochin,No info,2,3,6,0,0,14,35,12,35,1,1320
+Air India,Kolkata,Banglore,No info,0,1,5,2,0,20,45,23,20,0,155
+Multiple carriers,Delhi,Cochin,No info,1,3,6,0,0,10,20,21,0,0,640
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,21,5,1,0,19,15,4,25,1,550
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,21,5,1,0,16,0,4,25,1,745
+IndiGo,Delhi,Cochin,No info,1,27,3,2,0,5,35,10,10,0,275
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,6,5,0,0,21,10,4,40,1,450
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,15,6,5,1,17,45,20,45,0,180
+Multiple carriers,Delhi,Cochin,In-flight meal not included,1,18,5,5,1,10,0,19,15,0,555
+Multiple carriers,Delhi,Cochin,In-flight meal not included,1,27,5,0,0,13,0,19,15,0,375
+IndiGo,Banglore,Delhi,No info,0,1,4,0,0,21,15,0,15,1,180
+Jet Airways,Banglore,Delhi,No info,1,6,3,2,0,14,5,10,25,1,1220
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,21,5,1,0,18,55,8,15,1,800
+Jet Airways,Delhi,Cochin,No info,1,3,3,6,1,15,5,4,25,1,800
+Air India,Kolkata,Banglore,No info,2,6,6,3,0,7,0,5,25,1,1345
+SpiceJet,Mumbai,Hyderabad,No info,0,1,6,5,1,22,45,0,15,1,90
+IndiGo,Banglore,Delhi,No info,1,3,3,6,1,16,50,21,35,0,285
+Vistara,Banglore,Delhi,No info,0,21,6,4,0,17,0,19,35,0,155
+Multiple carriers,Delhi,Cochin,No info,1,21,3,3,0,2,15,15,30,0,795
+GoAir,Kolkata,Banglore,No info,1,6,6,3,0,16,40,0,15,1,455
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,9,6,6,1,20,25,23,35,1,1630
+Jet Airways,Delhi,Cochin,No info,2,21,3,3,0,18,25,18,50,1,1465
+Air India,Banglore,Delhi,No info,1,3,3,6,1,5,50,22,45,0,1015
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,9,6,6,1,14,0,19,0,0,300
+IndiGo,Delhi,Cochin,No info,1,24,6,0,0,7,35,22,30,0,895
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,3,4,2,0,17,45,20,45,0,180
+Jet Airways,Kolkata,Banglore,No info,1,24,3,6,1,8,25,20,40,0,735
+IndiGo,Delhi,Cochin,No info,1,9,3,5,1,7,35,22,20,0,885
+GoAir,Kolkata,Banglore,No info,0,21,6,4,0,15,20,17,55,0,155
+IndiGo,Mumbai,Hyderabad,No info,0,1,5,2,0,2,35,4,5,0,90
+Jet Airways,Banglore,Delhi,No info,1,6,3,2,0,11,40,19,10,0,450
+Air India,Banglore,Delhi,No info,2,1,3,4,0,6,45,23,25,1,2440
+Jet Airways,Delhi,Cochin,No info,1,27,5,0,0,19,45,19,0,1,1395
+Air Asia,Kolkata,Banglore,No info,0,3,5,4,0,22,50,1,20,1,150
+Multiple carriers,Delhi,Cochin,No info,1,6,5,0,0,8,30,19,0,0,630
+Vistara,Kolkata,Banglore,No info,1,18,5,5,1,20,20,22,40,1,1580
+Air Asia,Banglore,Delhi,No info,0,12,6,2,0,4,55,7,45,0,170
+Jet Airways,Kolkata,Banglore,No info,1,9,6,6,1,20,25,19,10,1,1365
+Air India,Delhi,Cochin,No info,2,24,6,0,0,13,20,7,40,1,1100
+Air India,Delhi,Cochin,No info,2,9,6,6,1,6,50,7,40,1,1490
+Vistara,Chennai,Kolkata,No info,0,21,5,1,0,17,45,20,5,0,140
+IndiGo,Kolkata,Banglore,No info,0,27,4,5,1,21,25,0,5,1,160
+Vistara,Banglore,Delhi,No info,0,21,6,4,0,11,30,14,20,0,170
+Air India,Banglore,Delhi,No info,0,24,3,6,1,13,20,16,10,0,170
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,1,6,5,1,19,45,19,0,1,1395
+Jet Airways,Kolkata,Banglore,No info,1,21,5,1,0,9,35,10,55,1,1520
+Jet Airways,Kolkata,Banglore,No info,1,9,6,6,1,20,25,14,25,1,1080
+IndiGo,Delhi,Cochin,No info,1,18,5,5,1,7,30,21,0,0,810
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,9,5,3,0,22,50,4,25,1,335
+Air Asia,Kolkata,Banglore,No info,1,18,5,5,1,22,40,10,40,1,720
+IndiGo,Delhi,Cochin,No info,0,15,6,5,1,14,25,17,40,0,195
+Air India,Delhi,Cochin,No info,2,3,3,6,1,5,55,19,15,0,800
+IndiGo,Banglore,Delhi,No info,0,6,4,5,1,0,30,3,25,0,175
+IndiGo,Banglore,Delhi,No info,0,9,6,6,1,13,0,15,50,0,170
+SpiceJet,Chennai,Kolkata,No info,0,1,6,5,1,17,45,20,5,0,140
+Air India,Banglore,Delhi,No info,0,24,3,6,1,10,0,12,45,0,165
+IndiGo,Banglore,Delhi,No info,0,21,5,1,0,1,30,4,15,0,165
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,24,3,6,1,8,25,19,40,0,675
+Air India,Delhi,Cochin,No info,1,15,5,2,0,6,10,8,15,1,1565
+Air India,Mumbai,Hyderabad,No info,0,18,3,0,0,13,55,15,25,0,90
+Jet Airways,Kolkata,Banglore,No info,1,24,3,6,1,19,45,9,15,1,810
+Jet Airways,Kolkata,Banglore,No info,1,1,5,2,0,16,30,4,40,1,730
+Multiple carriers,Delhi,Cochin,No info,1,21,5,1,0,13,0,1,30,1,750
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,6,3,2,0,16,0,4,25,1,745
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,24,3,6,1,8,25,18,10,0,585
+Multiple carriers,Delhi,Cochin,No info,1,27,3,2,0,7,30,15,30,0,480
+Jet Airways,Banglore,Delhi,No info,1,6,3,2,0,5,45,20,20,0,875
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,27,6,3,0,20,0,4,25,1,505
+Air India,Delhi,Cochin,No info,0,27,3,2,0,18,5,21,10,0,185
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,1,5,2,0,20,0,8,15,1,735
+SpiceJet,Mumbai,Hyderabad,No check-in baggage included,0,24,3,6,1,13,10,14,30,0,80
+IndiGo,Delhi,Cochin,No info,0,9,3,5,1,10,45,14,0,0,195
+Jet Airways,Delhi,Cochin,No info,2,27,6,3,0,21,25,12,35,1,910
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,27,3,2,0,18,15,19,45,1,1530
+Air India,Kolkata,Banglore,No info,2,9,5,3,0,5,50,23,15,0,1045
+IndiGo,Banglore,Delhi,No info,0,1,5,2,0,20,0,22,50,0,170
+Air India,Delhi,Cochin,No info,1,3,3,6,1,20,30,23,0,1,1590
+SpiceJet,Mumbai,Hyderabad,No info,0,1,4,0,0,5,45,7,15,0,90
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,24,5,4,0,6,30,19,50,0,800
+Jet Airways,Delhi,Cochin,No info,2,6,6,3,0,9,40,19,0,0,560
+Vistara,Kolkata,Banglore,No info,1,21,5,1,0,7,10,23,25,0,975
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,21,3,3,0,7,0,20,20,0,800
+IndiGo,Delhi,Cochin,No info,1,1,6,5,1,7,35,16,10,0,515
+IndiGo,Kolkata,Banglore,No info,1,6,6,3,0,19,20,23,45,0,265
+Vistara,Kolkata,Banglore,No info,1,18,5,5,1,7,10,10,45,1,1655
+SpiceJet,Mumbai,Hyderabad,No info,0,24,5,4,0,13,15,14,45,0,90
+IndiGo,Delhi,Cochin,No info,1,21,4,6,1,7,15,12,30,0,315
+IndiGo,Kolkata,Banglore,No info,0,12,6,2,0,22,15,0,50,1,155
+Air India,Mumbai,Hyderabad,No info,2,6,3,2,0,1,35,14,50,0,795
+IndiGo,Banglore,Delhi,No info,0,24,4,2,0,4,0,6,50,0,170
+Multiple carriers,Delhi,Cochin,No info,1,18,5,5,1,10,0,19,0,0,540
+Air Asia,Kolkata,Banglore,No info,2,1,4,0,0,15,10,23,30,0,500
+Jet Airways,Kolkata,Banglore,No info,1,24,3,6,1,16,55,20,40,1,1665
+SpiceJet,Kolkata,Banglore,No info,0,12,3,1,0,6,55,9,35,0,160
+Air India,Banglore,Delhi,No info,4,1,3,4,0,5,50,22,55,0,1025
+IndiGo,Kolkata,Banglore,No info,1,6,5,0,0,15,15,20,30,0,315
+Air India,Delhi,Cochin,No info,2,27,3,2,0,6,50,7,40,1,1490
+IndiGo,Delhi,Cochin,No info,1,27,3,2,0,8,35,16,10,0,455
+Jet Airways,Banglore,Delhi,No info,1,18,3,0,0,22,50,7,40,1,530
+SpiceJet,Chennai,Kolkata,No info,0,12,5,6,1,9,45,12,0,0,135
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,6,6,3,0,20,55,19,0,1,1325
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,1,6,5,1,20,55,19,0,1,1325
+GoAir,Delhi,Cochin,No info,1,6,6,3,0,7,25,13,35,0,370
+Air India,Kolkata,Banglore,No info,1,18,5,5,1,10,0,20,25,0,625
+Air India,Delhi,Cochin,No info,1,12,6,2,0,8,0,19,15,0,675
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,9,5,3,0,8,25,19,50,0,685
+IndiGo,Banglore,Delhi,No info,0,3,3,6,1,4,0,6,50,0,170
+Jet Airways,Mumbai,Hyderabad,No info,1,6,3,2,0,18,0,16,50,1,1370
+Air India,Mumbai,Hyderabad,No info,0,1,4,0,0,13,55,15,25,0,90
+Jet Airways,Kolkata,Banglore,No info,1,1,5,2,0,9,35,18,0,0,505
+Jet Airways,Banglore,Delhi,No info,1,1,3,4,0,8,55,20,20,0,685
+IndiGo,Banglore,Delhi,No info,0,3,6,0,0,10,10,13,0,0,170
+Air India,Kolkata,Banglore,No info,2,21,5,1,0,9,25,1,20,1,955
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,15,6,5,1,7,10,10,10,0,180
+Air India,Kolkata,Banglore,No info,3,12,5,6,1,12,0,20,25,1,1945
+Air Asia,Banglore,Delhi,No info,0,21,4,6,1,4,55,7,45,0,170
+Jet Airways,Banglore,Delhi,No info,1,12,3,1,0,18,55,12,25,1,1050
+Air India,Kolkata,Banglore,No info,2,15,5,2,0,5,50,13,15,0,445
+Air India,Mumbai,Hyderabad,No info,0,3,5,4,0,6,20,7,40,0,80
+SpiceJet,Banglore,Delhi,No info,0,1,5,2,0,5,55,8,35,0,160
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,27,3,2,0,19,10,4,25,1,1995
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,1,4,0,0,16,0,19,0,1,1620
+Air Asia,Delhi,Cochin,No info,1,12,6,2,0,16,45,22,25,0,340
+IndiGo,Banglore,Delhi,No info,1,3,3,6,1,16,15,20,35,0,260
+Jet Airways,Banglore,Delhi,No info,0,18,5,5,1,7,10,10,10,0,180
+Vistara,Mumbai,Hyderabad,No info,1,6,3,2,0,10,25,16,45,0,380
+Air India,Kolkata,Banglore,No info,0,18,4,3,0,20,45,23,20,0,155
+Jet Airways,Delhi,Cochin,No info,1,27,6,3,0,8,0,19,0,0,660
+IndiGo,Kolkata,Banglore,No info,0,1,3,4,0,10,10,12,55,0,165
+Jet Airways,Banglore,Delhi,No info,0,24,6,0,0,11,10,14,5,0,175
+Multiple carriers,Delhi,Cochin,No info,1,24,6,0,0,7,5,22,30,0,925
+IndiGo,Banglore,Delhi,No info,0,9,6,6,1,6,5,8,50,0,165
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,1,5,2,0,8,25,10,5,1,1540
+IndiGo,Delhi,Cochin,No info,1,1,6,5,1,5,5,16,10,0,665
+Air India,Mumbai,Hyderabad,No info,2,6,3,2,0,11,35,11,55,1,1460
+Jet Airways,Delhi,Cochin,No info,2,6,6,3,0,20,0,4,25,1,505
+Jet Airways,Delhi,Cochin,No info,1,6,6,3,0,7,5,19,0,0,715
+SpiceJet,Delhi,Cochin,No check-in baggage included,1,1,4,0,0,8,45,13,15,0,270
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,24,6,0,0,19,30,4,25,1,535
+SpiceJet,Banglore,Delhi,No info,0,3,6,0,0,5,55,8,35,0,160
+Vistara,Banglore,Delhi,No info,0,21,6,4,0,19,30,22,15,0,165
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,1,4,0,0,21,10,10,5,1,775
+Multiple carriers,Delhi,Cochin,No info,1,24,6,0,0,10,0,19,15,0,555
+Air India,Delhi,Cochin,No info,1,3,3,6,1,4,0,19,15,0,915
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,27,3,2,0,5,10,19,45,1,2315
+Multiple carriers Premium economy,Delhi,Cochin,No info,1,21,3,3,0,8,55,18,50,0,595
+IndiGo,Kolkata,Banglore,No info,0,1,4,0,0,21,25,0,5,1,160
+Air India,Delhi,Cochin,No info,1,15,6,5,1,13,0,19,15,0,375
+Jet Airways,Banglore,Delhi,No info,1,6,3,2,0,7,0,5,5,1,1325
+Air India,Mumbai,Hyderabad,No info,0,12,6,2,0,6,20,7,40,0,80
+Jet Airways,Delhi,Cochin,No info,2,15,6,5,1,21,25,12,35,1,910
+IndiGo,Delhi,Cochin,No info,1,9,6,6,1,23,30,4,35,1,305
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,9,3,5,1,7,0,21,20,0,860
+IndiGo,Kolkata,Banglore,No info,1,9,4,1,0,15,15,20,30,0,315
+IndiGo,Banglore,Delhi,No info,0,12,6,2,0,18,25,21,20,0,175
+IndiGo,Mumbai,Hyderabad,No info,0,24,5,4,0,19,5,20,35,0,90
+Multiple carriers,Delhi,Cochin,No info,1,21,3,3,0,7,0,15,30,0,510
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,3,6,0,0,18,55,22,0,0,185
+Jet Airways,Delhi,Cochin,No info,2,15,6,5,1,9,40,12,35,1,1615
+Multiple carriers,Delhi,Cochin,No info,3,3,3,6,1,11,35,1,35,1,840
+Multiple carriers,Delhi,Cochin,No info,1,9,3,5,1,18,0,1,35,1,455
+IndiGo,Delhi,Cochin,No info,1,21,5,1,0,16,0,1,30,1,570
+Jet Airways,Delhi,Cochin,No info,1,6,3,2,0,19,15,19,45,1,1470
+Air Asia,Delhi,Cochin,No info,1,6,3,2,0,16,45,22,15,0,330
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,6,3,2,0,5,25,19,45,1,2300
+Air India,Delhi,Cochin,No info,1,18,5,5,1,5,15,6,50,1,1535
+Air India,Kolkata,Banglore,No info,2,12,6,2,0,5,50,12,30,1,1840
+SpiceJet,Kolkata,Banglore,No info,0,12,5,6,1,6,55,9,30,0,155
+Multiple carriers,Delhi,Cochin,In-flight meal not included,1,6,3,2,0,9,55,1,35,1,940
+SpiceJet,Banglore,Delhi,No info,0,1,6,5,1,21,10,0,5,1,175
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,6,3,2,0,9,55,4,25,1,1110
+Air India,Delhi,Cochin,No info,1,27,3,2,0,9,0,19,15,0,615
+Vistara,Banglore,Delhi,No info,0,3,6,0,0,9,45,12,35,0,170
+IndiGo,Mumbai,Hyderabad,No info,0,9,6,6,1,21,20,22,50,0,90
+SpiceJet,Delhi,Cochin,No info,1,3,4,2,0,8,45,13,15,0,270
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,9,5,3,0,18,55,4,40,1,585
+IndiGo,Chennai,Kolkata,No info,0,18,5,5,1,5,15,7,40,0,145
+IndiGo,Mumbai,Hyderabad,No info,0,6,6,3,0,21,20,22,50,0,90
+IndiGo,Banglore,Delhi,No info,1,15,3,4,0,12,10,17,5,0,295
+IndiGo,Delhi,Cochin,No info,1,21,3,3,0,6,40,15,30,0,530
+Jet Airways,Kolkata,Banglore,No info,1,18,5,5,1,17,0,10,55,1,1075
+Air India,Delhi,Cochin,No info,2,9,6,6,1,22,0,19,15,1,1275
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,15,3,4,0,7,0,18,25,0,685
+Air India,Kolkata,Banglore,No info,2,12,5,6,1,16,45,20,25,1,1660
+Vistara,Banglore,Delhi,No info,0,18,4,3,0,7,0,9,40,0,160
+Jet Airways,Delhi,Cochin,No info,1,9,3,5,1,18,15,4,25,1,610
+IndiGo,Banglore,Delhi,No info,0,15,6,5,1,0,30,3,25,0,175
+Multiple carriers,Delhi,Cochin,No info,1,3,6,0,0,11,40,21,0,0,560
+Multiple carriers,Delhi,Cochin,No info,1,9,3,5,1,7,0,21,0,0,840
+IndiGo,Kolkata,Banglore,No info,1,6,6,3,0,15,15,20,5,0,290
+IndiGo,Delhi,Cochin,No info,1,3,6,0,0,7,15,12,30,0,315
+Jet Airways,Banglore,Delhi,No info,1,6,3,2,0,14,5,7,40,1,1055
+Vistara,Delhi,Cochin,No info,0,18,3,0,0,6,0,9,10,0,190
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,6,6,3,0,10,0,4,25,1,1105
+SpiceJet,Kolkata,Banglore,No check-in baggage included,0,9,4,1,0,17,10,19,40,0,150
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,21,3,3,0,9,40,4,25,1,1125
+IndiGo,Delhi,Cochin,No info,1,3,3,6,1,4,45,21,0,0,975
+IndiGo,Delhi,Cochin,No info,1,3,6,0,0,16,10,22,30,0,380
+IndiGo,Mumbai,Hyderabad,No info,0,24,5,4,0,20,5,21,40,0,95
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,27,5,0,0,9,40,12,35,1,1615
+SpiceJet,Kolkata,Banglore,No check-in baggage included,0,21,4,6,1,6,55,9,30,0,155
+Air India,Delhi,Cochin,No info,2,9,3,5,1,21,30,19,15,1,1305
+Air India,Kolkata,Banglore,No info,2,6,6,3,0,12,0,7,55,1,1195
+Air India,Delhi,Cochin,No info,1,6,3,2,0,9,45,9,25,1,1420
+Air India,Mumbai,Hyderabad,No info,0,3,5,4,0,19,30,20,45,0,75
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,1,6,5,1,10,0,19,0,0,540
+IndiGo,Kolkata,Banglore,No info,1,18,5,5,1,7,10,12,40,0,330
+Air India,Banglore,Delhi,No info,0,27,6,3,0,21,5,23,55,0,170
+Air India,Delhi,Cochin,No info,2,3,6,0,0,22,0,19,15,1,1275
+Multiple carriers,Delhi,Cochin,No info,1,1,6,5,1,10,0,21,0,0,660
+Air India,Kolkata,Banglore,No info,1,1,5,2,0,16,50,18,30,1,1540
+Air India,Chennai,Kolkata,No info,0,18,6,1,0,11,40,13,55,0,135
+Multiple carriers,Delhi,Cochin,No info,1,6,6,3,0,10,0,19,15,0,555
+IndiGo,Delhi,Cochin,No info,1,27,6,3,0,9,15,21,0,0,705
+IndiGo,Delhi,Cochin,No info,1,27,6,3,0,7,35,22,30,0,895
+SpiceJet,Banglore,Delhi,No check-in baggage included,0,9,4,1,0,5,55,8,35,0,160
+SpiceJet,Chennai,Kolkata,No info,0,1,5,2,0,17,45,20,5,0,140
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,21,5,1,0,20,0,20,45,1,1485
+IndiGo,Delhi,Cochin,No info,0,21,3,3,0,5,35,8,50,0,195
+Multiple carriers,Delhi,Cochin,No info,1,27,6,3,0,7,5,22,30,0,925
+IndiGo,Chennai,Kolkata,No info,0,9,6,6,1,19,35,21,55,0,140
+Jet Airways,Delhi,Cochin,No info,1,3,6,0,0,14,0,19,0,0,300
+Vistara,Banglore,Delhi,No info,0,3,4,2,0,19,30,22,15,0,165
+IndiGo,Kolkata,Banglore,No info,0,12,5,6,1,11,30,14,5,0,155
+Jet Airways,Banglore,Delhi,No info,0,3,4,2,0,7,10,10,10,0,180
+Jet Airways,Delhi,Cochin,No info,2,15,6,5,1,5,30,19,0,0,810
+SpiceJet,Chennai,Kolkata,No info,0,3,6,0,0,9,45,12,0,0,135
+Air India,Mumbai,Hyderabad,No info,0,21,6,4,0,19,30,20,45,0,75
+Air India,Kolkata,Banglore,No info,2,18,5,5,1,12,0,7,55,1,1195
+Air Asia,Banglore,Delhi,No info,0,1,4,0,0,23,55,2,45,1,170
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,21,3,3,0,21,25,10,25,1,780
+SpiceJet,Mumbai,Hyderabad,No check-in baggage included,0,24,5,4,0,13,15,14,45,0,90
+Multiple carriers,Delhi,Cochin,No info,1,3,6,0,0,13,0,1,30,1,750
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,24,5,4,0,14,5,12,0,1,1315
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,27,6,3,0,16,0,12,35,1,1235
+Air India,Kolkata,Banglore,No info,1,24,3,6,1,5,55,21,5,0,910
+Multiple carriers,Delhi,Cochin,No info,1,6,3,2,0,18,15,1,35,1,440
+Jet Airways,Banglore,Delhi,No info,0,21,4,6,1,19,50,22,50,0,180
+IndiGo,Banglore,Delhi,No info,0,24,4,2,0,20,0,22,50,0,170
+Air India,Mumbai,Hyderabad,No info,0,15,5,2,0,21,5,22,25,0,80
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,27,5,0,0,9,40,19,0,0,560
+Jet Airways,Banglore,Delhi,No info,1,6,3,2,0,5,45,10,45,0,300
+Air India,Mumbai,Hyderabad,No info,0,12,5,6,1,21,5,22,25,0,80
+Jet Airways,Kolkata,Banglore,No info,1,1,4,0,0,9,35,23,35,0,840
+Air Asia,Kolkata,Banglore,No info,0,27,3,2,0,10,20,12,55,0,155
+Multiple carriers,Delhi,Cochin,No info,1,27,6,3,0,8,30,19,15,0,645
+Multiple carriers,Delhi,Cochin,No info,1,6,3,2,0,11,40,1,35,1,835
+Jet Airways,Delhi,Cochin,No info,1,3,6,0,0,22,50,19,0,1,1210
+Air Asia,Kolkata,Banglore,No info,0,24,5,4,0,19,55,22,25,0,150
+Multiple carriers,Delhi,Cochin,No info,1,21,3,3,0,7,30,18,50,0,680
+Air India,Banglore,Delhi,No info,2,3,3,6,1,8,50,23,55,0,905
+SpiceJet,Delhi,Cochin,No info,1,9,5,3,0,6,5,11,20,0,315
+IndiGo,Kolkata,Banglore,No info,0,6,6,3,0,15,30,18,5,0,155
+Jet Airways,Banglore,Delhi,No info,1,1,3,4,0,16,55,5,5,1,730
+Air India,Kolkata,Banglore,No info,2,12,5,6,1,16,50,5,35,1,765
+IndiGo,Banglore,Delhi,No info,0,24,3,6,1,18,55,21,45,0,170
+IndiGo,Kolkata,Banglore,No info,0,18,4,3,0,22,15,0,50,1,155
+Jet Airways,Delhi,Cochin,No info,2,18,5,5,1,19,10,4,25,1,555
+Jet Airways,Delhi,Cochin,No info,2,1,6,5,1,5,30,12,35,0,425
+Multiple carriers,Delhi,Cochin,No info,1,27,3,2,0,11,40,1,35,1,835
+Air India,Delhi,Cochin,No info,0,27,3,2,0,14,10,17,10,0,180
+Air India,Kolkata,Banglore,No info,2,9,6,6,1,10,0,1,20,1,920
+IndiGo,Kolkata,Banglore,No info,0,1,5,2,0,9,35,12,20,0,165
+IndiGo,Delhi,Cochin,No info,1,24,6,0,0,8,35,16,10,0,455
+Air India,Banglore,Delhi,No info,1,6,3,2,0,11,50,13,0,1,1510
+IndiGo,Delhi,Cochin,No info,1,6,3,2,0,10,45,21,0,0,615
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,6,6,3,0,18,55,8,15,1,800
+SpiceJet,Kolkata,Banglore,No check-in baggage included,0,12,4,4,0,22,20,0,40,1,140
+Vistara,Banglore,Delhi,No info,0,24,3,6,1,21,10,0,5,1,175
+GoAir,Banglore,Delhi,No info,0,9,5,3,0,7,45,10,40,0,175
+Jet Airways,Delhi,Cochin,No info,1,9,6,6,1,8,0,19,0,0,660
+Multiple carriers,Delhi,Cochin,No info,1,12,6,2,0,8,45,21,0,0,735
+Air India,Delhi,Cochin,No info,1,1,6,5,1,6,5,9,25,1,1640
+IndiGo,Banglore,Delhi,No info,0,9,3,5,1,20,0,22,55,0,175
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,27,5,0,0,5,30,19,0,0,810
+Multiple carriers,Delhi,Cochin,No info,1,9,6,6,1,18,0,1,30,1,450
+Multiple carriers,Delhi,Cochin,No info,1,12,6,2,0,9,15,19,15,0,600
+IndiGo,Delhi,Cochin,No info,1,9,5,3,0,7,35,16,10,0,515
+Jet Airways,Delhi,Cochin,No info,1,15,6,5,1,2,15,19,0,0,1005
+Multiple carriers,Delhi,Cochin,No info,1,3,3,6,1,8,0,21,0,0,780
+Vistara,Banglore,Delhi,No info,0,24,5,4,0,17,0,19,35,0,155
+SpiceJet,Mumbai,Hyderabad,No info,0,15,5,2,0,5,45,7,15,0,90
+SpiceJet,Chennai,Kolkata,No check-in baggage included,0,9,5,3,0,17,45,20,5,0,140
+Multiple carriers,Delhi,Cochin,No info,1,1,6,5,1,11,40,1,30,1,830
+Jet Airways,Delhi,Cochin,No info,1,6,3,2,0,8,0,18,50,0,650
+SpiceJet,Kolkata,Banglore,No check-in baggage included,0,6,5,0,0,22,20,0,40,1,140
+IndiGo,Banglore,Delhi,No info,0,6,6,3,0,10,10,13,0,0,170
+Air India,Banglore,Delhi,No info,2,1,3,4,0,5,50,18,40,0,770
+Vistara,Chennai,Kolkata,No info,0,15,5,2,0,7,5,9,20,0,135
+IndiGo,Delhi,Cochin,No info,0,6,3,2,0,21,5,0,20,1,195
+Jet Airways,Kolkata,Banglore,No info,1,21,5,1,0,17,0,22,5,1,1745
+Vistara,Kolkata,Banglore,No info,1,6,6,3,0,7,10,18,50,0,700
+Jet Airways,Kolkata,Banglore,No info,1,21,5,1,0,14,5,20,45,0,400
+Jet Airways,Banglore,Delhi,No info,0,12,4,4,0,6,0,8,45,0,165
+Jet Airways,Banglore,Delhi,In-flight meal not included,0,3,5,4,0,17,45,20,45,0,180
+Air India,Delhi,Cochin,No info,1,9,4,1,0,23,0,19,15,1,1215
+SpiceJet,Banglore,Delhi,No info,0,27,6,3,0,21,10,0,5,1,175
+Air India,Banglore,Delhi,No info,0,1,5,2,0,17,0,19,45,0,165
+Air India,Banglore,Delhi,No info,0,1,6,5,1,6,10,8,55,0,165
+Air India,Delhi,Cochin,No info,1,6,3,2,0,9,45,8,15,1,1350
+Multiple carriers,Delhi,Cochin,No info,1,24,6,0,0,18,0,1,30,1,450
+IndiGo,Kolkata,Banglore,No info,0,12,6,2,0,21,25,0,5,1,160
+IndiGo,Delhi,Cochin,No info,1,21,5,1,0,4,55,21,0,0,965
+Multiple carriers,Delhi,Cochin,No info,1,9,3,5,1,19,0,1,35,1,395
+Jet Airways,Mumbai,Hyderabad,In-flight meal not included,0,9,3,5,1,2,55,4,25,0,90
+SpiceJet,Kolkata,Banglore,No info,0,12,3,1,0,17,15,19,45,0,150
+IndiGo,Kolkata,Banglore,No info,1,6,6,3,0,18,5,23,30,0,325
+Multiple carriers,Delhi,Cochin,In-flight meal not included,1,27,6,3,0,11,40,19,0,0,440
+Jet Airways,Banglore,Delhi,No info,1,1,3,4,0,8,0,21,20,0,800
+Jet Airways,Banglore,Delhi,No info,0,18,5,5,1,18,55,22,0,0,185
+Multiple carriers,Delhi,Cochin,No info,1,15,5,2,0,9,45,22,30,0,765
+Air India,Kolkata,Banglore,No info,2,1,4,0,0,12,0,7,55,1,1195
+IndiGo,Banglore,Delhi,No info,0,24,5,4,0,10,10,13,0,0,170
+Multiple carriers,Delhi,Cochin,No info,1,9,5,3,0,14,0,1,30,1,690
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,21,5,1,0,22,50,12,35,1,825
+Air India,Delhi,Cochin,No info,2,6,6,3,0,9,45,9,25,1,1420
+Multiple carriers,Delhi,Cochin,No info,1,3,6,0,0,7,30,19,0,0,690
+Jet Airways,Banglore,Delhi,In-flight meal not included,1,12,3,1,0,22,55,8,15,1,560
+Jet Airways,Delhi,Cochin,No info,2,18,5,5,1,23,5,4,25,1,1760
+Air India,Kolkata,Banglore,No info,2,1,5,2,0,16,45,8,55,1,970
+IndiGo,Delhi,Cochin,No info,0,1,4,0,0,21,5,0,20,1,195
+SpiceJet,Banglore,Delhi,No check-in baggage included,0,6,5,0,0,5,55,8,35,0,160
+Air India,Kolkata,Banglore,No info,2,9,5,3,0,5,50,8,55,1,1625
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,6,6,3,0,9,35,22,5,0,750
+Jet Airways,Banglore,Delhi,No info,1,12,3,1,0,22,55,13,15,1,860
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,18,5,5,1,16,30,22,35,0,365
+Air India,Delhi,Cochin,No info,1,3,3,6,1,7,0,7,40,1,1480
+Multiple carriers,Delhi,Cochin,In-flight meal not included,1,24,6,0,0,11,40,21,0,0,560
+Jet Airways,Kolkata,Banglore,In-flight meal not included,1,12,5,6,1,21,10,9,20,1,730
+Multiple carriers,Delhi,Cochin,No info,1,6,6,3,0,4,55,19,15,0,860
+Jet Airways,Delhi,Cochin,In-flight meal not included,1,15,6,5,1,21,50,19,0,1,1270
+Jet Airways,Delhi,Cochin,In-flight meal not included,2,15,6,5,1,5,30,12,35,0,425
+Air India,Mumbai,Hyderabad,No info,2,12,3,1,0,16,50,16,55,0,1245
+Jet Airways,Delhi,Cochin,No info,2,27,3,2,0,19,10,4,25,1,1995
+Air India,Mumbai,Hyderabad,No info,0,21,5,1,0,13,55,15,25,0,90
+GoAir,Kolkata,Banglore,No info,1,12,5,6,1,23,30,7,45,1,495
+Multiple carriers,Delhi,Cochin,No info,1,15,6,5,1,15,15,1,30,1,615
+SpiceJet,Mumbai,Hyderabad,No check-in baggage included,0,21,6,4,0,22,45,0,15,1,90
+Air India,Kolkata,Banglore,No info,1,6,6,3,0,20,30,20,25,1,1435
+IndiGo,Kolkata,Banglore,No info,0,27,3,2,0,14,20,16,55,0,155
+Jet Airways,Delhi,Cochin,No info,1,6,3,2,0,21,50,4,25,1,395
+Air India,Delhi,Cochin,No info,1,6,3,2,0,4,0,19,15,0,915
+Multiple carriers,Delhi,Cochin,No info,1,15,6,5,1,4,55,19,15,0,860

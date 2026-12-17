@@ -1,0 +1,142 @@
+{
+  "best_model_name": "Extra Trees (Tuned)",
+  "dataset_rows_total": 10462,
+  "train_split_rows": 8369,
+  "val_split_rows": 2093,
+  "val_metrics": {
+    "rmse": 1473.858,
+    "mae": 636.9024,
+    "r2": 0.8958,
+    "mape_pct": 7.3054
+  },
+  "train_split_metrics": {
+    "rmse": 586.3646,
+    "r2": 0.984
+  },
+  "cv_rmse_mean": 1480.3716,
+  "cv_rmse_std": 219.6783,
+  "categorical_features": [
+    "Airline",
+    "Source",
+    "Destination",
+    "Additional_Info"
+  ],
+  "numeric_features": [
+    "Total_Stops_Num",
+    "Journey_Day",
+    "Journey_Month",
+    "Journey_Weekday",
+    "Is_Weekend",
+    "Dep_Hour",
+    "Dep_Min",
+    "Arrival_Hour",
+    "Arrival_Min",
+    "Arrival_Next_Day",
+    "Duration_Mins"
+  ],
+  "feature_categories": {
+    "Airline": [
+      "Air Asia",
+      "Air India",
+      "GoAir",
+      "IndiGo",
+      "Jet Airways",
+      "Jet Airways Business",
+      "Multiple carriers",
+      "Multiple carriers Premium economy",
+      "SpiceJet",
+      "Trujet",
+      "Vistara",
+      "Vistara Premium economy"
+    ],
+    "Source": [
+      "Banglore",
+      "Chennai",
+      "Delhi",
+      "Kolkata",
+      "Mumbai"
+    ],
+    "Destination": [
+      "Banglore",
+      "Cochin",
+      "Delhi",
+      "Hyderabad",
+      "Kolkata"
+    ],
+    "Additional_Info": [
+      "1 Long layover",
+      "1 Short layover",
+      "2 Long layover",
+      "Business class",
+      "Change airports",
+      "In-flight meal not included",
+      "No check-in baggage included",
+      "No info",
+      "Red-eye flight"
+    ]
+  },
+  "top_features": [
+    {
+      "feature": "Total_Stops_Num",
+      "importance": 0.235149
+    },
+    {
+      "feature": "Airline_Jet Airways",
+      "importance": 0.135331
+    },
+    {
+      "feature": "Duration_Mins",
+      "importance": 0.124931
+    },
+    {
+      "feature": "Additional_Info_In-flight meal not included",
+      "importance": 0.080992
+    },
+    {
+      "feature": "Airline_Jet Airways Business",
+      "importance": 0.067941
+    },
+    {
+      "feature": "Journey_Day",
+      "importance": 0.063547
+    },
+    {
+      "feature": "Journey_Month",
+      "importance": 0.050974
+    },
+    {
+      "feature": "Journey_Weekday",
+      "importance": 0.024512
+    },
+    {
+      "feature": "Airline_Multiple carriers",
+      "importance": 0.020888
+    },
+    {
+      "feature": "Arrival_Hour",
+      "importance": 0.018868
+    },
+    {
+      "feature": "Dep_Min",
+      "importance": 0.018236
+    },
+    {
+      "feature": "Dep_Hour",
+      "importance": 0.017573
+    },
+    {
+      "feature": "Arrival_Min",
+      "importance": 0.015521
+    },
+    {
+      "feature": "Source_Banglore",
+      "importance": 0.015257
+    },
+    {
+      "feature": "Airline_IndiGo",
+      "importance": 0.014315
+    }
+  ],
+  "model_file": "models\\flight_fare_model.joblib",
+  "model_size_mb": 64.046
+}
